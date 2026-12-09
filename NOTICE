@@ -1,0 +1,12 @@
+ThreadMind
+Copyright 2026 Dineshraj Dhanapathy
+
+The ThreadMind source code in this repository is licensed under the Apache
+License, Version 2.0 (see LICENSE). The licence scope, including files that are
+NOT covered by it (third-party generated content and datasets whose licence is
+pending), is described in docs/LICENSING.md.
+
+Attribution: the ThreadMind LoRA adapter was fine-tuned from Qwen/Qwen3.5-4B
+(Copyright 2026 Alibaba Cloud), which is licensed under the Apache License,
+Version 2.0 (https://huggingface.co/Qwen/Qwen3.5-4B). The adapter and the base
+model weights are NOT included in this repository.
