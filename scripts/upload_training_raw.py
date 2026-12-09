@@ -28,8 +28,11 @@ COLUMN_MAPPING = {"prompt": "prompt", "completion": "completion"}
 
 
 def pre_checks() -> dict:
+    from threadmind.dataset.guards import assert_trainable, assert_trainable_path
+    assert_trainable_path(FILE)
     sha = file_sha256(FILE)
     rows, perr = read_jsonl(FILE)
+    assert_trainable(rows, "upload_training_raw")      # held-out validation/benchmark rows must never be uploaded
     errs = sum(1 for r in rows if any(i.level == "error" for i in check_row(r)[0]))
     ds = [i for i in dataset_checks(rows)[0] if i.level == "error"]
     return {"sha256": sha, "sha_matches_step1": sha.startswith(EXPECTED_SHA), "rows": len(rows),

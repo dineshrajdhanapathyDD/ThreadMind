@@ -27,7 +27,10 @@ def cfg() -> dict:
 
 
 def cmd_prepare(src: str) -> int:
+    from threadmind.dataset.guards import assert_trainable, assert_trainable_path
+    assert_trainable_path(ROOT / src)
     rows, parse_errors = read_jsonl(ROOT / src)
+    assert_trainable(rows, "upload_dataset")           # held-out validation/benchmark rows must never be uploaded
     bad = [r["example_id"] for r in rows if any(i.level == "error" for i in check_row(r)[0])]
     if parse_errors or bad:
         print(f"Refusing: {len(parse_errors)} parse errors, {len(bad)} rows fail validation: {bad[:10]}")

@@ -136,6 +136,8 @@ def main() -> int:
     ids = [r["example_id"] for r in final]
     assert len(ids) == len(set(ids)), "duplicate example ids"
     out = ROOT / "data/training/threadmind_train_v1.jsonl"
+    from threadmind.dataset.guards import assert_trainable
+    assert_trainable(final, "build_training_set")      # held-out validation/benchmark rows must never enter training
     write_jsonl(out, final)
 
     same_prompt_pairs = sum(1 for r in adapted_keep if r["prompt"] == seed_by_id[r["seed_example_id"]]["prompt"])
