@@ -54,3 +54,19 @@ Compute options and costs: `docs/EVALUATION_COMPUTE_PLAN.md` (AWS estimate $5.50
 - Settings: `config/evaluation.yaml` (greedy, thinking off, 2,048 new tokens, pinned base revision).
 - Metric sanity: gold answers score 1.0 / 0.0 as expected; tests 46 passed.
 - Needs a GPU environment (AWS approval pending) and the checkpoint.
+
+## Post-evaluation cycle (2026-12-09)
+| Item | Status |
+|---|---|
+| 200-example paired evaluation | completed (`reports/THREADMIND_200_EXAMPLE_EVALUATION_REPORT.md`) |
+| Repository audit | completed (`reports/THREADMIND_REPOSITORY_AUDIT.md`) |
+| Remaining-error analysis | completed (`reports/THREADMIND_REMAINING_ERROR_ANALYSIS.md`, `scripts/analyze_remaining_errors.py`) |
+| App: 200-example Evaluation Center, milestones, reports | completed |
+| Enhancement proposal | completed as a proposal; nothing generated or trained (`docs/THREADMIND_ENHANCEMENT_PROPOSAL.md`) |
+| Independent validation set ThreadMind-Val v1 | completed: built and frozen 2026-12-09 17:54 UTC, 200 rows, sha256 `1be7b1a8eb4f5f2b9e0955eedf8471c41151331f36b3f7b06776be83109a2307`, 26/26 gates (`docs/THREADMIND_VAL_V1_DATASET_CARD.md`, `reports/THREADMIND_VAL_V1_INDEPENDENCE_AUDIT.md`) |
+| Gold-label policy | decided: unchanged for cycle 2 (`docs/THREADMIND_GOLD_LABEL_POLICY.md`) |
+| Held-out guard in training/upload scripts | completed (`src/threadmind/dataset/guards.py`) |
+| Three-model validation evaluation config | prepared (`config/evaluation_validation_v1.yaml`, `scripts/evaluate_validation.py`); no model run |
+| Targeted training rows (generator_v3_targeted) | planned; not started |
+| Train v2 upload, AutoScientist run, new Kaggle evaluations | require approval |
+| Release (Hugging Face, Kaggle) | pending: base identity, data licence, approval (`docs/THREADMIND_RELEASE_CHECKLIST.md`) |
