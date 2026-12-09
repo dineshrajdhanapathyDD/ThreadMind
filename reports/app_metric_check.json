@@ -1,0 +1,188 @@
+{
+  "page": "/evaluation",
+  "selected_stage": "full",
+  "rows": 15,
+  "mismatches": 0,
+  "checks": [
+    {
+      "metric": "JSON parse success",
+      "shown": {
+        "baseline": "1.000",
+        "threadmind": "1.000"
+      },
+      "expected": {
+        "baseline": "1.000",
+        "threadmind": "1.000"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Strict JSON validity",
+      "shown": {
+        "baseline": "0.595",
+        "threadmind": "1.000"
+      },
+      "expected": {
+        "baseline": "0.595",
+        "threadmind": "1.000"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Schema validity",
+      "shown": {
+        "baseline": "0.380",
+        "threadmind": "0.990"
+      },
+      "expected": {
+        "baseline": "0.380",
+        "threadmind": "0.990"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Relationship macro-F1",
+      "shown": {
+        "baseline": "0.396",
+        "threadmind": "0.971"
+      },
+      "expected": {
+        "baseline": "0.396",
+        "threadmind": "0.971"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Relationship precision",
+      "shown": {
+        "baseline": "0.377",
+        "threadmind": "0.974"
+      },
+      "expected": {
+        "baseline": "0.377",
+        "threadmind": "0.974"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Relationship recall",
+      "shown": {
+        "baseline": "0.445",
+        "threadmind": "0.974"
+      },
+      "expected": {
+        "baseline": "0.445",
+        "threadmind": "0.974"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Claim extraction F1",
+      "shown": {
+        "baseline": "0.399",
+        "threadmind": "0.896"
+      },
+      "expected": {
+        "baseline": "0.399",
+        "threadmind": "0.896"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Evidence attribution precision",
+      "shown": {
+        "baseline": "0.638",
+        "threadmind": "0.963"
+      },
+      "expected": {
+        "baseline": "0.638",
+        "threadmind": "0.963"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Evidence attribution accuracy (recall)",
+      "shown": {
+        "baseline": "0.648",
+        "threadmind": "0.968"
+      },
+      "expected": {
+        "baseline": "0.648",
+        "threadmind": "0.968"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Evidence status accuracy",
+      "shown": {
+        "baseline": "0.638",
+        "threadmind": "0.928"
+      },
+      "expected": {
+        "baseline": "0.638",
+        "threadmind": "0.928"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Contradiction F1 (example)",
+      "shown": {
+        "baseline": "0.680",
+        "threadmind": "0.942"
+      },
+      "expected": {
+        "baseline": "0.680",
+        "threadmind": "0.942"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Contradiction F1 (pair)",
+      "shown": {
+        "baseline": "0.538",
+        "threadmind": "0.925"
+      },
+      "expected": {
+        "baseline": "0.538",
+        "threadmind": "0.925"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Unsupported claim rate",
+      "shown": {
+        "baseline": "0.0065",
+        "threadmind": "0.0017"
+      },
+      "expected": {
+        "baseline": "0.0065",
+        "threadmind": "0.0017"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Invalid source ID rate",
+      "shown": {
+        "baseline": "0.0000",
+        "threadmind": "0.0000"
+      },
+      "expected": {
+        "baseline": "0.0000",
+        "threadmind": "0.0000"
+      },
+      "ok": true
+    },
+    {
+      "metric": "Confidence accuracy",
+      "shown": {
+        "baseline": "0.615",
+        "threadmind": "0.935"
+      },
+      "expected": {
+        "baseline": "0.615",
+        "threadmind": "0.935"
+      },
+      "ok": true
+    }
+  ]
+}
