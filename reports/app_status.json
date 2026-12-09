@@ -1,0 +1,69 @@
+{
+  "_note": "Run statuses that can only be read from Kaggle. Recorded by hand from `kaggle kernels status` / `kaggle quota` output; the app shows the recorded time with each value.",
+  "kaggle_gpu_quota": {
+    "used_hours": 7.78,
+    "remaining_hours": 22.22,
+    "total_hours": 30.0,
+    "refresh_at": "2026-12-12T00:00:00Z",
+    "checked_at": "2026-12-09T15:33:25Z"
+  },
+  "runs": [
+    {
+      "key": "baseline_smoke",
+      "label": "Baseline smoke (5, balanced)",
+      "stage": "smoke",
+      "model": "baseline",
+      "kernel": "threadmind-eval-baseline-smoke",
+      "status": "completed",
+      "completed_at": "2026-12-07T20:11:30Z"
+    },
+    {
+      "key": "threadmind_smoke",
+      "label": "ThreadMind smoke (5)",
+      "stage": "smoke",
+      "model": "threadmind",
+      "kernel": "threadmind-eval-threadmind-smoke",
+      "status": "completed",
+      "completed_at": "2026-12-08T06:24:03Z"
+    },
+    {
+      "key": "baseline_short",
+      "label": "Baseline 20-example",
+      "stage": "short",
+      "model": "baseline",
+      "kernel": "threadmind-eval-baseline-short",
+      "status": "completed",
+      "completed_at": null,
+      "note": "Completed while the stage was paused; observed COMPLETE at 2026-12-09T04:22:54Z"
+    },
+    {
+      "key": "threadmind_short",
+      "label": "ThreadMind 20-example",
+      "stage": "short",
+      "model": "threadmind",
+      "kernel": "threadmind-eval-trained-short",
+      "status": "completed",
+      "completed_at": "2026-12-09T04:59:22Z"
+    },
+    {
+      "key": "baseline_full",
+      "label": "Baseline 200-example",
+      "stage": "full",
+      "model": "baseline",
+      "kernel": "threadmind-eval-baseline-full",
+      "status": "completed",
+      "completed_at": "2026-12-09T09:13:11Z"
+    },
+    {
+      "key": "threadmind_full",
+      "label": "ThreadMind 200-example",
+      "stage": "full",
+      "model": "threadmind",
+      "kernel": "threadmind-eval-trained-full",
+      "status": "completed",
+      "completed_at": null,
+      "checked_at": "2026-12-09T15:33:25Z",
+      "note": "Observed COMPLETE at 2026-12-09T15:33:25Z (5-minute poll; previous RUNNING check 15:28:19Z). Outputs downloaded, verified and scored."
+    }
+  ]
+}
