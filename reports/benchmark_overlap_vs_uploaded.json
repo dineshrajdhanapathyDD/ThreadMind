@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-07T18:36:10.336519+00:00",
+  "uploaded_file": "data\\training\\uploaded\\6e630b74-c294-474e-a5ee-6dcec19a1eb0.jsonl",
+  "uploaded_sha256": "b9e5e738b98d524c63419304906f9ed098e6060e4666ce50acccd61dc2b8cbf9",
+  "training_rows": 1020,
+  "benchmark_rows": 200,
+  "identical_prompts": 0,
+  "identical_completions": 0,
+  "benchmark_topic_terms_found_in_training_text": [],
+  "training_topic_terms_found_in_benchmark_text": [],
+  "max_record_3gram_jaccard": 0.105,
+  "no_overlap": true
+}

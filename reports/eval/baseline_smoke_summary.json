@@ -1,0 +1,267 @@
+{
+  "ingested_at": "2026-12-07T20:12:45.945435+00:00",
+  "label": "baseline",
+  "stage": "smoke",
+  "archived_zip": "reports\\eval\\archive\\baseline_smoke_20261207T201245Z.zip",
+  "archived_zip_sha256": "e7a96d5d73d2960adaa68cb9de01f91ad82617cd7ec33a606be6feb2f834df0e",
+  "outputs_sha256": "4d9f4ad595765e146ff5c0c2349a32b796ee218458e3d29e7edf3cd342403be8",
+  "problems": [],
+  "environment": {
+    "model_class": "AutoModelForImageTextToText",
+    "model_dtype": "torch.float16",
+    "gpu": {
+      "name": "Tesla T4",
+      "total_memory_gib": 14.56,
+      "count": 2,
+      "capability": "7.5"
+    },
+    "device": "Tesla T4",
+    "load_seconds": 86.9,
+    "gpu_memory_after_load_gib": 8.46,
+    "seconds_total": 433.9,
+    "torch": "2.11.0+cu130",
+    "transformers": "5.27.0",
+    "peft": null,
+    "model_load_fallback_errors": []
+  },
+  "per_example": [
+    {
+      "example_id": "TM-BENCH-0001",
+      "category": "relationship_linking",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [
+        "research_progression/0/step: 'Initial observation of heat pre-exposure effect in laboratory strains.' is not of type 'integer'",
+        "research_progression/1/step: 'Replication in industrial strain context.' is not of type 'integer'",
+        "research_progression/2/step: 'Investigation of augmentation via trehalose.' is not of type 'integer'"
+      ],
+      "predicted_claims": 4,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 3,
+      "ids_referenced": 34,
+      "ids_not_supplied": [],
+      "prompt_tokens": 544,
+      "output_tokens": 1053,
+      "seconds": 181.82,
+      "tokens_per_second": 5.79,
+      "peak_gpu_memory_gib": 8.78,
+      "hit_max_tokens": false,
+      "output_preview": "{\n  \"research_question\": \"How does mild heat pre-exposure affect cell survival in synthetic yeast cultures, and does trehalose supplementation enhance this effect?\",\n  \"main_claims\": [\n    {\n      \"claim\": \"Mild heat pre-exposure (45.6%) increases cell survival after heat shock compared to no pre-exposure (22.4%) in synthetic laboratory strain cultures.\",\n      \"source_ids\": [\"P004\"],\n      \"evidence_status\": \"supported\"\n    },\n    {\n      \"claim\": \"Trehalose supplementation augments the survival benefit of heat pre-exposure, increasing survival from 45.6% to 54.3% in synthetic laboratory stra"
+    },
+    {
+      "example_id": "TM-BENCH-0041",
+      "category": "claim_evidence_extraction",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [
+        "research_progression/0/step: 'Initial measurement of deterrent efficacy' is not of type 'integer'",
+        "research_progression/1/step: 'Methodological review' is not of type 'integer'",
+        "research_progression/2/step: 'Extension with curtailment' is not of type 'integer'"
+      ],
+      "predicted_claims": 3,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 2,
+      "ids_referenced": 29,
+      "ids_not_supplied": [],
+      "prompt_tokens": 408,
+      "output_tokens": 808,
+      "seconds": 51.45,
+      "tokens_per_second": 15.71,
+      "peak_gpu_memory_gib": 8.62,
+      "hit_max_tokens": false,
+      "output_preview": "{\n  \"research_question\": \"How do ultrasonic deterrents and operational curtailment affect bat fatalities per turbine per season in forested-ridge wind farms?\",\n  \"main_claims\": [\n    {\n      \"claim\": \"Ultrasonic deterrents reduce bat fatalities compared to turbines without deterrents.\",\n      \"source_ids\": [\"P001\"],\n      \"evidence_status\": \"supported\"\n    },\n    {\n      \"claim\": \"Outcome assessors knew which condition each unit received in the P001 study.\",\n      \"source_ids\": [\"P002\"],\n      \"evidence_status\": \"disputed\"\n    },\n    {\n      \"claim\": \"Augmenting the P001 configuration with cur"
+    },
+    {
+      "example_id": "TM-BENCH-0081",
+      "category": "conflicting_findings",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [],
+      "predicted_claims": 3,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 2,
+      "ids_referenced": 39,
+      "ids_not_supplied": [],
+      "prompt_tokens": 430,
+      "output_tokens": 1123,
+      "seconds": 70.95,
+      "tokens_per_second": 15.83,
+      "peak_gpu_memory_gib": 8.65,
+      "hit_max_tokens": false,
+      "output_preview": "{\n  \"research_question\": \"Does learned cardinality estimation provide a runtime reduction advantage over histogram-based estimation on a synthetic star-schema analytics workload?\",\n  \"main_claims\": [\n    {\n      \"claim\": \"Learned cardinality estimation yields a 13.9% total workload runtime reduction compared to histogram-based estimation (0.0%) on a synthetic star-schema analytics workload.\",\n      \"source_ids\": [\n        \"P003\"\n      ],\n      \"evidence_status\": \"disputed\"\n    },\n    {\n      \"claim\": \"Re-running the experiment from P003 under original conditions yielded a -3.9% reduction for l"
+    },
+    {
+      "example_id": "TM-BENCH-0121",
+      "category": "limitations_follow_up",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [
+        "research_progression/0/step: 'Initial investigation with limited sample size' is not of type 'integer'",
+        "research_progression/1/step: 'Replication with increased sample size' is not of type 'integer'",
+        "research_progression/2/step: 'Extension of experimental design' is not of type 'integer'"
+      ],
+      "predicted_claims": 4,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 1,
+      "ids_referenced": 50,
+      "ids_not_supplied": [],
+      "prompt_tokens": 502,
+      "output_tokens": 1181,
+      "seconds": 74.42,
+      "tokens_per_second": 15.87,
+      "peak_gpu_memory_gib": 8.66,
+      "hit_max_tokens": false,
+      "output_preview": "{\n  \"research_question\": \"How does the application of reflective glacier covers affect summer melt reduction in synthetic alpine glacier tongues, and how does this effect vary with experimental design and sample size?\",\n  \"main_claims\": [\n    {\n      \"claim\": \"Reflective glacier covers significantly reduce summer melt compared to uncovered ice in synthetic alpine glacier tongues.\",\n      \"source_ids\": [\"P001\", \"P002\", \"P003\"],\n      \"evidence_status\": \"supported\"\n    },\n    {\n      \"claim\": \"The magnitude of melt reduction is highly dependent on the specific experimental configuration, such as"
+    },
+    {
+      "example_id": "TM-BENCH-0161",
+      "category": "missing_evidence_uncertainty",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [],
+      "predicted_claims": 2,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 1,
+      "ids_referenced": 31,
+      "ids_not_supplied": [],
+      "prompt_tokens": 461,
+      "output_tokens": 868,
+      "seconds": 55.19,
+      "tokens_per_second": 15.73,
+      "peak_gpu_memory_gib": 8.63,
+      "hit_max_tokens": false,
+      "output_preview": "{\n  \"research_question\": \"Does iterative model-based imputation improve downstream classification accuracy compared to mean imputation in datasets with missing values?\",\n  \"main_claims\": [\n    {\n      \"claim\": \"Iterative model-based imputation yields higher downstream classification accuracy than mean imputation.\",\n      \"source_ids\": [\n        \"P002\",\n        \"P004\"\n      ],\n      \"evidence_status\": \"supported\"\n    },\n    {\n      \"claim\": \"Iterative model-based imputation could be applied to survey data cleaning.\",\n      \"source_ids\": [\n        \"P001\"\n      ],\n      \"evidence_status\": \"uncert"
+    }
+  ],
+  "metrics": {
+    "examples": 5,
+    "missing_outputs": 0,
+    "json_validity_strict": 1.0,
+    "json_validity_lenient": 1.0,
+    "schema_validity": 0.4,
+    "relationship_micro": {
+      "precision": 0.5556,
+      "recall": 0.7692,
+      "f1": 0.6452,
+      "tp": 10,
+      "fp": 8,
+      "fn": 3
+    },
+    "relationship_pair_label_accuracy": 0.7692,
+    "claim_extraction": {
+      "precision": 0.3125,
+      "recall": 0.3571,
+      "f1": 0.3333,
+      "tp": 5,
+      "fp": 11,
+      "fn": 9
+    },
+    "evidence_attribution_accuracy": 0.6429,
+    "evidence_attribution_precision": 0.5625,
+    "evidence_status_accuracy_on_matched": 0.5556,
+    "unsupported_claim_rate": 0.0,
+    "hallucinated_id_rate": 0.0,
+    "contradiction_detection_example": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    "contradiction_pairs": {
+      "precision": 0.25,
+      "recall": 1.0,
+      "f1": 0.4,
+      "tp": 1,
+      "fp": 3,
+      "fn": 0
+    },
+    "overall_confidence_accuracy": 0.6,
+    "relationship_macro_f1": 0.6463,
+    "relationship_per_label": {
+      "supports": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "contradicts": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "extends": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "replicates": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "tp": 1,
+        "fp": 2,
+        "fn": 0
+      },
+      "critiques": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571,
+        "tp": 3,
+        "fp": 1,
+        "fn": 0
+      },
+      "uses_same_method": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "follow_up": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667,
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "unrelated": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "tp": 1,
+        "fp": 2,
+        "fn": 0
+      },
+      "insufficient_evidence": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3
+      }
+    },
+    "macro_f1_labels": [
+      "contradicts",
+      "extends",
+      "replicates",
+      "critiques",
+      "follow_up",
+      "unrelated",
+      "insufficient_evidence"
+    ]
+  },
+  "note": "Smoke stage = 5 examples; metrics are a functional check, not a result to report."
+}

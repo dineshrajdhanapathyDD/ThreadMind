@@ -1,0 +1,19 @@
+{
+  "rows": 1020,
+  "columns": [
+    "enhanced_completion",
+    "enhanced_prompt",
+    "original_completion",
+    "original_prompt"
+  ],
+  "non_empty_prompt": 1020,
+  "non_empty_completion": 1020,
+  "completion_is_json": 1020,
+  "chars_prompt_plus_completion": {
+    "min": 3216,
+    "median": 4287,
+    "max": 6202
+  },
+  "est_tokens_max_at_3_chars_per_token": 2067,
+  "note": "Token estimate uses 3 chars/token (conservative). Exact count needs the Qwen tokenizer."
+}

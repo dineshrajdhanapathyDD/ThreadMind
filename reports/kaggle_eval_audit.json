@@ -1,0 +1,117 @@
+{
+  "audited_at": "2026-12-09T05:21:37.668075+00:00",
+  "checks": {
+    "files_exist_and_readable": {
+      "pass": true,
+      "detail": {
+        "zip": true,
+        "notebook": true,
+        "evaluation_kaggle.yaml": true,
+        "evaluation.yaml": true,
+        "run_inference.py": true,
+        "benchmark": true,
+        "evaluate_model.py": true,
+        "compare_baseline.py": true,
+        "metrics.py": true,
+        "ingest_kaggle_outputs.py": true
+      }
+    },
+    "zip_contents_expected": {
+      "pass": true,
+      "detail": {
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    "manifest_sha256_matches_zip_entries": {
+      "pass": true,
+      "detail": {
+        "threadmind_bench_v1.jsonl": true,
+        "evaluation_kaggle.yaml": true,
+        "run_inference.py": true
+      }
+    },
+    "zip_entries_match_current_project_files": {
+      "pass": true,
+      "detail": {
+        "evaluation_kaggle.yaml": true,
+        "run_inference.py": true,
+        "threadmind_bench_v1.jsonl": true
+      }
+    },
+    "zip_has_no_adapter": {
+      "pass": true,
+      "detail": null
+    },
+    "no_secrets_or_credential_files_in_zip": {
+      "pass": true,
+      "detail": {
+        "pattern_hits": {},
+        "bad_names": []
+      }
+    },
+    "no_training_data_in_zip": {
+      "pass": true,
+      "detail": null
+    },
+    "kaggle_config_differs_from_aws_only_in_dtype": {
+      "pass": true,
+      "detail": [
+        {
+          "key": "model.dtype",
+          "kaggle": "float16",
+          "aws": "bfloat16"
+        }
+      ]
+    },
+    "benchmark_sha_matches_config": {
+      "pass": true,
+      "detail": null
+    },
+    "benchmark_200_rows_40_per_category": {
+      "pass": true,
+      "detail": null
+    },
+    "benchmark_separate_from_uploaded_training_data": {
+      "pass": true,
+      "detail": {
+        "identical_prompts": 0,
+        "identical_completions": 0,
+        "max_record_3gram_jaccard": 0.105
+      }
+    },
+    "notebook_paths_match_zip_files": {
+      "pass": true,
+      "detail": [
+        "config/evaluation_kaggle.yaml",
+        "data/benchmarks/threadmind_bench_v1.jsonl",
+        "scripts/run_inference.py"
+      ]
+    },
+    "notebook_uses_kaggle_config": {
+      "pass": true,
+      "detail": null
+    },
+    "notebook_is_baseline_only": {
+      "pass": true,
+      "detail": null
+    },
+    "notebook_uses_smoke_stage_only": {
+      "pass": true,
+      "detail": null
+    }
+  },
+  "zip": {
+    "file": "kaggle\\threadmind-eval-inputs.zip",
+    "sha256": "c7bd02ef0591d38e552f20ae3903946c7db1757e9654e6a3a4a5d79eb851fbe5",
+    "bytes": 112268,
+    "entries": [
+      "MANIFEST.json",
+      "evaluation_kaggle.yaml",
+      "run_inference.py",
+      "threadmind_bench_v1.jsonl"
+    ]
+  },
+  "identical_settings_note": "Baseline and ThreadMind both run run_inference.py with the same YAML; only --adapter-dir differs. compare_baseline.py refuses runs whose recorded configs differ.",
+  "all_pass": true
+}

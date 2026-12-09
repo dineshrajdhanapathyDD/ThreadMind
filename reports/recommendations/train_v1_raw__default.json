@@ -1,0 +1,28 @@
+{
+  "retrieved_at": "2026-12-07T12:40:17.399851+00:00",
+  "dataset_key": "train_v1_raw",
+  "dataset_id": "6e630b74-c294-474e-a5ee-6dcec19a1eb0",
+  "dataset_row_count": 1020,
+  "configured_column_mapping": null,
+  "requested_model": null,
+  "recommendation": {
+    "model": "Qwen/Qwen3.5-4B",
+    "hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 1.0,
+      "learning_rate": 5e-05,
+      "batch_size": "max",
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.0,
+      "lora_trainable_modules": "all-linear",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.03,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.0,
+      "train_on_inputs": false
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0175",
+  "output": "{\n  \"research_question\": \"What is the relationship between melody length and listener ratings?\",\n  \"main_claims\": [\n    {\n      \"claim\": \"Melody length produces changes in listener rating.\",\n      \"source_ids\": [\"P001\"],\n      \"evidence_status\": \"uncertain\"\n    },\n    {\n      \"claim\": \"Higher melody length co-occurs with higher listener rating.\",\n      \"source_ids\": [\"P003\"],\n      \"evidence_status\": \"supported\"\n    }\n  ],\n  \"relationships\": [\n    {\n      \"source_id\": \"P001\",\n      \"target_id\": \"P003\",\n      \"relationship\": \"uses_same_method\",\n      \"explanation\": \"P001 explicitly states it draws on P003 to assert its claim about melody length.\"\n    }\n  ],\n  \"limitations\": [\n    {\n      \"limitation\": \"No measurements were provided to support the assertion in P001.\",\n      \"source_ids\": [\"P001\"]\n    },\n    {\n      \"limitation\": \"The survey in P003 was cross-sectional with no manipulation of variables.\",\n      \"source_ids\": [\"P003\"]\n    }\n  ],\n  \"contradictions\": [],\n  \"research_progression\": [\n    {\n      \"step\": \"Initial data collection via cross-sectional survey.\",\n      \"source_id\": \"P003\",\n      \"description\": \"Survey data collected from 66 sites with 120 non-musicians showing a correlation between melody length and ratings.\"\n    },\n    {\n      \"step\": \"Commentary based on initial findings.\",\n      \"source_id\": \"P001\",\n      \"description\": \"A 2016 commentary asserts that melody length produces changes in ratings, citing P003 but providing no new measurements.\"\n    }\n  ],\n  \"unresolved_questions\": [\n    {\n      \"question\": \"Does melody length causally produce changes in listener rating, or is the relationship merely correlational?\",\n      \"source_ids\": [\"P001\", \"P003\"]\n    }\n  ],\n  \"overall_confidence\": \"low\"\n}\n",
+  "prompt_tokens": 389,
+  "output_tokens": 508,
+  "hit_max_tokens": false,
+  "seconds": 32.29,
+  "tokens_per_second": 15.73,
+  "peak_gpu_memory_gib": 8.59
+}

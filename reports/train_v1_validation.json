@@ -1,0 +1,22 @@
+{
+  "dataset": "data\\training\\threadmind_train_v1.jsonl",
+  "validated_at": "2026-12-07T12:32:42.322927+00:00",
+  "rows": 1020,
+  "json_parse_errors": [],
+  "rows_with_errors": 0,
+  "rows_passing_automatic_checks": 1020,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors_by_code": {},
+  "warnings_by_code": {},
+  "near_duplicates": [],
+  "human_review": {
+    "accept": 0,
+    "fix": 0,
+    "reject": 0,
+    "unreviewed": 1020,
+    "invalid_verdict": 0
+  },
+  "note": "Automatic checks test structure and internal consistency only. A row is scientifically acceptable only after a human reviewer marks it 'accept' in the review CSV.",
+  "issues": []
+}

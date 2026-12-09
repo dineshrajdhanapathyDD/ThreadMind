@@ -1,0 +1,28 @@
+[project]
+name = "threadmind"
+version = "0.1.0"
+description = "ThreadMind: scientific research knowledge reconstruction model (dataset, validation and evaluation tooling)"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "jsonschema>=4.0",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+adaption = ["adaption>=0.20.0"]
+dev = ["pytest>=7.0"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"threadmind.schemas" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

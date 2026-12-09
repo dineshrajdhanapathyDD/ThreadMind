@@ -1,0 +1,27 @@
+# ThreadMind dataset configuration
+seed_dataset:
+  name: ThreadMind-Research-100
+  version: threadmind-research-100-v0.1
+  generator_seed: 20261207
+  per_category: 20
+  output: data/synthetic/threadmind_research_100.jsonl
+  synthetic: true          # every record is invented; no real publications
+
+validation:
+  near_duplicate_jaccard: 0.85
+  report: reports/dataset_validation.json
+  review_queue: data/review/review_queue.csv
+
+adaption:
+  # Columns used when the dataset is uploaded (Stage 5). Field names verified against
+  # adaption 0.20.0 (datasets.upload_file / datasets.adapt column_mapping).
+  column_mapping:
+    prompt: prompt
+    completion: completion
+  blueprint_file: config/blueprint.md
+  training_type: instruction_dataset
+
+benchmark:
+  # Built in Stage 8 from a separate topic bank and separate instruction phrasings.
+  size: 200
+  per_category: 40

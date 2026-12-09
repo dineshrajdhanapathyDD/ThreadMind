@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-12-07T20:15:05.990385+00:00",
+  "public_repo": "Qwen/Qwen3.5-4B@851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "files": [
+    {
+      "file": "README.md",
+      "in_public_repo": true,
+      "identical": false,
+      "local_bytes": 5101,
+      "public_bytes": 77661
+    },
+    {
+      "file": "adapter_config.json",
+      "in_public_repo": false
+    },
+    {
+      "file": "adapter_model.safetensors",
+      "in_public_repo": false
+    },
+    {
+      "file": "chat_template.jinja",
+      "in_public_repo": true,
+      "identical": false,
+      "local_bytes": 7651,
+      "public_bytes": 7756
+    },
+    {
+      "file": "config.json",
+      "in_public_repo": true,
+      "identical": false,
+      "local_bytes": 2939,
+      "public_bytes": 3161
+    },
+    {
+      "file": "preprocessor_config.json",
+      "in_public_repo": true,
+      "identical": false,
+      "local_bytes": 443,
+      "public_bytes": 390
+    },
+    {
+      "file": "processor_config.json",
+      "in_public_repo": false
+    },
+    {
+      "file": "special_tokens_map.json",
+      "in_public_repo": false
+    },
+    {
+      "file": "tokenizer.json",
+      "in_public_repo": true,
+      "identical": false,
+      "local_bytes": 19989325,
+      "public_bytes": 12807982
+    },
+    {
+      "file": "tokenizer_config.json",
+      "in_public_repo": true,
+      "identical": false,
+      "local_bytes": 1192,
+      "public_bytes": 16710
+    },
+    {
+      "file": "trainer_state.json",
+      "in_public_repo": false
+    }
+  ],
+  "note": "Identical tokenizer/config files do not prove identical base weights."
+}

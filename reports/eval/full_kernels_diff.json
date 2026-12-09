@@ -1,0 +1,20 @@
+{
+  "baseline": "kaggle\\push\\kernel_baseline_full",
+  "trained": "kaggle\\push\\kernel_trained_full",
+  "code_diff_after_label_normalisation": [
+    "-ADAPTER = None",
+    "+ADAPTER = os.path.dirname(find('adapter_config.json'))",
+    "-!python scripts/run_inference.py --label LABEL --stage full --config config/evaluation_kaggle.yaml",
+    "+!python scripts/run_inference.py --label LABEL --adapter-dir \"$ADAPTER\" --stage full --config config/evaluation_kaggle.yaml"
+  ],
+  "only_adapter_lines_differ": true,
+  "dataset_sources": {
+    "baseline": [
+      "dineshrajdhanapathy/threadmind-eval-inputs"
+    ],
+    "trained": [
+      "dineshrajdhanapathy/threadmind-eval-inputs",
+      "dineshrajdhanapathy/threadmind-lora-adapter-v1"
+    ]
+  }
+}

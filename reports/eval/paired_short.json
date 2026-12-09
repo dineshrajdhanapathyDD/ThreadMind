@@ -1,0 +1,2614 @@
+{
+  "stage": "short",
+  "examples": 20,
+  "example_ids": [
+    "TM-BENCH-0001",
+    "TM-BENCH-0002",
+    "TM-BENCH-0003",
+    "TM-BENCH-0004",
+    "TM-BENCH-0041",
+    "TM-BENCH-0042",
+    "TM-BENCH-0043",
+    "TM-BENCH-0044",
+    "TM-BENCH-0081",
+    "TM-BENCH-0082",
+    "TM-BENCH-0083",
+    "TM-BENCH-0084",
+    "TM-BENCH-0121",
+    "TM-BENCH-0122",
+    "TM-BENCH-0123",
+    "TM-BENCH-0124",
+    "TM-BENCH-0161",
+    "TM-BENCH-0162",
+    "TM-BENCH-0163",
+    "TM-BENCH-0164"
+  ],
+  "metrics": {
+    "baseline": {
+      "overall": {
+        "examples": 20,
+        "missing_outputs": 0,
+        "json_validity_strict": 0.9,
+        "json_validity_lenient": 1.0,
+        "schema_validity": 0.55,
+        "relationship_micro": {
+          "precision": 0.4462,
+          "recall": 0.58,
+          "f1": 0.5043,
+          "tp": 29,
+          "fp": 36,
+          "fn": 21
+        },
+        "relationship_pair_label_accuracy": 0.58,
+        "claim_extraction": {
+          "precision": 0.3548,
+          "recall": 0.386,
+          "f1": 0.3697,
+          "tp": 22,
+          "fp": 40,
+          "fn": 35
+        },
+        "evidence_attribution_accuracy": 0.6316,
+        "evidence_attribution_precision": 0.5968,
+        "evidence_status_accuracy_on_matched": 0.6111,
+        "unsupported_claim_rate": 0.0,
+        "hallucinated_id_rate": 0.0,
+        "contradiction_detection_example": {
+          "precision": 0.4444,
+          "recall": 1.0,
+          "f1": 0.6154,
+          "tp": 4,
+          "fp": 5,
+          "fn": 0
+        },
+        "contradiction_pairs": {
+          "precision": 0.3077,
+          "recall": 1.0,
+          "f1": 0.4706,
+          "tp": 4,
+          "fp": 9,
+          "fn": 0
+        },
+        "overall_confidence_accuracy": 0.6,
+        "relationship_macro_f1": 0.5048,
+        "relationship_per_label": {
+          "supports": {
+            "precision": 0.3333,
+            "recall": 0.3333,
+            "f1": 0.3333,
+            "tp": 1,
+            "fp": 2,
+            "fn": 2
+          },
+          "contradicts": {
+            "precision": 0.6667,
+            "recall": 0.5,
+            "f1": 0.5714,
+            "tp": 2,
+            "fp": 1,
+            "fn": 2
+          },
+          "extends": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "replicates": {
+            "precision": 0.4167,
+            "recall": 1.0,
+            "f1": 0.5882,
+            "tp": 5,
+            "fp": 7,
+            "fn": 0
+          },
+          "critiques": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "tp": 6,
+            "fp": 4,
+            "fn": 0
+          },
+          "uses_same_method": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 11,
+            "fn": 2
+          },
+          "follow_up": {
+            "precision": 0.6667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "tp": 4,
+            "fp": 2,
+            "fn": 0
+          },
+          "unrelated": {
+            "precision": 0.3571,
+            "recall": 0.8333,
+            "f1": 0.5,
+            "tp": 5,
+            "fp": 9,
+            "fn": 1
+          },
+          "insufficient_evidence": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 14
+          }
+        },
+        "macro_f1_labels": [
+          "supports",
+          "contradicts",
+          "extends",
+          "replicates",
+          "critiques",
+          "uses_same_method",
+          "follow_up",
+          "unrelated",
+          "insufficient_evidence"
+        ]
+      },
+      "by_category": {
+        "claim_evidence_extraction": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 0.75,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 0.5,
+          "relationship_micro": {
+            "precision": 0.4545,
+            "recall": 0.7143,
+            "f1": 0.5556,
+            "tp": 5,
+            "fp": 6,
+            "fn": 2
+          },
+          "relationship_pair_label_accuracy": 0.7143,
+          "claim_extraction": {
+            "precision": 0.3636,
+            "recall": 0.3636,
+            "f1": 0.3636,
+            "tp": 4,
+            "fp": 7,
+            "fn": 7
+          },
+          "evidence_attribution_accuracy": 0.6364,
+          "evidence_attribution_precision": 0.6364,
+          "evidence_status_accuracy_on_matched": 0.5714,
+          "unsupported_claim_rate": 0.0,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 0.75
+        },
+        "conflicting_findings": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 1.0,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 0.5,
+          "relationship_micro": {
+            "precision": 0.4167,
+            "recall": 0.5556,
+            "f1": 0.4762,
+            "tp": 5,
+            "fp": 7,
+            "fn": 4
+          },
+          "relationship_pair_label_accuracy": 0.5556,
+          "claim_extraction": {
+            "precision": 0.3333,
+            "recall": 0.3333,
+            "f1": 0.3333,
+            "tp": 4,
+            "fp": 8,
+            "fn": 8
+          },
+          "evidence_attribution_accuracy": 0.6667,
+          "evidence_attribution_precision": 0.6667,
+          "evidence_status_accuracy_on_matched": 0.5,
+          "unsupported_claim_rate": 0.0,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 0.5
+        },
+        "limitations_follow_up": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 1.0,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 0.5,
+          "relationship_micro": {
+            "precision": 0.6,
+            "recall": 0.8182,
+            "f1": 0.6923,
+            "tp": 9,
+            "fp": 6,
+            "fn": 2
+          },
+          "relationship_pair_label_accuracy": 0.8182,
+          "claim_extraction": {
+            "precision": 0.3333,
+            "recall": 0.4167,
+            "f1": 0.3704,
+            "tp": 5,
+            "fp": 10,
+            "fn": 7
+          },
+          "evidence_attribution_accuracy": 0.5833,
+          "evidence_attribution_precision": 0.5333,
+          "evidence_status_accuracy_on_matched": 0.7143,
+          "unsupported_claim_rate": 0.0,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 4,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 1.0
+        },
+        "missing_evidence_uncertainty": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 0.75,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 0.75,
+          "relationship_micro": {
+            "precision": 0.0833,
+            "recall": 0.125,
+            "f1": 0.1,
+            "tp": 1,
+            "fp": 11,
+            "fn": 7
+          },
+          "relationship_pair_label_accuracy": 0.125,
+          "claim_extraction": {
+            "precision": 0.3636,
+            "recall": 0.3333,
+            "f1": 0.3478,
+            "tp": 4,
+            "fp": 7,
+            "fn": 8
+          },
+          "evidence_attribution_accuracy": 0.75,
+          "evidence_attribution_precision": 0.8182,
+          "evidence_status_accuracy_on_matched": 0.4444,
+          "unsupported_claim_rate": 0.0,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 0.5
+        },
+        "relationship_linking": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 1.0,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 0.5,
+          "relationship_micro": {
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1": 0.6,
+            "tp": 9,
+            "fp": 6,
+            "fn": 6
+          },
+          "relationship_pair_label_accuracy": 0.6,
+          "claim_extraction": {
+            "precision": 0.3846,
+            "recall": 0.5,
+            "f1": 0.4348,
+            "tp": 5,
+            "fp": 8,
+            "fn": 5
+          },
+          "evidence_attribution_accuracy": 0.5,
+          "evidence_attribution_precision": 0.3846,
+          "evidence_status_accuracy_on_matched": 1.0,
+          "unsupported_claim_rate": 0.0,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 0.25
+        }
+      }
+    },
+    "threadmind": {
+      "overall": {
+        "examples": 20,
+        "missing_outputs": 0,
+        "json_validity_strict": 1.0,
+        "json_validity_lenient": 1.0,
+        "schema_validity": 1.0,
+        "relationship_micro": {
+          "precision": 0.9804,
+          "recall": 1.0,
+          "f1": 0.9901,
+          "tp": 50,
+          "fp": 1,
+          "fn": 0
+        },
+        "relationship_pair_label_accuracy": 1.0,
+        "claim_extraction": {
+          "precision": 0.9123,
+          "recall": 0.9123,
+          "f1": 0.9123,
+          "tp": 52,
+          "fp": 5,
+          "fn": 5
+        },
+        "evidence_attribution_accuracy": 0.9825,
+        "evidence_attribution_precision": 0.9825,
+        "evidence_status_accuracy_on_matched": 0.9286,
+        "unsupported_claim_rate": 0.0175,
+        "hallucinated_id_rate": 0.0,
+        "contradiction_detection_example": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "contradiction_pairs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "overall_confidence_accuracy": 0.9,
+        "relationship_macro_f1": 0.9962,
+        "relationship_per_label": {
+          "supports": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0
+          },
+          "contradicts": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "extends": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "replicates": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "critiques": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "uses_same_method": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "follow_up": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "unrelated": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "insufficient_evidence": {
+            "precision": 0.9333,
+            "recall": 1.0,
+            "f1": 0.9655,
+            "tp": 14,
+            "fp": 1,
+            "fn": 0
+          }
+        },
+        "macro_f1_labels": [
+          "supports",
+          "contradicts",
+          "extends",
+          "replicates",
+          "critiques",
+          "uses_same_method",
+          "follow_up",
+          "unrelated",
+          "insufficient_evidence"
+        ]
+      },
+      "by_category": {
+        "claim_evidence_extraction": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 1.0,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 1.0,
+          "relationship_micro": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1": 0.9333,
+            "tp": 7,
+            "fp": 1,
+            "fn": 0
+          },
+          "relationship_pair_label_accuracy": 1.0,
+          "claim_extraction": {
+            "precision": 0.9,
+            "recall": 0.8182,
+            "f1": 0.8571,
+            "tp": 9,
+            "fp": 1,
+            "fn": 2
+          },
+          "evidence_attribution_accuracy": 0.9091,
+          "evidence_attribution_precision": 1.0,
+          "evidence_status_accuracy_on_matched": 0.9,
+          "unsupported_claim_rate": 0.0,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 0.75
+        },
+        "conflicting_findings": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 1.0,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 1.0,
+          "relationship_micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 9,
+            "fp": 0,
+            "fn": 0
+          },
+          "relationship_pair_label_accuracy": 1.0,
+          "claim_extraction": {
+            "precision": 0.8333,
+            "recall": 0.8333,
+            "f1": 0.8333,
+            "tp": 10,
+            "fp": 2,
+            "fn": 2
+          },
+          "evidence_attribution_accuracy": 1.0,
+          "evidence_attribution_precision": 1.0,
+          "evidence_status_accuracy_on_matched": 0.8333,
+          "unsupported_claim_rate": 0.0,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 1.0
+        },
+        "limitations_follow_up": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 1.0,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 1.0,
+          "relationship_micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "relationship_pair_label_accuracy": 1.0,
+          "claim_extraction": {
+            "precision": 0.8462,
+            "recall": 0.9167,
+            "f1": 0.88,
+            "tp": 11,
+            "fp": 2,
+            "fn": 1
+          },
+          "evidence_attribution_accuracy": 1.0,
+          "evidence_attribution_precision": 0.9231,
+          "evidence_status_accuracy_on_matched": 0.9167,
+          "unsupported_claim_rate": 0.0769,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 0.75
+        },
+        "missing_evidence_uncertainty": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 1.0,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 1.0,
+          "relationship_micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 8,
+            "fp": 0,
+            "fn": 0
+          },
+          "relationship_pair_label_accuracy": 1.0,
+          "claim_extraction": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 12,
+            "fp": 0,
+            "fn": 0
+          },
+          "evidence_attribution_accuracy": 1.0,
+          "evidence_attribution_precision": 1.0,
+          "evidence_status_accuracy_on_matched": 1.0,
+          "unsupported_claim_rate": 0.0,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 1.0
+        },
+        "relationship_linking": {
+          "examples": 4,
+          "missing_outputs": 0,
+          "json_validity_strict": 1.0,
+          "json_validity_lenient": 1.0,
+          "schema_validity": 1.0,
+          "relationship_micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 15,
+            "fp": 0,
+            "fn": 0
+          },
+          "relationship_pair_label_accuracy": 1.0,
+          "claim_extraction": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "evidence_attribution_accuracy": 1.0,
+          "evidence_attribution_precision": 1.0,
+          "evidence_status_accuracy_on_matched": 1.0,
+          "unsupported_claim_rate": 0.0,
+          "hallucinated_id_rate": 0.0,
+          "contradiction_detection_example": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "contradiction_pairs": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "overall_confidence_accuracy": 1.0
+        }
+      }
+    }
+  },
+  "runtime": {
+    "baseline": {
+      "mean_seconds": 72.5,
+      "median_seconds": 63.6,
+      "mean_seconds_excl_first": 66.9,
+      "mean_tokens_per_second": 14.52,
+      "median_tokens_per_second": 15.19,
+      "mean_output_tokens": 1004.9,
+      "max_output_tokens": 1413,
+      "hit_max_tokens": 0,
+      "peak_gpu_memory_gib_max": 8.78
+    },
+    "threadmind": {
+      "mean_seconds": 59.4,
+      "median_seconds": 54.2,
+      "mean_seconds_excl_first": 53.4,
+      "mean_tokens_per_second": 10.88,
+      "median_tokens_per_second": 11.18,
+      "mean_output_tokens": 602.9,
+      "max_output_tokens": 789,
+      "hit_max_tokens": 0,
+      "peak_gpu_memory_gib_max": 8.94
+    }
+  },
+  "per_example": {
+    "TM-BENCH-0001": {
+      "category": "relationship_linking",
+      "scenario_variant": "base",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [
+          "research_progression/0/step: 'Initial observation of heat pre-exposure effect in laboratory strains.' is not of type 'integer'",
+          "research_progression/1/step: 'Replication in industrial strain context.' is not of type 'integer'",
+          "research_progression/2/step: 'Investigation of augmentation via trehalose.' is not of type 'integer'"
+        ],
+        "rel_missing": [
+          [
+            [
+              "P004",
+              "P005"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P004",
+              "P005"
+            ],
+            "uses_same_method"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 4,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [
+          [
+            "P003"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "high"
+        ]
+      }
+    },
+    "TM-BENCH-0002": {
+      "category": "relationship_linking",
+      "scenario_variant": "base",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [
+          "research_progression/0/step: 'Initial observation of growth-factor bath adoption for heart regeneration without fin data.' is not of type 'integer'",
+          "research_progression/1/step: 'First quantitative comparison of growth-factor bath vs. standard water in juvenile fish.' is not of type 'integer'",
+          "research_progression/2/step: 'Independent replication in adult fish cohort.' is not of type 'integer'",
+          "research_progression/3/step: 'Further replication with exact procedure application.' is not of type 'integer'"
+        ],
+        "rel_missing": [
+          [
+            [
+              "P001",
+              "P003"
+            ],
+            "uses_same_method"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P002"
+            ],
+            "unrelated"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "uses_same_method"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [
+          [
+            "P002"
+          ],
+          [
+            "P003"
+          ],
+          [
+            "P006"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P001"
+          ],
+          [
+            "P002",
+            "P003",
+            "P006"
+          ],
+          [
+            "P005"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "high"
+        ]
+      }
+    },
+    "TM-BENCH-0003": {
+      "category": "relationship_linking",
+      "scenario_variant": "base",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [
+          [
+            [
+              "P003",
+              "P005"
+            ],
+            "uses_same_method"
+          ],
+          [
+            [
+              "P004",
+              "P005"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P003",
+              "P005"
+            ],
+            "unrelated"
+          ],
+          [
+            [
+              "P004",
+              "P005"
+            ],
+            "uses_same_method"
+          ]
+        ],
+        "claims_gold": 2,
+        "claims_pred": 3,
+        "claim_sets_missing": [
+          [
+            "P001"
+          ],
+          [
+            "P005"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P001",
+            "P005"
+          ],
+          [
+            "P002"
+          ],
+          [
+            "P003"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "high"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 2,
+        "claims_pred": 2,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "high"
+        ]
+      }
+    },
+    "TM-BENCH-0004": {
+      "category": "relationship_linking",
+      "scenario_variant": "base",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "uses_same_method"
+          ]
+        ],
+        "claims_gold": 2,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [
+          [
+            "P003"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 2,
+        "claims_pred": 2,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "high"
+        ]
+      }
+    },
+    "TM-BENCH-0041": {
+      "category": "claim_evidence_extraction",
+      "scenario_variant": "base",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [
+          "research_progression/0/step: 'Initial measurement of deterrent efficacy' is not of type 'integer'",
+          "research_progression/1/step: 'Methodological review' is not of type 'integer'",
+          "research_progression/2/step: 'Extension with curtailment' is not of type 'integer'"
+        ],
+        "rel_missing": [],
+        "rel_extra": [
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "unrelated"
+          ]
+        ],
+        "claims_gold": 2,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [
+          [
+            "P002"
+          ]
+        ],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 2,
+        "claims_pred": 2,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      }
+    },
+    "TM-BENCH-0042": {
+      "category": "claim_evidence_extraction",
+      "scenario_variant": "base",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "supports"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P002"
+            ],
+            "follow_up"
+          ],
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "replicates"
+          ]
+        ],
+        "claims_gold": 2,
+        "claims_pred": 2,
+        "claim_sets_missing": [
+          [
+            "P002"
+          ],
+          [
+            "P003"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P001"
+          ],
+          [
+            "P002",
+            "P003"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P002"
+          ],
+          [
+            "P001",
+            "P003"
+          ],
+          [
+            "P002",
+            "P003"
+          ]
+        ],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 2,
+        "claims_pred": 2,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      }
+    },
+    "TM-BENCH-0043": {
+      "category": "claim_evidence_extraction",
+      "scenario_variant": "base",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P004"
+            ],
+            "critiques"
+          ]
+        ],
+        "claims_gold": 4,
+        "claims_pred": 3,
+        "claim_sets_missing": [
+          [
+            "P001"
+          ],
+          [
+            "P002"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 4,
+        "claims_pred": 4,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "high",
+          "high"
+        ]
+      }
+    },
+    "TM-BENCH-0044": {
+      "category": "claim_evidence_extraction",
+      "scenario_variant": "base",
+      "baseline": {
+        "json_strict": false,
+        "parsed": true,
+        "schema_errors": [
+          "main_claims/2/evidence_status: 'insufficient_evidence' is not one of ['supported', 'disputed', 'uncertain', 'insufficient']",
+          "research_progression/0/step: 'Initial experimental measurement in a job-listing marketplace.' is not of type 'integer'",
+          "research_progression/1/step: 'Discussion of potential application in news feeds.' is not of type 'integer'",
+          "research_progression/2/step: 'Independent evaluation in a rental-listing marketplace.' is not of type 'integer'"
+        ],
+        "rel_missing": [
+          [
+            [
+              "P001",
+              "P003"
+            ],
+            "supports"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P002"
+            ],
+            "uses_same_method"
+          ],
+          [
+            [
+              "P001",
+              "P003"
+            ],
+            "replicates"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          },
+          {
+            "source_ids": [
+              "P002"
+            ],
+            "gold": "insufficient",
+            "pred": "insufficient_evidence"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P002"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 2,
+        "claim_sets_missing": [
+          [
+            "P002"
+          ]
+        ],
+        "claim_sets_extra": [],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "high"
+        ]
+      }
+    },
+    "TM-BENCH-0081": {
+      "category": "conflicting_findings",
+      "scenario_variant": "failed_replication",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P003"
+            ],
+            "replicates"
+          ],
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "critiques"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P002"
+          ]
+        ],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P003"
+            ],
+            "gold": "supported",
+            "pred": "disputed"
+          },
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P003"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          },
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      }
+    },
+    "TM-BENCH-0082": {
+      "category": "conflicting_findings",
+      "scenario_variant": "settings",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [
+          "research_progression/0/step: 'Initial investigation into cold starts using interpreted languages' is not of type 'integer'",
+          "research_progression/1/step: 'Extension to compiled languages revealing null results' is not of type 'integer'",
+          "research_progression/2/step: 'Parallel exploration of unrelated model optimization techniques' is not of type 'integer'"
+        ],
+        "rel_missing": [
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "unrelated"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P003"
+            ],
+            "unrelated"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P003"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      }
+    },
+    "TM-BENCH-0083": {
+      "category": "conflicting_findings",
+      "scenario_variant": "failed_replication",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [
+          "research_progression/0/step: 'Initial experiment' is not of type 'integer'",
+          "research_progression/1/step: 'Methodological critique' is not of type 'integer'",
+          "research_progression/2/step: 'Replication attempt' is not of type 'integer'"
+        ],
+        "rel_missing": [
+          [
+            [
+              "P001",
+              "P003"
+            ],
+            "contradicts"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P003"
+            ],
+            "replicates"
+          ],
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "unrelated"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P002"
+          ]
+        ],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P003"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      }
+    },
+    "TM-BENCH-0084": {
+      "category": "conflicting_findings",
+      "scenario_variant": "failed_replication",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [
+          [
+            [
+              "P001",
+              "P002"
+            ],
+            "contradicts"
+          ],
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P002"
+            ],
+            "replicates"
+          ],
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "uses_same_method"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P004"
+          ]
+        ],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P002"
+            ],
+            "gold": "supported",
+            "pred": "disputed"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      }
+    },
+    "TM-BENCH-0121": {
+      "category": "limitations_follow_up",
+      "scenario_variant": "small_sample",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [
+          "research_progression/0/step: 'Initial investigation with limited sample size' is not of type 'integer'",
+          "research_progression/1/step: 'Replication with increased sample size' is not of type 'integer'",
+          "research_progression/2/step: 'Extension of experimental design' is not of type 'integer'"
+        ],
+        "rel_missing": [],
+        "rel_extra": [
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "unrelated"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 4,
+        "claim_sets_missing": [
+          [
+            "P001"
+          ],
+          [
+            "P002"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P001",
+            "P002"
+          ],
+          [
+            "P001",
+            "P002",
+            "P003"
+          ],
+          [
+            "P004"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P002"
+          ],
+          [
+            "P001",
+            "P003"
+          ],
+          [
+            "P002",
+            "P003"
+          ]
+        ],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      }
+    },
+    "TM-BENCH-0122": {
+      "category": "limitations_follow_up",
+      "scenario_variant": "small_sample",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "critiques"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "uses_same_method"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [
+          [
+            "P002"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P001",
+            "P002",
+            "P003"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P003"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      }
+    },
+    "TM-BENCH-0123": {
+      "category": "limitations_follow_up",
+      "scenario_variant": "few_runs",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [
+          "research_progression/0/step: 'Initial experiment with limited sample size' is not of type 'integer'",
+          "research_progression/1/step: 'Replication with larger sample size' is not of type 'integer'",
+          "research_progression/2/step: 'Speculative extension to new domain' is not of type 'integer'"
+        ],
+        "rel_missing": [
+          [
+            [
+              "P001",
+              "P002"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P002"
+            ],
+            "unrelated"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "uses_same_method"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 4,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P002"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          },
+          {
+            "source_ids": [
+              "P002"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          },
+          {
+            "source_ids": [
+              "P004"
+            ],
+            "gold": "insufficient",
+            "pred": "uncertain"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 4,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [
+          [
+            "P002",
+            "P003"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 1,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "low"
+        ]
+      }
+    },
+    "TM-BENCH-0124": {
+      "category": "limitations_follow_up",
+      "scenario_variant": "single_setting",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "unrelated"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 4,
+        "claim_sets_missing": [
+          [
+            "P001"
+          ],
+          [
+            "P004"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P001",
+            "P004"
+          ],
+          [
+            "P001",
+            "P004"
+          ],
+          [
+            "P002"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P002"
+          ]
+        ],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "moderate",
+          "moderate"
+        ]
+      }
+    },
+    "TM-BENCH-0161": {
+      "category": "missing_evidence_uncertainty",
+      "scenario_variant": "unreported",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [
+          [
+            [
+              "P002",
+              "P004"
+            ],
+            "insufficient_evidence"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P004"
+            ],
+            "uses_same_method"
+          ],
+          [
+            [
+              "P002",
+              "P004"
+            ],
+            "replicates"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "follow_up"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 2,
+        "claim_sets_missing": [
+          [
+            "P002"
+          ],
+          [
+            "P004"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P002",
+            "P004"
+          ]
+        ],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "insufficient",
+            "pred": "uncertain"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "low",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      }
+    },
+    "TM-BENCH-0162": {
+      "category": "missing_evidence_uncertainty",
+      "scenario_variant": "unreported",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [
+          [
+            [
+              "P001",
+              "P003"
+            ],
+            "insufficient_evidence"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P003"
+            ],
+            "uses_same_method"
+          ],
+          [
+            [
+              "P002",
+              "P003"
+            ],
+            "supports"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "replicates"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P003"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          },
+          {
+            "source_ids": [
+              "P004"
+            ],
+            "gold": "insufficient",
+            "pred": "uncertain"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "low",
+          "moderate"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      }
+    },
+    "TM-BENCH-0163": {
+      "category": "missing_evidence_uncertainty",
+      "scenario_variant": "correlation",
+      "baseline": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [
+          [
+            [
+              "P001",
+              "P004"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P002"
+            ],
+            "supports"
+          ],
+          [
+            [
+              "P001",
+              "P004"
+            ],
+            "critiques"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [
+          [
+            "P001",
+            "P004"
+          ]
+        ],
+        "claim_sets_extra": [
+          [
+            "P004"
+          ]
+        ],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [
+          [
+            "P001",
+            "P004"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      }
+    },
+    "TM-BENCH-0164": {
+      "category": "missing_evidence_uncertainty",
+      "scenario_variant": "unreported",
+      "baseline": {
+        "json_strict": false,
+        "parsed": true,
+        "schema_errors": [
+          "research_progression/0/step: 'Initial suggestion without data' is not of type 'integer'",
+          "research_progression/1/step: 'Preprint announcement with unverified claims' is not of type 'integer'",
+          "research_progression/2/step: 'Experimental report with limited data' is not of type 'integer'"
+        ],
+        "rel_missing": [
+          [
+            [
+              "P001",
+              "P004"
+            ],
+            "insufficient_evidence"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "insufficient_evidence"
+          ]
+        ],
+        "rel_extra": [
+          [
+            [
+              "P001",
+              "P004"
+            ],
+            "unrelated"
+          ],
+          [
+            [
+              "P002",
+              "P004"
+            ],
+            "uses_same_method"
+          ],
+          [
+            [
+              "P003",
+              "P004"
+            ],
+            "contradicts"
+          ]
+        ],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [
+          {
+            "source_ids": [
+              "P004"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          },
+          {
+            "source_ids": [
+              "P003"
+            ],
+            "gold": "insufficient",
+            "pred": "disputed"
+          }
+        ],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [
+          [
+            "P003",
+            "P004"
+          ]
+        ],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      },
+      "threadmind": {
+        "json_strict": true,
+        "parsed": true,
+        "schema_errors": [],
+        "rel_missing": [],
+        "rel_extra": [],
+        "claims_gold": 3,
+        "claims_pred": 3,
+        "claim_sets_missing": [],
+        "claim_sets_extra": [],
+        "status_errors": [],
+        "unsupported_claims": 0,
+        "invalid_ids": [],
+        "contradiction_gold": [],
+        "contradiction_pred": [],
+        "confidence": [
+          "low",
+          "low"
+        ]
+      }
+    }
+  },
+  "error_counts": {
+    "baseline_status_errors": 15,
+    "baseline_examples_with_rel_errors": 20,
+    "baseline_examples_with_schema_errors": 9,
+    "threadmind_status_errors": 4,
+    "threadmind_examples_with_rel_errors": 1,
+    "threadmind_examples_with_schema_errors": 0
+  }
+}

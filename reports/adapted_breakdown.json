@@ -1,0 +1,93 @@
+{
+  "rows_by_origin": {
+    "adaption_expand": 900,
+    "adaption_adapted": 100
+  },
+  "passing_by_origin": {
+    "adaption_adapted": 78,
+    "adaption_expand": 230
+  },
+  "expand_normalization_rejections": [
+    [
+      "completion is not JSON",
+      5
+    ]
+  ],
+  "error_rows_by_origin_and_code": {
+    "adaption_expand": [
+      [
+        "disputed_single_source",
+        552
+      ],
+      [
+        "contradiction_unlinked",
+        98
+      ],
+      [
+        "record_count",
+        92
+      ],
+      [
+        "contradictory_labels",
+        80
+      ],
+      [
+        "unsupported_number",
+        32
+      ],
+      [
+        "invalid_json",
+        5
+      ],
+      [
+        "schema",
+        1
+      ]
+    ],
+    "adaption_adapted": [
+      [
+        "disputed_single_source",
+        11
+      ],
+      [
+        "supported_without_evidence",
+        8
+      ],
+      [
+        "contradiction_unlinked",
+        6
+      ],
+      [
+        "causal_from_non_experimental",
+        3
+      ],
+      [
+        "unsupported_number",
+        2
+      ]
+    ]
+  },
+  "passing_rows_relationship_label_presence": {
+    "follow_up": 116,
+    "insufficient_evidence": 41,
+    "extends": 247,
+    "replicates": 121,
+    "uses_same_method": 54,
+    "contradicts": 126,
+    "critiques": 185,
+    "unrelated": 68,
+    "supports": 137
+  },
+  "passing_rows_status_presence": {
+    "insufficient": 69,
+    "uncertain": 191,
+    "supported": 286,
+    "disputed": 40
+  },
+  "passing_rows_records_per_example": {
+    "3": 35,
+    "4": 179,
+    "5": 86,
+    "6": 8
+  }
+}

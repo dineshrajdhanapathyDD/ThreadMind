@@ -1,0 +1,36 @@
+# Identical inference settings for the baseline and the trained ThreadMind model.
+# Both runs use this file unchanged; only `adapter_dir` differs (null for the baseline).
+benchmark:
+  file: data/benchmarks/threadmind_bench_v1.jsonl
+  expected_sha256: c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d
+  rows: 200
+
+model:
+  base_model: Qwen/Qwen3.5-4B
+  # Pin the exact base revision used for both runs (read from the HF API, 2026-12-07).
+  revision: 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+  # Same class for both models; the adapter targets the ConditionalGeneration layout.
+  load_classes: [AutoModelForImageTextToText, AutoModelForCausalLM]
+  # adapter_config.json names the training provider's copy (not public, HTTP 401). Architecture checked
+  # against this public revision in reports/adapter_base_compat.json; weight identity is not proven.
+  adapter_base_aliases: [togethercomputer/Qwen3.5-4B]
+  dtype: bfloat16
+
+prompting:
+  # The training rows were raw prompt/completion pairs encoded by AutoScientist as chat (data_format
+  # default 'chat'). Evaluation sends the benchmark prompt as a single user turn, no system prompt.
+  system_prompt: null
+  chat_template_kwargs:
+    enable_thinking: false     # Qwen3.5 template opens <think> otherwise; same for both models
+
+generation:
+  do_sample: false             # greedy decoding
+  max_new_tokens: 2048         # longest benchmark gold completion is 3,460 chars (~1,150 tokens est.)
+  repetition_penalty: 1.0
+  seed: 20261207
+  batch_size: 1                # avoids padding effects; same for both models
+
+stages:                        # run in this order; stop if a stage fails
+  smoke: 5                     # load test only
+  short: 20
+  full: 200

@@ -1,0 +1,67 @@
+{
+  "_comment": "Exact keyword arguments for client.autoscientist.create(**create_kwargs). Prepared 2026-12-07. NOT LAUNCHED. Field names verified against adaption 0.20.0 (AutoscientistCreateParams).",
+  "create_kwargs": {
+    "dataset_id": "6e630b74-c294-474e-a5ee-6dcec19a1eb0",
+    "model": "Qwen/Qwen3.5-4B",
+    "training_method": "instruction",
+    "column_mapping": {
+      "prompt": "original_prompt",
+      "completion": "original_completion"
+    }
+  },
+  "omitted_on_purpose": {
+    "hyperparams": "Omitted. Docs: 'POST /autoscientist applies the same values when hyperparams is omitted', and overrides are 'not advised'. The values AutoScientist will start from are recorded below.",
+    "data_format": "Omitted (default 'chat'; applies to raw datasets). Qwen/Qwen3.5-4B is a chat model, so the chat encoding is the platform default.",
+    "max_iterations": "Omitted (resolved model default; docs state currently 3; allowed 1-5).",
+    "target_win_rate": "Omitted (default 0.7 for small models).",
+    "augmentation_domain_rows / augmentation_general_rows": "Omitted (0). Generated rows would not follow the ThreadMind output schema.",
+    "warm_start": "Not used.",
+    "voucher": "Not used.",
+    "idempotency_key": "Added automatically by scripts/train_autoscientist.py from a hash of create_kwargs."
+  },
+  "recommended_hyperparams_at_prepare_time": {
+    "source": "client.autoscientist.recommend_hyperparams(dataset_id='6e630b74-c294-474e-a5ee-6dcec19a1eb0', model='Qwen/Qwen3.5-4B'), 2026-12-07 12:40 UTC (reports/recommendations/train_v1_raw__Qwen_Qwen3.5-4B.json)",
+    "training_type": "lora",
+    "n_epochs": 1.0,
+    "learning_rate": 5e-05,
+    "batch_size": "max",
+    "lora_r": 16.0,
+    "lora_alpha": 32.0,
+    "lora_dropout": 0.0,
+    "lora_trainable_modules": "all-linear",
+    "lr_scheduler_type": "cosine",
+    "min_lr_ratio": 0.1,
+    "scheduler_num_cycles": 0.5,
+    "warmup_ratio": 0.03,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "train_on_inputs": false
+  },
+  "requirement_checks": {
+    "rows": 1020,
+    "sft_minimum_rows_from_docs": 1000,
+    "meets_minimum": true,
+    "column_names_verified_from_download": ["original_prompt", "original_completion", "enhanced_prompt (null in all rows)", "enhanced_completion (null in all rows)"],
+    "non_empty_prompt": 1020,
+    "non_empty_completion": 1020,
+    "longest_row_chars": 6202,
+    "longest_row_est_tokens": "about 2,100 at 3 chars/token (estimate, not a tokenizer count)",
+    "model_context_length_live": 262144,
+    "model_methods_live": ["sft", "dpo"],
+    "model_training_types_live": ["lora", "full"],
+    "platform_selects_this_model_when_model_omitted": true,
+    "multimodal_note": "Docs list Qwen/Qwen3.5-4B under 'SFT / Alignment (multimodal)'; the HF architecture is Qwen3_5ForConditionalGeneration. Text-only SFT is accepted: the platform recommends this model for this text dataset."
+  },
+  "licence": {
+    "model": "Qwen/Qwen3.5-4B",
+    "licence": "apache-2.0",
+    "source": "https://huggingface.co/api/models/Qwen/Qwen3.5-4B (tag license:apache-2.0), read 2026-12-07",
+    "base_model": "Qwen/Qwen3.5-4B-Base, licence apache-2.0 (cardData.license, LICENSE file present), read 2026-12-07",
+    "release_implication": "Apache-2.0 permits redistribution of derived weights with the licence and attribution notices retained."
+  },
+  "cost": {
+    "api_estimate": "none: AutoScientist has no estimate parameter",
+    "app_cost": "TO BE FILLED BY USER from the Adaption app before launch"
+  },
+  "evaluation_note": "The Qwen3.5 chat template opens '<think>' on generation unless enable_thinking=False. Baseline and ThreadMind evaluation must use the same setting (planned: enable_thinking=False for both)."
+}

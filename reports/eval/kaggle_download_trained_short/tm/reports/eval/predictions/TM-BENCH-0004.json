@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0004",
+  "output": "{\"research_question\": \"Does gradual structured pruning preserve accuracy better than one-shot pruning?\", \"main_claims\": [{\"claim\": \"Gradual structured pruning outperformed one-shot pruning on accuracy loss at 50% sparsity in a synthetic 20-class object set (4.5 points vs 7.3 points)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Gradual structured pruning outperformed one-shot pruning on accuracy loss at 50% sparsity in a synthetic 100-class object set (4.3 points vs 7.6 points)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P001\", \"target_id\": \"P002\", \"relationship\": \"replicates\", \"explanation\": \"P001 repeats the protocol of P002 in a synthetic 100-class object set and reports a consistent result (4.3 points vs 7.6 points).\"}, {\"source_id\": \"P003\", \"target_id\": \"P002\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P003 only refers to P002; a reference without results is not evidence of agreement.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P002\", \"description\": \"2017: Initial evaluation of gradual structured pruning against one-shot pruning in a synthetic 20-class object set.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2019: Replication of the original protocol in a new setting.\"}, {\"step\": 3, \"source_id\": \"P003\", \"description\": \"2020: Citation without new results.\"}], \"unresolved_questions\": [{\"question\": \"Does the result transfer beyond the settings tested in the supplied records?\", \"source_ids\": [\"P001\", \"P002\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 422,
+  "output_tokens": 462,
+  "hit_max_tokens": false,
+  "seconds": 40.0,
+  "tokens_per_second": 11.55,
+  "peak_gpu_memory_gib": 8.76
+}

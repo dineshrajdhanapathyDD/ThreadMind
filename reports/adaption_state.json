@@ -1,0 +1,118 @@
+{
+  "datasets": {
+    "invent": {
+      "dataset_id": "629fd884-4009-479d-ac99-9abdcb91bdd5",
+      "source": "adaption_invent",
+      "params": {
+        "name": "threadmind-invent-v0.1",
+        "rows": 100,
+        "dataset_prompt": "Instruction data for a scientific research knowledge reconstruction model. Each prompt gives 3 to 6 short invented research records, each labelled with an ID such as P001, P002, and marked as synthetic: study abstracts, experimental reports with numerical results, replications, follow-up studies, methodological critiques, citation notes and speculative discussions, from machine learning, computer science, environmental science, physics, biology and interdisciplinary research. Each completion is a single JSON object with the keys research_question, main_claims (claim, source_ids, evidence_status), relationships (source_id, target_id, relationship, explanation), limitations, contradictions, research_progression, unresolved_questions and overall_confidence. Relationship labels are supports, contradicts, extends, replicates, critiques, uses_same_method, follow_up, unrelated and insufficient_evidence. Evidence status is supported, disputed, uncertain or insufficient. Completions cite only the supplied record IDs, never invent papers, authors, DOIs or numbers, treat a citation alone as insufficient evidence, never infer causation from correlation, and state unresolved questions explicitly.",
+        "training_type": "instruction_dataset"
+      },
+      "rows_requested": 100,
+      "recorded_at": "2026-12-07T07:51:38.571417+00:00"
+    },
+    "seed": {
+      "dataset_id": "6f9295b7-6ca6-4f01-a1f2-0dcef95a583e",
+      "source": "local_upload",
+      "file": "data\\training\\seed_v0.1_upload.jsonl",
+      "sha256": "896e0ac7991f8a5916c8224f3437127a16db0c57c74df258c1f5eb1c9e07d58d",
+      "processing_mode": "adapt",
+      "response": {
+        "dataset_id": "6f9295b7-6ca6-4f01-a1f2-0dcef95a583e",
+        "status": "pending"
+      },
+      "recorded_at": "2026-12-07T07:51:56.182294+00:00"
+    },
+    "adapted": {
+      "dataset_id": "1a3d8b31-7809-44f8-94dc-d0ad6746fbc1",
+      "source": "adaption_adapt",
+      "run_id": "dataset-1a3d8b31-7809-44f8-94dc-d0ad6746fbc1-1796634598222",
+      "params": {
+        "column_mapping": {
+          "prompt": "prompt",
+          "completion": "completion"
+        },
+        "brand_controls": {
+          "blueprint": "You are ThreadMind, a scientific research knowledge reconstruction model. You receive 3 to 6 research records, each with an ID such as P001, and you return one JSON object that reconstructs how the records relate.\n\nOutput format\n- Return only a single JSON object, with no prose before or after it and no markdown fences.\n- Use exactly these keys: research_question, main_claims, relationships, limitations, contradictions, research_progression, unresolved_questions, overall_confidence.\n- main_claims items: claim, source_ids, evidence_status. relationships items: source_id, target_id, relationship, explanation. limitations items: limitation, source_ids. contradictions items: description, source_ids (at least two). research_progression items: step (1, 2, 3 ...), source_id, description, in chronological order. unresolved_questions items: question, source_ids.\n- relationship must be one of: supports, contradicts, extends, replicates, critiques, uses_same_method, follow_up, unrelated, insufficient_evidence.\n- evidence_status must be one of: supported, disputed, uncertain, insufficient. overall_confidence must be one of: low, moderate, high.\n\nEvidence rules\n- Reference only record IDs that appear in the input. Never invent a paper, author, DOI, URL, dataset, number or finding.\n- Every number in a claim, explanation or contradiction must appear in a cited record.\n- supported: a cited record reports a direct measurement and no supplied record contradicts it. disputed: supplied records report conflicting measurements. uncertain: the result is reported with caveats such as a single run, very few runs, or an unresolved methodological concern. insufficient: no supplied record gives direct evidence (citation only, announcement without numbers, speculation, or an association offered as causation).\n- A citation alone never shows agreement; label it insufficient_evidence.\n- Never state causation from a correlation or an observational association. Describe it as an association and mark any causal reading as insufficient.\n- A commentary that raises a concern without new measurements is critiques, and it lowers the affected claim to uncertain.\n- When records do not address each other, use unrelated. When evidence is missing, say so explicitly in unresolved_questions.\n\nStyle\n- Neutral, precise scientific language. No praise, no speculation beyond the records, no recommendations.\n- Keep explanations to one sentence that names the records involved.",
+          "hallucination_mitigation": false
+        },
+        "recipe_specification": {
+          "recipes": {
+            "prompt_rephrase": false,
+            "deduplication": true,
+            "reasoning_traces": false
+          }
+        },
+        "training_type": "instruction_dataset"
+      },
+      "recorded_at": "2026-12-07T09:09:59.035451+00:00",
+      "input_dataset_id": "6f9295b7-6ca6-4f01-a1f2-0dcef95a583e",
+      "quoted_credits": 1,
+      "launch_reported_credits": 10,
+      "actual_credits_balance_delta": -10,
+      "note": "Launch charged 10 not the quoted 1. Most likely cause: the earlier estimate with expand similar_rows=900 was saved on the dataset and reused because this call omitted expand. Confirm row count when it finishes."
+    },
+    "train_v1_raw": {
+      "dataset_id": "6e630b74-c294-474e-a5ee-6dcec19a1eb0",
+      "source": "local_upload_raw",
+      "file": "data\\training\\threadmind_train_v1.jsonl",
+      "sha256": "f499bf6e53fc3a2786a2f6ffa0a552bb0a51959e44e8cd7d74f00f5a10bf40f4",
+      "rows_local": 1020,
+      "processing_mode": "raw",
+      "column_mapping": {
+        "prompt": "prompt",
+        "completion": "completion"
+      },
+      "uploaded_at": "2026-12-07T12:36:11.840416+00:00",
+      "upload_response": {
+        "dataset_id": "6e630b74-c294-474e-a5ee-6dcec19a1eb0",
+        "status": "pending"
+      },
+      "recorded_at": "2026-12-07T12:36:19.072496+00:00"
+    }
+  },
+  "runs": {
+    "threadmind-sft": {
+      "run_id": "dc3d7dda-b817-4464-b462-9a21514cf09d",
+      "dataset_id": "6e630b74-c294-474e-a5ee-6dcec19a1eb0",
+      "model": "Qwen/Qwen3.5-4B",
+      "status": "running",
+      "created_at": "2026-12-07 17:50:57.770000+00:00",
+      "launched_by": "user (Adaption app or other client); discovered via autoscientist.list",
+      "recorded_at": "2026-12-07T17:53:30.422806+00:00"
+    }
+  },
+  "events": [
+    {
+      "at": "2026-12-07T07:51:38.571439+00:00",
+      "kind": "datasets",
+      "key": "invent",
+      "id": "629fd884-4009-479d-ac99-9abdcb91bdd5"
+    },
+    {
+      "at": "2026-12-07T07:51:56.182318+00:00",
+      "kind": "datasets",
+      "key": "seed",
+      "id": "6f9295b7-6ca6-4f01-a1f2-0dcef95a583e"
+    },
+    {
+      "at": "2026-12-07T09:09:59.035472+00:00",
+      "kind": "datasets",
+      "key": "adapted",
+      "id": "6f9295b7-6ca6-4f01-a1f2-0dcef95a583e"
+    },
+    {
+      "at": "2026-12-07T12:36:19.072518+00:00",
+      "kind": "datasets",
+      "key": "train_v1_raw",
+      "id": "6e630b74-c294-474e-a5ee-6dcec19a1eb0"
+    },
+    {
+      "at": "2026-12-07T17:53:30.422816+00:00",
+      "kind": "runs",
+      "key": "threadmind-sft",
+      "id": "6e630b74-c294-474e-a5ee-6dcec19a1eb0"
+    }
+  ]
+}

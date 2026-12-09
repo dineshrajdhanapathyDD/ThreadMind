@@ -1,0 +1,35 @@
+{
+  "short_ids": [
+    "TM-BENCH-0001",
+    "TM-BENCH-0002",
+    "TM-BENCH-0003",
+    "TM-BENCH-0004",
+    "TM-BENCH-0041",
+    "TM-BENCH-0042",
+    "TM-BENCH-0043",
+    "TM-BENCH-0044",
+    "TM-BENCH-0081",
+    "TM-BENCH-0082",
+    "TM-BENCH-0083",
+    "TM-BENCH-0084",
+    "TM-BENCH-0121",
+    "TM-BENCH-0122",
+    "TM-BENCH-0123",
+    "TM-BENCH-0124",
+    "TM-BENCH-0161",
+    "TM-BENCH-0162",
+    "TM-BENCH-0163",
+    "TM-BENCH-0164"
+  ],
+  "per_category": {
+    "relationship_linking": 4,
+    "claim_evidence_extraction": 4,
+    "conflicting_findings": 4,
+    "limitations_follow_up": 4,
+    "missing_evidence_uncertainty": 4
+  },
+  "kernels": [
+    "threadmind-eval-baseline-short",
+    "threadmind-eval-threadmind-short"
+  ]
+}

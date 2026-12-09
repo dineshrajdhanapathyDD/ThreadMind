@@ -1,0 +1,141 @@
+{
+  "dataset": "data\\synthetic\\threadmind_research_100.jsonl",
+  "computed_at": "2026-12-07T07:27:53.180055+00:00",
+  "rows": 100,
+  "json_parse_errors": 0,
+  "unparseable_completions": 0,
+  "category_distribution": {
+    "relationship_linking": 20,
+    "claim_evidence_extraction": 20,
+    "conflicting_findings": 20,
+    "limitations_follow_up": 20,
+    "missing_evidence_uncertainty": 20
+  },
+  "domain_distribution": {
+    "artificial_intelligence": 14,
+    "machine_learning": 14,
+    "computer_science": 14,
+    "environmental_science": 14,
+    "physics": 15,
+    "biology": 15,
+    "interdisciplinary": 14
+  },
+  "category_by_domain": {
+    "claim_evidence_extraction|artificial_intelligence": 2,
+    "claim_evidence_extraction|biology": 3,
+    "claim_evidence_extraction|computer_science": 3,
+    "claim_evidence_extraction|environmental_science": 3,
+    "claim_evidence_extraction|interdisciplinary": 3,
+    "claim_evidence_extraction|machine_learning": 3,
+    "claim_evidence_extraction|physics": 3,
+    "conflicting_findings|artificial_intelligence": 3,
+    "conflicting_findings|biology": 3,
+    "conflicting_findings|computer_science": 3,
+    "conflicting_findings|environmental_science": 3,
+    "conflicting_findings|interdisciplinary": 3,
+    "conflicting_findings|machine_learning": 2,
+    "conflicting_findings|physics": 3,
+    "limitations_follow_up|artificial_intelligence": 3,
+    "limitations_follow_up|biology": 3,
+    "limitations_follow_up|computer_science": 2,
+    "limitations_follow_up|environmental_science": 3,
+    "limitations_follow_up|interdisciplinary": 3,
+    "limitations_follow_up|machine_learning": 3,
+    "limitations_follow_up|physics": 3,
+    "missing_evidence_uncertainty|artificial_intelligence": 3,
+    "missing_evidence_uncertainty|biology": 3,
+    "missing_evidence_uncertainty|computer_science": 3,
+    "missing_evidence_uncertainty|environmental_science": 2,
+    "missing_evidence_uncertainty|interdisciplinary": 3,
+    "missing_evidence_uncertainty|machine_learning": 3,
+    "missing_evidence_uncertainty|physics": 3,
+    "relationship_linking|artificial_intelligence": 3,
+    "relationship_linking|biology": 3,
+    "relationship_linking|computer_science": 3,
+    "relationship_linking|environmental_science": 3,
+    "relationship_linking|interdisciplinary": 2,
+    "relationship_linking|machine_learning": 3,
+    "relationship_linking|physics": 3
+  },
+  "distinct_topics": 35,
+  "rows_per_topic": {
+    "min": 2.0,
+    "max": 3.0,
+    "mean": 2.86,
+    "median": 3.0
+  },
+  "relationship_label_distribution": {
+    "extends": 31,
+    "critiques": 26,
+    "insufficient_evidence": 52,
+    "unrelated": 42,
+    "uses_same_method": 14,
+    "replicates": 31,
+    "supports": 25,
+    "contradicts": 20,
+    "follow_up": 20
+  },
+  "evidence_status_distribution": {
+    "uncertain": 48,
+    "supported": 179,
+    "insufficient": 46,
+    "disputed": 27
+  },
+  "overall_confidence_distribution": {
+    "moderate": 32,
+    "high": 21,
+    "low": 47
+  },
+  "record_type_distribution": {
+    "scientific_discussion": 52,
+    "paper_abstract": 134,
+    "follow_up_study": 82,
+    "citation_note": 43,
+    "experimental_report": 67,
+    "preprint_announcement": 9
+  },
+  "study_design_distribution": {
+    "discussion": 52,
+    "experimental": 258,
+    "citation": 43,
+    "report_without_results": 23,
+    "observational": 11
+  },
+  "records_per_example": {
+    "min": 3.0,
+    "max": 6.0,
+    "mean": 3.87,
+    "median": 4.0
+  },
+  "claims_per_example": {
+    "min": 1.0,
+    "max": 4.0,
+    "mean": 3.0,
+    "median": 3.0
+  },
+  "relationships_per_example": {
+    "min": 1.0,
+    "max": 5.0,
+    "mean": 2.61,
+    "median": 2.0
+  },
+  "prompt_chars": {
+    "min": 1755.0,
+    "max": 3106.0,
+    "mean": 2257.31,
+    "median": 2178.0
+  },
+  "completion_chars": {
+    "min": 1550.0,
+    "max": 2970.0,
+    "mean": 2158.94,
+    "median": 2097.5
+  },
+  "approx_tokens_per_example": {
+    "min": 845,
+    "max": 1519,
+    "mean": 1104.09,
+    "median": 1074.0
+  },
+  "note": "approx_tokens uses 4 characters per token as a rough estimate, not a tokenizer count."
+}

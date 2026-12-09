@@ -1,0 +1,565 @@
+{
+ "note": "Benchmark topics must not reuse any key, topic, method or setting listed here.",
+ "topics": [
+  {
+   "key": "ai-plan-repair",
+   "domain": "artificial_intelligence",
+   "topic": "automated plan repair for warehouse robots",
+   "method": "learned plan repair",
+   "setting_a": "a simulated warehouse with 20 robots",
+   "setting_b": "a simulated warehouse with 80 robots"
+  },
+  {
+   "key": "ai-dialogue-grounding",
+   "domain": "artificial_intelligence",
+   "topic": "knowledge-grounded dialogue agents",
+   "method": "retrieval-grounded generation",
+   "setting_a": "a synthetic customer-support conversation set",
+   "setting_b": "a synthetic technical-support conversation set"
+  },
+  {
+   "key": "ai-game-search",
+   "domain": "artificial_intelligence",
+   "topic": "search agents for turn-based strategy games",
+   "method": "value-guided tree search",
+   "setting_a": "a small-board variant of the game",
+   "setting_b": "a large-board variant of the game"
+  },
+  {
+   "key": "ai-agent-tooluse",
+   "domain": "artificial_intelligence",
+   "topic": "tool-using language agents",
+   "method": "step-level verification",
+   "setting_a": "a synthetic spreadsheet-task suite",
+   "setting_b": "a synthetic web-form task suite"
+  },
+  {
+   "key": "ai-route-explain",
+   "domain": "artificial_intelligence",
+   "topic": "explanations for route recommendation systems",
+   "method": "counterfactual explanations",
+   "setting_a": "a simulated commuter panel",
+   "setting_b": "a simulated delivery-driver panel"
+  },
+  {
+   "key": "ml-label-noise",
+   "domain": "machine_learning",
+   "topic": "training image classifiers under label noise",
+   "method": "loss reweighting",
+   "setting_a": "a synthetic 10-class image set with 30% label noise",
+   "setting_b": "a synthetic 50-class image set with 30% label noise"
+  },
+  {
+   "key": "ml-tabular-boost",
+   "domain": "machine_learning",
+   "topic": "gradient boosting versus neural networks on tabular data",
+   "method": "gradient-boosted trees",
+   "setting_a": "a synthetic credit-risk table with 40,000 rows",
+   "setting_b": "a synthetic insurance-claims table with 90,000 rows"
+  },
+  {
+   "key": "ml-distill",
+   "domain": "machine_learning",
+   "topic": "knowledge distillation for small language models",
+   "method": "teacher distillation",
+   "setting_a": "a synthetic arithmetic word-problem set",
+   "setting_b": "a synthetic logic-puzzle set"
+  },
+  {
+   "key": "ml-active-learn",
+   "domain": "machine_learning",
+   "topic": "active learning for document classification",
+   "method": "uncertainty sampling",
+   "setting_a": "a synthetic news-topic corpus",
+   "setting_b": "a synthetic legal-clause corpus"
+  },
+  {
+   "key": "ml-forecast-attn",
+   "domain": "machine_learning",
+   "topic": "attention models for electricity demand forecasting",
+   "method": "temporal attention forecasting",
+   "setting_a": "a synthetic regional grid with hourly data",
+   "setting_b": "a synthetic island grid with hourly data"
+  },
+  {
+   "key": "cs-cache-policy",
+   "domain": "computer_science",
+   "topic": "learned cache eviction for content delivery",
+   "method": "learned eviction",
+   "setting_a": "a synthetic video-request trace",
+   "setting_b": "a synthetic software-update request trace"
+  },
+  {
+   "key": "cs-fuzzing",
+   "domain": "computer_science",
+   "topic": "coverage-guided fuzzing of file parsers",
+   "method": "grammar-aware mutation",
+   "setting_a": "a synthetic image-format parser",
+   "setting_b": "a synthetic archive-format parser"
+  },
+  {
+   "key": "cs-consensus",
+   "domain": "computer_science",
+   "topic": "consensus protocols for geo-distributed databases",
+   "method": "leaderless consensus",
+   "setting_a": "a simulated 3-region deployment",
+   "setting_b": "a simulated 7-region deployment"
+  },
+  {
+   "key": "cs-code-review",
+   "domain": "computer_science",
+   "topic": "automated code review comments",
+   "method": "model-generated review comments",
+   "setting_a": "a synthetic mid-sized service codebase",
+   "setting_b": "a synthetic mobile-app codebase"
+  },
+  {
+   "key": "cs-compiler-auto",
+   "domain": "computer_science",
+   "topic": "autotuning compiler optimisation flags",
+   "method": "Bayesian flag autotuning",
+   "setting_a": "a synthetic numerical-kernel suite",
+   "setting_b": "a synthetic string-processing suite"
+  },
+  {
+   "key": "env-urban-heat",
+   "domain": "environmental_science",
+   "topic": "street trees and urban surface temperature",
+   "method": "street-tree planting",
+   "setting_a": "a synthetic 12-street pilot in a temperate city",
+   "setting_b": "a synthetic 30-street pilot in a hot-arid city"
+  },
+  {
+   "key": "env-river-nitrate",
+   "domain": "environmental_science",
+   "topic": "riparian buffers and river nitrate",
+   "method": "riparian buffer strips",
+   "setting_a": "a synthetic lowland catchment",
+   "setting_b": "a synthetic upland catchment"
+  },
+  {
+   "key": "env-soil-carbon",
+   "domain": "environmental_science",
+   "topic": "cover crops and soil organic carbon",
+   "method": "winter cover cropping",
+   "setting_a": "synthetic clay-loam plots",
+   "setting_b": "synthetic sandy plots"
+  },
+  {
+   "key": "env-air-sensor",
+   "domain": "environmental_science",
+   "topic": "low-cost air-quality sensor calibration",
+   "method": "humidity-aware calibration",
+   "setting_a": "a synthetic network of 25 coastal sensors",
+   "setting_b": "a synthetic network of 40 inland sensors"
+  },
+  {
+   "key": "env-coral-shade",
+   "domain": "environmental_science",
+   "topic": "shading and coral bleaching",
+   "method": "temporary shade cloth",
+   "setting_a": "synthetic shallow lagoon patches",
+   "setting_b": "synthetic fore-reef patches"
+  },
+  {
+   "key": "phy-perovskite",
+   "domain": "physics",
+   "topic": "stability of perovskite solar cells",
+   "method": "a passivation interlayer",
+   "setting_a": "synthetic cells under continuous lab illumination",
+   "setting_b": "synthetic cells under outdoor cycling"
+  },
+  {
+   "key": "phy-qubit-noise",
+   "domain": "physics",
+   "topic": "dynamical decoupling for superconducting qubits",
+   "method": "dynamical decoupling pulses",
+   "setting_a": "a synthetic 5-qubit test chip",
+   "setting_b": "a synthetic 20-qubit test chip"
+  },
+  {
+   "key": "phy-granular",
+   "domain": "physics",
+   "topic": "jamming in vibrated granular media",
+   "method": "vertical vibration",
+   "setting_a": "synthetic glass-bead packings",
+   "setting_b": "synthetic sand packings"
+  },
+  {
+   "key": "phy-battery-thermal",
+   "domain": "physics",
+   "topic": "thermal management in lithium-ion battery packs",
+   "method": "phase-change cooling",
+   "setting_a": "a synthetic 12-cell module",
+   "setting_b": "a synthetic 48-cell module"
+  },
+  {
+   "key": "phy-metamaterial",
+   "domain": "physics",
+   "topic": "acoustic metamaterial noise barriers",
+   "method": "resonant metamaterial panels",
+   "setting_a": "a synthetic laboratory duct",
+   "setting_b": "a synthetic roadside test wall"
+  },
+  {
+   "key": "bio-gut-microbe",
+   "domain": "biology",
+   "topic": "gut microbiome composition and diet in mice",
+   "method": "a high-fibre diet",
+   "setting_a": "a synthetic cohort of 40 laboratory mice",
+   "setting_b": "a synthetic cohort of 120 laboratory mice"
+  },
+  {
+   "key": "bio-crispr-offtarget",
+   "domain": "biology",
+   "topic": "off-target edits in CRISPR screens",
+   "method": "a high-fidelity nuclease variant",
+   "setting_a": "a synthetic panel of 200 guides in cultured cells",
+   "setting_b": "a synthetic panel of 500 guides in organoids"
+  },
+  {
+   "key": "bio-pollinator",
+   "domain": "biology",
+   "topic": "wildflower strips and pollinator visits",
+   "method": "wildflower strips",
+   "setting_a": "synthetic orchard plots",
+   "setting_b": "synthetic oilseed plots"
+  },
+  {
+   "key": "bio-antibiotic-cycle",
+   "domain": "biology",
+   "topic": "antibiotic cycling and resistance",
+   "method": "antibiotic cycling",
+   "setting_a": "synthetic serial-transfer cultures",
+   "setting_b": "synthetic chemostat cultures"
+  },
+  {
+   "key": "bio-plant-drought",
+   "domain": "biology",
+   "topic": "drought tolerance in crop seedlings",
+   "method": "seed priming",
+   "setting_a": "synthetic greenhouse trays",
+   "setting_b": "synthetic field plots"
+  },
+  {
+   "key": "int-satellite-yield",
+   "domain": "interdisciplinary",
+   "topic": "satellite imagery for crop yield estimation",
+   "method": "satellite-based yield models",
+   "setting_a": "a synthetic smallholder region",
+   "setting_b": "a synthetic large-farm region"
+  },
+  {
+   "key": "int-epi-mobility",
+   "domain": "interdisciplinary",
+   "topic": "mobility data in epidemic forecasting",
+   "method": "mobility-augmented forecasting",
+   "setting_a": "a synthetic metropolitan area",
+   "setting_b": "a synthetic rural district"
+  },
+  {
+   "key": "int-edu-tutor",
+   "domain": "interdisciplinary",
+   "topic": "AI tutoring and mathematics learning",
+   "method": "an adaptive AI tutor",
+   "setting_a": "a synthetic cohort of 300 middle-school students",
+   "setting_b": "a synthetic cohort of 900 high-school students"
+  },
+  {
+   "key": "int-materials-ml",
+   "domain": "interdisciplinary",
+   "topic": "machine learning for battery electrolyte discovery",
+   "method": "model-guided screening",
+   "setting_a": "a synthetic library of 2,000 candidate formulations",
+   "setting_b": "a synthetic library of 8,000 candidate formulations"
+  },
+  {
+   "key": "int-ocean-acoustics",
+   "domain": "interdisciplinary",
+   "topic": "acoustic monitoring of whale presence",
+   "method": "neural call detectors",
+   "setting_a": "a synthetic coastal hydrophone array",
+   "setting_b": "a synthetic deep-water hydrophone array"
+  },
+  {
+   "key": "ai-curriculum-rl",
+   "domain": "artificial_intelligence",
+   "topic": "curriculum learning for navigation agents",
+   "method": "curriculum task ordering",
+   "setting_a": "a simulated office floor plan",
+   "setting_b": "a simulated multi-storey building"
+  },
+  {
+   "key": "ai-safety-filter",
+   "domain": "artificial_intelligence",
+   "topic": "refusal filters for assistant models",
+   "method": "a learned refusal filter",
+   "setting_a": "a synthetic red-team prompt set",
+   "setting_b": "a synthetic multilingual red-team prompt set"
+  },
+  {
+   "key": "ai-multiagent-neg",
+   "domain": "artificial_intelligence",
+   "topic": "negotiation between software agents",
+   "method": "opponent-modelling agents",
+   "setting_a": "a synthetic two-issue bargaining game",
+   "setting_b": "a synthetic five-issue bargaining game"
+  },
+  {
+   "key": "ai-image-caption",
+   "domain": "artificial_intelligence",
+   "topic": "grounded image captioning",
+   "method": "region-grounded captioning",
+   "setting_a": "a synthetic indoor-scene photo set",
+   "setting_b": "a synthetic street-scene photo set"
+  },
+  {
+   "key": "ai-kg-completion",
+   "domain": "artificial_intelligence",
+   "topic": "knowledge graph completion",
+   "method": "relation-aware message passing",
+   "setting_a": "a synthetic encyclopedic graph with 40,000 entities",
+   "setting_b": "a synthetic biomedical-style graph with 15,000 entities"
+  },
+  {
+   "key": "ml-federated",
+   "domain": "machine_learning",
+   "topic": "federated learning on non-identical client data",
+   "method": "client drift correction",
+   "setting_a": "a simulation with 50 clients and skewed label splits",
+   "setting_b": "a simulation with 200 clients and skewed label splits"
+  },
+  {
+   "key": "ml-quantization",
+   "domain": "machine_learning",
+   "topic": "low-bit quantization of language models",
+   "method": "activation-aware 4-bit quantization",
+   "setting_a": "a synthetic reading-comprehension suite",
+   "setting_b": "a synthetic multi-step arithmetic suite"
+  },
+  {
+   "key": "ml-contrastive",
+   "domain": "machine_learning",
+   "topic": "contrastive pretraining for sensor data",
+   "method": "contrastive pretraining",
+   "setting_a": "a synthetic wrist-sensor activity set",
+   "setting_b": "a synthetic chest-sensor activity set"
+  },
+  {
+   "key": "ml-calibration",
+   "domain": "machine_learning",
+   "topic": "probability calibration of classifiers",
+   "method": "temperature scaling",
+   "setting_a": "a synthetic medical-triage classifier evaluation",
+   "setting_b": "a synthetic fraud-detection classifier evaluation"
+  },
+  {
+   "key": "ml-dataaug-text",
+   "domain": "machine_learning",
+   "topic": "data augmentation for low-resource text classification",
+   "method": "back-translation augmentation",
+   "setting_a": "a synthetic 2,000-example sentiment set",
+   "setting_b": "a synthetic 500-example intent set"
+  },
+  {
+   "key": "cs-gc-tuning",
+   "domain": "computer_science",
+   "topic": "garbage collector tuning for server runtimes",
+   "method": "region-based garbage collection",
+   "setting_a": "a synthetic web-service load test",
+   "setting_b": "a synthetic batch-analytics load test"
+  },
+  {
+   "key": "cs-index-learned",
+   "domain": "computer_science",
+   "topic": "learned index structures",
+   "method": "learned index models",
+   "setting_a": "a synthetic read-heavy key set of 100 million keys",
+   "setting_b": "a synthetic write-heavy key set of 100 million keys"
+  },
+  {
+   "key": "cs-energy-sched",
+   "domain": "computer_science",
+   "topic": "energy-aware job scheduling in clusters",
+   "method": "energy-aware scheduling",
+   "setting_a": "a synthetic 64-node cluster trace",
+   "setting_b": "a synthetic 512-node cluster trace"
+  },
+  {
+   "key": "cs-static-analysis",
+   "domain": "computer_science",
+   "topic": "static analysis for memory-safety bugs",
+   "method": "path-sensitive static analysis",
+   "setting_a": "a synthetic systems-code corpus",
+   "setting_b": "a synthetic embedded-firmware corpus"
+  },
+  {
+   "key": "cs-p2p-stream",
+   "domain": "computer_science",
+   "topic": "peer-assisted video streaming",
+   "method": "peer-assisted delivery",
+   "setting_a": "a simulated audience of 10,000 viewers",
+   "setting_b": "a simulated audience of 200,000 viewers"
+  },
+  {
+   "key": "env-green-roof",
+   "domain": "environmental_science",
+   "topic": "green roofs and stormwater runoff",
+   "method": "extensive green roofs",
+   "setting_a": "synthetic test buildings in a rainy climate",
+   "setting_b": "synthetic test buildings in a semi-arid climate"
+  },
+  {
+   "key": "env-wetland-methane",
+   "domain": "environmental_science",
+   "topic": "restored wetlands and methane emissions",
+   "method": "water-table raising",
+   "setting_a": "synthetic temperate peatland plots",
+   "setting_b": "synthetic boreal peatland plots"
+  },
+  {
+   "key": "env-microplastic",
+   "domain": "environmental_science",
+   "topic": "microplastic removal in wastewater treatment",
+   "method": "an added sand-filtration stage",
+   "setting_a": "a synthetic municipal treatment plant",
+   "setting_b": "a synthetic industrial treatment plant"
+  },
+  {
+   "key": "env-fire-forecast",
+   "domain": "environmental_science",
+   "topic": "wildfire spread forecasting",
+   "method": "ensemble spread modelling",
+   "setting_a": "synthetic grassland fire scenarios",
+   "setting_b": "synthetic mixed-forest fire scenarios"
+  },
+  {
+   "key": "env-urban-noise",
+   "domain": "environmental_science",
+   "topic": "urban noise barriers",
+   "method": "vegetated noise barriers",
+   "setting_a": "a synthetic residential ring-road section",
+   "setting_b": "a synthetic city-centre street section"
+  },
+  {
+   "key": "phy-thermoelectric",
+   "domain": "physics",
+   "topic": "nanostructured thermoelectric materials",
+   "method": "nanostructured alloy samples",
+   "setting_a": "synthetic samples measured at 300 K",
+   "setting_b": "synthetic samples measured at 600 K"
+  },
+  {
+   "key": "phy-plasma-confine",
+   "domain": "physics",
+   "topic": "magnetic confinement in small fusion devices",
+   "method": "a shaped magnetic field",
+   "setting_a": "a synthetic small tokamak campaign",
+   "setting_b": "a synthetic compact stellarator campaign"
+  },
+  {
+   "key": "phy-optical-fiber",
+   "domain": "physics",
+   "topic": "hollow-core optical fibres",
+   "method": "hollow-core fibre",
+   "setting_a": "a synthetic 10 km laboratory link",
+   "setting_b": "a synthetic 80 km field link"
+  },
+  {
+   "key": "phy-superconductor",
+   "domain": "physics",
+   "topic": "strain tuning of thin-film superconductors",
+   "method": "epitaxial strain",
+   "setting_a": "synthetic films on substrate type A",
+   "setting_b": "synthetic films on substrate type B"
+  },
+  {
+   "key": "phy-wind-blade",
+   "domain": "physics",
+   "topic": "serrated trailing edges on wind-turbine blades",
+   "method": "serrated trailing edges",
+   "setting_a": "a synthetic wind-tunnel blade section",
+   "setting_b": "a synthetic full-scale turbine"
+  },
+  {
+   "key": "bio-coral-microbiome",
+   "domain": "biology",
+   "topic": "probiotics for coral heat tolerance",
+   "method": "a probiotic bacterial mixture",
+   "setting_a": "synthetic aquarium heat-stress trials",
+   "setting_b": "synthetic reef-nursery trials"
+  },
+  {
+   "key": "bio-sleep-memory",
+   "domain": "biology",
+   "topic": "sleep and memory consolidation in rodents",
+   "method": "post-training sleep deprivation",
+   "setting_a": "a synthetic cohort of 24 rats",
+   "setting_b": "a synthetic cohort of 60 rats"
+  },
+  {
+   "key": "bio-algae-biofuel",
+   "domain": "biology",
+   "topic": "nitrogen limitation and lipid yield in microalgae",
+   "method": "nitrogen-limited culture",
+   "setting_a": "synthetic flask cultures",
+   "setting_b": "synthetic outdoor raceway ponds"
+  },
+  {
+   "key": "bio-bird-migration",
+   "domain": "biology",
+   "topic": "light pollution and bird migration",
+   "method": "night-time lighting reduction",
+   "setting_a": "a synthetic set of 30 downtown buildings",
+   "setting_b": "a synthetic set of 80 suburban buildings"
+  },
+  {
+   "key": "bio-phage-therapy",
+   "domain": "biology",
+   "topic": "phage cocktails against bacterial biofilms",
+   "method": "a phage cocktail",
+   "setting_a": "synthetic flow-cell biofilms",
+   "setting_b": "synthetic catheter-segment biofilms"
+  },
+  {
+   "key": "int-traffic-signal",
+   "domain": "interdisciplinary",
+   "topic": "adaptive traffic signal control",
+   "method": "adaptive signal control",
+   "setting_a": "a simulated 12-intersection corridor",
+   "setting_b": "a simulated 40-intersection grid"
+  },
+  {
+   "key": "int-ehr-nlp",
+   "domain": "interdisciplinary",
+   "topic": "language models for clinical note coding",
+   "method": "fine-tuned clinical language models",
+   "setting_a": "a synthetic set of 5,000 de-identified style notes",
+   "setting_b": "a synthetic set of 20,000 de-identified style notes"
+  },
+  {
+   "key": "int-precision-irrigation",
+   "domain": "interdisciplinary",
+   "topic": "sensor-driven precision irrigation",
+   "method": "sensor-driven irrigation",
+   "setting_a": "synthetic vegetable plots",
+   "setting_b": "synthetic orchard plots"
+  },
+  {
+   "key": "int-hearing-ai",
+   "domain": "interdisciplinary",
+   "topic": "AI noise reduction in hearing aids",
+   "method": "neural noise reduction",
+   "setting_a": "a synthetic listening test with 30 participants",
+   "setting_b": "a synthetic listening test with 90 participants"
+  },
+  {
+   "key": "int-archaeo-lidar",
+   "domain": "interdisciplinary",
+   "topic": "airborne lidar for archaeological survey",
+   "method": "lidar-based feature detection",
+   "setting_a": "a synthetic forested survey area",
+   "setting_b": "a synthetic farmland survey area"
+  }
+ ]
+}

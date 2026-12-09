@@ -1,0 +1,137 @@
+{
+  "compared_at": "2026-12-09T05:11:08.331191+00:00",
+  "stage": "short",
+  "baseline_file": "reports\\eval\\baseline_short_results.json",
+  "threadmind_file": "reports\\eval\\threadmind_short_results.json",
+  "examples": 20,
+  "benchmark_sha256": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+  "metrics": [
+    {
+      "metric": "JSON validity (strict)",
+      "baseline": 0.9,
+      "threadmind": 1.0,
+      "absolute_improvement": 0.1,
+      "higher_is_better": true,
+      "threadmind_better": true
+    },
+    {
+      "metric": "JSON validity (lenient)",
+      "baseline": 1.0,
+      "threadmind": 1.0,
+      "absolute_improvement": 0.0,
+      "higher_is_better": true,
+      "threadmind_better": false
+    },
+    {
+      "metric": "Schema validity",
+      "baseline": 0.55,
+      "threadmind": 1.0,
+      "absolute_improvement": 0.45,
+      "higher_is_better": true,
+      "threadmind_better": true
+    },
+    {
+      "metric": "Relationship macro-F1",
+      "baseline": 0.5048,
+      "threadmind": 0.9962,
+      "absolute_improvement": 0.4914,
+      "higher_is_better": true,
+      "threadmind_better": true
+    },
+    {
+      "metric": "Relationship micro-F1",
+      "baseline": 0.5043,
+      "threadmind": 0.9901,
+      "absolute_improvement": 0.4858,
+      "higher_is_better": true,
+      "threadmind_better": true
+    },
+    {
+      "metric": "Claim extraction F1",
+      "baseline": 0.3697,
+      "threadmind": 0.9123,
+      "absolute_improvement": 0.5426,
+      "higher_is_better": true,
+      "threadmind_better": true
+    },
+    {
+      "metric": "Evidence attribution accuracy",
+      "baseline": 0.6316,
+      "threadmind": 0.9825,
+      "absolute_improvement": 0.3509,
+      "higher_is_better": true,
+      "threadmind_better": true
+    },
+    {
+      "metric": "Evidence status accuracy (matched claims)",
+      "baseline": 0.6111,
+      "threadmind": 0.9286,
+      "absolute_improvement": 0.3175,
+      "higher_is_better": true,
+      "threadmind_better": true
+    },
+    {
+      "metric": "Contradiction detection F1 (example)",
+      "baseline": 0.6154,
+      "threadmind": 1.0,
+      "absolute_improvement": 0.3846,
+      "higher_is_better": true,
+      "threadmind_better": true
+    },
+    {
+      "metric": "Contradiction pair F1",
+      "baseline": 0.4706,
+      "threadmind": 1.0,
+      "absolute_improvement": 0.5294,
+      "higher_is_better": true,
+      "threadmind_better": true
+    },
+    {
+      "metric": "Unsupported claim rate",
+      "baseline": 0.0,
+      "threadmind": 0.0175,
+      "absolute_improvement": 0.0175,
+      "higher_is_better": false,
+      "threadmind_better": false
+    },
+    {
+      "metric": "Hallucinated ID rate",
+      "baseline": 0.0,
+      "threadmind": 0.0,
+      "absolute_improvement": 0.0,
+      "higher_is_better": false,
+      "threadmind_better": false
+    },
+    {
+      "metric": "Overall confidence accuracy",
+      "baseline": 0.6,
+      "threadmind": 0.9,
+      "absolute_improvement": 0.3,
+      "higher_is_better": true,
+      "threadmind_better": true
+    }
+  ],
+  "by_category": {
+    "claim_evidence_extraction": {
+      "baseline_macro_rel_f1_micro": 0.5556,
+      "threadmind_rel_f1_micro": 0.9333
+    },
+    "conflicting_findings": {
+      "baseline_macro_rel_f1_micro": 0.4762,
+      "threadmind_rel_f1_micro": 1.0
+    },
+    "limitations_follow_up": {
+      "baseline_macro_rel_f1_micro": 0.6923,
+      "threadmind_rel_f1_micro": 1.0
+    },
+    "missing_evidence_uncertainty": {
+      "baseline_macro_rel_f1_micro": 0.1,
+      "threadmind_rel_f1_micro": 1.0
+    },
+    "relationship_linking": {
+      "baseline_macro_rel_f1_micro": 0.6,
+      "threadmind_rel_f1_micro": 1.0
+    }
+  },
+  "label": "FUNCTIONAL SHORT TEST (20 examples), not final benchmark performance"
+}

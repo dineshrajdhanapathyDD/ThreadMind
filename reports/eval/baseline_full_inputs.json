@@ -1,0 +1,19 @@
+{
+  "adapter_dir": null,
+  "adapter_files": null,
+  "eval_manifest": {
+    "built_at": "2026-12-07T19:58:20.817605+00:00",
+    "files": {
+      "threadmind_bench_v1.jsonl": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+      "evaluation_kaggle.yaml": "ed8d64d779ce978db0e60dde2ba1bfe14cf6f43c109ba1dafae707ad40668203",
+      "run_inference.py": "ebf7c2a36e79055b20e61b114b433ca8a97af3f8ae8121872bee1d364116f670"
+    },
+    "adapter": null,
+    "note": "Private evaluation inputs. Not a release. Contains no training data and no credentials."
+  },
+  "copied": {
+    "data/benchmarks/threadmind_bench_v1.jsonl": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+    "config/evaluation_kaggle.yaml": "ed8d64d779ce978db0e60dde2ba1bfe14cf6f43c109ba1dafae707ad40668203",
+    "scripts/run_inference.py": "ebf7c2a36e79055b20e61b114b433ca8a97af3f8ae8121872bee1d364116f670"
+  }
+}

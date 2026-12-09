@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dineshrajdhanapathyDD/threadmind/schemas/output_schema.json",
+  "title": "ThreadMind reconstruction output",
+  "description": "Structured reconstruction of a set of supplied research records. Every source_id must be the ID of a supplied record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "research_question",
+    "main_claims",
+    "relationships",
+    "limitations",
+    "contradictions",
+    "research_progression",
+    "unresolved_questions",
+    "overall_confidence"
+  ],
+  "$defs": {
+    "source_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,63}$"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/source_id" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "text": { "type": "string", "minLength": 3, "maxLength": 1200 }
+  },
+  "properties": {
+    "research_question": { "$ref": "#/$defs/text" },
+    "main_claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim", "source_ids", "evidence_status"],
+        "properties": {
+          "claim": { "$ref": "#/$defs/text" },
+          "source_ids": { "$ref": "#/$defs/source_ids" },
+          "evidence_status": { "enum": ["supported", "disputed", "uncertain", "insufficient"] }
+        }
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "target_id", "relationship", "explanation"],
+        "properties": {
+          "source_id": { "$ref": "#/$defs/source_id" },
+          "target_id": { "$ref": "#/$defs/source_id" },
+          "relationship": {
+            "enum": [
+              "supports",
+              "contradicts",
+              "extends",
+              "replicates",
+              "critiques",
+              "uses_same_method",
+              "follow_up",
+              "unrelated",
+              "insufficient_evidence"
+            ]
+          },
+          "explanation": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["limitation", "source_ids"],
+        "properties": {
+          "limitation": { "$ref": "#/$defs/text" },
+          "source_ids": { "$ref": "#/$defs/source_ids" }
+        }
+      }
+    },
+    "contradictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["description", "source_ids"],
+        "properties": {
+          "description": { "$ref": "#/$defs/text" },
+          "source_ids": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/source_id" },
+            "minItems": 2,
+            "uniqueItems": true
+          }
+        }
+      }
+    },
+    "research_progression": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["step", "source_id", "description"],
+        "properties": {
+          "step": { "type": "integer", "minimum": 1 },
+          "source_id": { "$ref": "#/$defs/source_id" },
+          "description": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "unresolved_questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question", "source_ids"],
+        "properties": {
+          "question": { "$ref": "#/$defs/text" },
+          "source_ids": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/source_id" },
+            "uniqueItems": true
+          }
+        }
+      }
+    },
+    "overall_confidence": { "enum": ["low", "moderate", "high"] }
+  }
+}

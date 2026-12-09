@@ -1,0 +1,79 @@
+{
+  "built_at": "2026-12-07T17:56:37.807314+00:00",
+  "file": "data\\benchmarks\\threadmind_bench_v1.jsonl",
+  "sha256": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+  "rows": 200,
+  "category": {
+    "relationship_linking": 40,
+    "claim_evidence_extraction": 40,
+    "conflicting_findings": 40,
+    "limitations_follow_up": 40,
+    "missing_evidence_uncertainty": 40
+  },
+  "domain": {
+    "biology": 30,
+    "physics": 30,
+    "machine_learning": 27,
+    "interdisciplinary": 24,
+    "computer_science": 30,
+    "environmental_science": 30,
+    "artificial_intelligence": 29
+  },
+  "scenario_variants": {
+    "relationship_linking|base": 40,
+    "claim_evidence_extraction|base": 40,
+    "conflicting_findings|failed_replication": 18,
+    "conflicting_findings|settings": 11,
+    "conflicting_findings|moderator": 11,
+    "limitations_follow_up|small_sample": 11,
+    "limitations_follow_up|few_runs": 13,
+    "limitations_follow_up|single_setting": 16,
+    "missing_evidence_uncertainty|unreported": 17,
+    "missing_evidence_uncertainty|correlation": 14,
+    "missing_evidence_uncertainty|external": 9
+  },
+  "relationship_label_rows": {
+    "extends": 54,
+    "insufficient_evidence": 101,
+    "replicates": 35,
+    "unrelated": 57,
+    "supports": 52,
+    "uses_same_method": 20,
+    "critiques": 69,
+    "contradicts": 40,
+    "follow_up": 40
+  },
+  "evidence_status_rows": {
+    "supported": 173,
+    "uncertain": 106,
+    "insufficient": 73,
+    "disputed": 41
+  },
+  "rows_failing_schema_or_grounding": 0,
+  "rows_failing_semantic": 0,
+  "failures": {},
+  "dataset_level_issues": [],
+  "overlap_with_training": {
+    "topic_fields_shared": {
+      "key": [],
+      "topic": [],
+      "method": [],
+      "baseline": [],
+      "setting_a": [],
+      "setting_b": [],
+      "extension": [],
+      "other_use": []
+    },
+    "identical_prompts": 0,
+    "max_record_3gram_jaccard_vs_any_training_row": 0.105,
+    "mean_nearest_training_jaccard": 0.079,
+    "instruction_templates_shared": [],
+    "record_openings_shared_with_training": {
+      "In a synthetic set": 2,
+      "In a synthetic cohort": 1
+    }
+  },
+  "shared_by_design": "Record header format ([Pxxx] type | year | synthetic record) and the gold completion wording style are shared with training, since they are the input and output contract.",
+  "human_review": "0 reviewed; plan: review 40 rows (8 per category) before reporting results.",
+  "independent_and_valid": true
+}

@@ -1,0 +1,86 @@
+{
+  "file": "data\\raw\\invent\\629fd884-4009-479d-ac99-9abdcb91bdd5.jsonl",
+  "rows": 100,
+  "columns": [
+    "enhanced_completion",
+    "enhanced_prompt"
+  ],
+  "completion_parses_as_json": 54,
+  "non_json": 46,
+  "non_json_with_code_fence": 45,
+  "non_json_recoverable_by_extracting_object": 45,
+  "non_json_start_patterns": [
+    [
+      "```json\n{\n  \"re",
+      45
+    ],
+    [
+      "{\n  \"research_q",
+      1
+    ]
+  ],
+  "schema_error_locations": [
+    [
+      "unresolved_questions/N",
+      296
+    ],
+    [
+      "limitations/N",
+      280
+    ],
+    [
+      "contradictions/N",
+      120
+    ],
+    [
+      "research_progression",
+      90
+    ],
+    [
+      "overall_confidence",
+      69
+    ],
+    [
+      "research_progression/N",
+      40
+    ],
+    [
+      "contradictions",
+      26
+    ],
+    [
+      "limitations",
+      25
+    ],
+    [
+      "unresolved_questions",
+      16
+    ],
+    [
+      "relationships/N",
+      14
+    ],
+    [
+      "relationships/N/relationship",
+      1
+    ]
+  ],
+  "distinct_record_ids_in_prompt": {
+    "3": 1,
+    "4": 13,
+    "5": 45,
+    "6": 41
+  },
+  "rows_mentioning_real_world_names": {
+    "PDBbind": 1,
+    "et al": 12,
+    "Nature": 9,
+    "CIFAR": 2,
+    "ResNet": 1,
+    "COCO": 1,
+    "doi": 3,
+    "ImageNet": 1,
+    "arXiv": 1,
+    "GPT-": 1
+  }
+}

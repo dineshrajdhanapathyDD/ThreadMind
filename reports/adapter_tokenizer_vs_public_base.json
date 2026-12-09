@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-12-07T20:16:36.239203+00:00",
+  "tokenizer": {
+    "model_type": [
+      "BPE",
+      "BPE"
+    ],
+    "vocab_identical": true,
+    "vocab_size": [
+      248044,
+      248044
+    ],
+    "merges_identical": true,
+    "merges_count": [
+      247587,
+      247587
+    ],
+    "added_tokens_identical": false,
+    "added_only_in_archive": [
+      [
+        248070,
+        "<|audio_start|>"
+      ],
+      [
+        248071,
+        "<|audio_end|>"
+      ],
+      [
+        248072,
+        "<tts_pad>"
+      ],
+      [
+        248073,
+        "<tts_text_bos>"
+      ],
+      [
+        248074,
+        "<tts_text_eod>"
+      ],
+      [
+        248075,
+        "<tts_text_bos_single>"
+      ],
+      [
+        248076,
+        "<|audio_pad|>"
+      ]
+    ],
+    "added_only_in_public": [],
+    "pre_tokenizer_identical": false,
+    "normalizer_identical": true,
+    "decoder_identical": false
+  },
+  "tokenizer_config_differences": {},
+  "chat_template_identical": false,
+  "chat_template_diff": [
+    "--- public",
+    "+++ archive",
+    "@@ -77,5 +77,2 @@",
+    " {%- endfor %}",
+    "-{%- if ns.multi_step_tool %}",
+    "-    {{- raise_exception('No user query found in messages.') }}",
+    "-{%- endif %}",
+    " {%- for message in messages %}"
+  ],
+  "tokenization_equivalent": false,
+  "combining_mark_check": "0 combining-mark (Unicode M*) characters in the 1,020 uploaded training rows and in the 200 benchmark rows, so the pre-tokenizer regex difference ([\\p{L}\\p{M}]+ vs \\p{L}+) does not change how these texts are split. Decoder flag differences (add_prefix_space, trim_offsets, use_regex) affect decoding only; not tested."
+}

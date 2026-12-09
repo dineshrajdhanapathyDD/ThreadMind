@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0044",
+  "output": "{\"research_question\": \"Does exposure constraints reduce overexposure of popular items?\", \"main_claims\": [{\"claim\": \"Exposure-constrained ranking outperformed relevance-only ranking on exposure disparity in a synthetic job-listing marketplace (12.7% vs 22.8%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Exposure-constrained ranking outperformed relevance-only ranking on exposure disparity in a synthetic rental-listing marketplace (17.4% vs 22.1%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P003\", \"target_id\": \"P001\", \"relationship\": \"supports\", \"explanation\": \"P003 uses a different evaluation protocol and also finds exposure-constrained ranking ahead of relevance-only ranking, consistent with P001.\"}, {\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P002 proposes a connection between exposure-constrained ranking and news feed ordering; it has no data, so it cannot be checked.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2013: Initial evaluation of exposure-constrained ranking against relevance-only ranking in a synthetic job-listing marketplace.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2014: Speculative discussion without data.\"}, {\"step\": 3, \"source_id\": \"P003\", \"description\": \"2015: Independent test with a different evaluation protocol.\"}], \"unresolved_questions\": [{\"question\": \"Does exposure-constrained ranking help with news feed ordering? P002 proposes this without data.\", \"source_ids\": [\"P002\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 396,
+  "output_tokens": 440,
+  "hit_max_tokens": false,
+  "seconds": 39.2,
+  "tokens_per_second": 11.23,
+  "peak_gpu_memory_gib": 8.76
+}

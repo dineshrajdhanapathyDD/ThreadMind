@@ -1,0 +1,467 @@
+{
+  "label": "threadmind",
+  "stage": "short",
+  "scored_at": "2026-12-09T05:11:07.963669+00:00",
+  "benchmark_sha256": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+  "outputs_file": "reports\\eval\\threadmind_short_outputs.jsonl",
+  "outputs_sha256": "15b7636f4ef73bdc76e8605d0b69ee40f80e5e50c0d4f88b388ba61b8f1c977a",
+  "inference_meta": {
+    "label": "threadmind",
+    "stage": "short",
+    "rows": 20,
+    "example_ids": [
+      "TM-BENCH-0001",
+      "TM-BENCH-0002",
+      "TM-BENCH-0003",
+      "TM-BENCH-0004",
+      "TM-BENCH-0041",
+      "TM-BENCH-0042",
+      "TM-BENCH-0043",
+      "TM-BENCH-0044",
+      "TM-BENCH-0081",
+      "TM-BENCH-0082",
+      "TM-BENCH-0083",
+      "TM-BENCH-0084",
+      "TM-BENCH-0121",
+      "TM-BENCH-0122",
+      "TM-BENCH-0123",
+      "TM-BENCH-0124",
+      "TM-BENCH-0161",
+      "TM-BENCH-0162",
+      "TM-BENCH-0163",
+      "TM-BENCH-0164"
+    ],
+    "categories": {
+      "claim_evidence_extraction": 4,
+      "conflicting_findings": 4,
+      "limitations_follow_up": 4,
+      "missing_evidence_uncertainty": 4,
+      "relationship_linking": 4
+    },
+    "run_inference_sha256": "ebf7c2a36e79055b20e61b114b433ca8a97af3f8ae8121872bee1d364116f670",
+    "config": {
+      "benchmark": {
+        "file": "data/benchmarks/threadmind_bench_v1.jsonl",
+        "expected_sha256": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+        "rows": 200
+      },
+      "model": {
+        "base_model": "Qwen/Qwen3.5-4B",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "load_classes": [
+          "AutoModelForImageTextToText",
+          "AutoModelForCausalLM"
+        ],
+        "adapter_base_aliases": [
+          "togethercomputer/Qwen3.5-4B"
+        ],
+        "dtype": "float16"
+      },
+      "prompting": {
+        "system_prompt": null,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "generation": {
+        "do_sample": false,
+        "max_new_tokens": 2048,
+        "repetition_penalty": 1.0,
+        "seed": 20261207,
+        "batch_size": 1
+      },
+      "stages": {
+        "smoke": 5,
+        "short": 20,
+        "full": 200
+      }
+    },
+    "model_class": "AutoModelForImageTextToText",
+    "model_load_fallback_errors": [
+      "adapter declares base 'togethercomputer/Qwen3.5-4B'; loaded on Qwen/Qwen3.5-4B@851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a (recorded alias)",
+      "lora_modules_injected=128"
+    ],
+    "adapter_dir": "/kaggle/input/datasets/dineshrajdhanapathy/threadmind-lora-adapter-v1",
+    "adapter_sha256": "a6d98211bfbfc187353ac37c9e052391df0218f83e6a03cb82d981cc8e4cd0f7",
+    "benchmark_sha256": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+    "seconds_total": 1188.7,
+    "torch": "2.11.0+cu130",
+    "transformers": "5.27.0",
+    "peft": "0.22.0",
+    "device": "Tesla T4",
+    "gpu": {
+      "name": "Tesla T4",
+      "total_memory_gib": 14.56,
+      "count": 2,
+      "capability": "7.5"
+    },
+    "load_seconds": 80.4,
+    "gpu_memory_after_load_gib": 8.62,
+    "model_dtype": "torch.float16",
+    "hf_device_map": {}
+  },
+  "overall": {
+    "examples": 20,
+    "missing_outputs": 0,
+    "json_validity_strict": 1.0,
+    "json_validity_lenient": 1.0,
+    "schema_validity": 1.0,
+    "relationship_micro": {
+      "precision": 0.9804,
+      "recall": 1.0,
+      "f1": 0.9901,
+      "tp": 50,
+      "fp": 1,
+      "fn": 0
+    },
+    "relationship_pair_label_accuracy": 1.0,
+    "claim_extraction": {
+      "precision": 0.9123,
+      "recall": 0.9123,
+      "f1": 0.9123,
+      "tp": 52,
+      "fp": 5,
+      "fn": 5
+    },
+    "evidence_attribution_accuracy": 0.9825,
+    "evidence_attribution_precision": 0.9825,
+    "evidence_status_accuracy_on_matched": 0.9286,
+    "unsupported_claim_rate": 0.0175,
+    "hallucinated_id_rate": 0.0,
+    "contradiction_detection_example": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    },
+    "contradiction_pairs": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    },
+    "overall_confidence_accuracy": 0.9,
+    "relationship_macro_f1": 0.9962,
+    "relationship_per_label": {
+      "supports": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "contradicts": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "extends": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "replicates": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "critiques": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "uses_same_method": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "follow_up": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "unrelated": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "insufficient_evidence": {
+        "precision": 0.9333,
+        "recall": 1.0,
+        "f1": 0.9655,
+        "tp": 14,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    "macro_f1_labels": [
+      "supports",
+      "contradicts",
+      "extends",
+      "replicates",
+      "critiques",
+      "uses_same_method",
+      "follow_up",
+      "unrelated",
+      "insufficient_evidence"
+    ]
+  },
+  "by_category": {
+    "claim_evidence_extraction": {
+      "examples": 4,
+      "missing_outputs": 0,
+      "json_validity_strict": 1.0,
+      "json_validity_lenient": 1.0,
+      "schema_validity": 1.0,
+      "relationship_micro": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333,
+        "tp": 7,
+        "fp": 1,
+        "fn": 0
+      },
+      "relationship_pair_label_accuracy": 1.0,
+      "claim_extraction": {
+        "precision": 0.9,
+        "recall": 0.8182,
+        "f1": 0.8571,
+        "tp": 9,
+        "fp": 1,
+        "fn": 2
+      },
+      "evidence_attribution_accuracy": 0.9091,
+      "evidence_attribution_precision": 1.0,
+      "evidence_status_accuracy_on_matched": 0.9,
+      "unsupported_claim_rate": 0.0,
+      "hallucinated_id_rate": 0.0,
+      "contradiction_detection_example": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "contradiction_pairs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overall_confidence_accuracy": 0.75
+    },
+    "conflicting_findings": {
+      "examples": 4,
+      "missing_outputs": 0,
+      "json_validity_strict": 1.0,
+      "json_validity_lenient": 1.0,
+      "schema_validity": 1.0,
+      "relationship_micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "relationship_pair_label_accuracy": 1.0,
+      "claim_extraction": {
+        "precision": 0.8333,
+        "recall": 0.8333,
+        "f1": 0.8333,
+        "tp": 10,
+        "fp": 2,
+        "fn": 2
+      },
+      "evidence_attribution_accuracy": 1.0,
+      "evidence_attribution_precision": 1.0,
+      "evidence_status_accuracy_on_matched": 0.8333,
+      "unsupported_claim_rate": 0.0,
+      "hallucinated_id_rate": 0.0,
+      "contradiction_detection_example": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "contradiction_pairs": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "overall_confidence_accuracy": 1.0
+    },
+    "limitations_follow_up": {
+      "examples": 4,
+      "missing_outputs": 0,
+      "json_validity_strict": 1.0,
+      "json_validity_lenient": 1.0,
+      "schema_validity": 1.0,
+      "relationship_micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0
+      },
+      "relationship_pair_label_accuracy": 1.0,
+      "claim_extraction": {
+        "precision": 0.8462,
+        "recall": 0.9167,
+        "f1": 0.88,
+        "tp": 11,
+        "fp": 2,
+        "fn": 1
+      },
+      "evidence_attribution_accuracy": 1.0,
+      "evidence_attribution_precision": 0.9231,
+      "evidence_status_accuracy_on_matched": 0.9167,
+      "unsupported_claim_rate": 0.0769,
+      "hallucinated_id_rate": 0.0,
+      "contradiction_detection_example": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "contradiction_pairs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overall_confidence_accuracy": 0.75
+    },
+    "missing_evidence_uncertainty": {
+      "examples": 4,
+      "missing_outputs": 0,
+      "json_validity_strict": 1.0,
+      "json_validity_lenient": 1.0,
+      "schema_validity": 1.0,
+      "relationship_micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "relationship_pair_label_accuracy": 1.0,
+      "claim_extraction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "evidence_attribution_accuracy": 1.0,
+      "evidence_attribution_precision": 1.0,
+      "evidence_status_accuracy_on_matched": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "hallucinated_id_rate": 0.0,
+      "contradiction_detection_example": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "contradiction_pairs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overall_confidence_accuracy": 1.0
+    },
+    "relationship_linking": {
+      "examples": 4,
+      "missing_outputs": 0,
+      "json_validity_strict": 1.0,
+      "json_validity_lenient": 1.0,
+      "schema_validity": 1.0,
+      "relationship_micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      "relationship_pair_label_accuracy": 1.0,
+      "claim_extraction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "evidence_attribution_accuracy": 1.0,
+      "evidence_attribution_precision": 1.0,
+      "evidence_status_accuracy_on_matched": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "hallucinated_id_rate": 0.0,
+      "contradiction_detection_example": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "contradiction_pairs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overall_confidence_accuracy": 1.0
+    }
+  }
+}

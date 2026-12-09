@@ -1,0 +1,45 @@
+{
+  "rows": 1051,
+  "nearest_neighbour_jaccard": {
+    "mean": 0.306,
+    "median": 0.255,
+    "p95": 1.0,
+    "max": 1.0
+  },
+  "distinct_record_openings_4_words": 611,
+  "top_record_openings": [
+    [
+      "This report asks whether",
+      180
+    ],
+    [
+      "A methodological commentary on",
+      149
+    ],
+    [
+      "Repeating the protocol of",
+      143
+    ],
+    [
+      "In a discussion thread,",
+      115
+    ],
+    [
+      "To address the limitation",
+      111
+    ],
+    [
+      "A short note lists",
+      96
+    ],
+    [
+      "Responding to the stated",
+      93
+    ],
+    [
+      "Using a different evaluation",
+      90
+    ]
+  ],
+  "distinct_explanation_openings": 595
+}

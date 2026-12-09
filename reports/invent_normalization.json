@@ -1,0 +1,398 @@
+{
+  "generated_at": "2026-12-07T09:14:49.768356+00:00",
+  "source_dataset_id": "629fd884-4009-479d-ac99-9abdcb91bdd5",
+  "raw_file": "data\\raw\\invent\\629fd884-4009-479d-ac99-9abdcb91bdd5.jsonl",
+  "raw_sha256": "f795d5ab688b9673ff5964b43c1ebf477eb21761571610e1ac879903af2ccb2c",
+  "raw_rows": 100,
+  "raw_parse_errors": 0,
+  "rejected_before_validation": 65,
+  "rejection_reasons": [
+    [
+      "limitations item names no record ID",
+      44
+    ],
+    [
+      "real-world reference",
+      16
+    ],
+    [
+      "contradiction names fewer than two record IDs",
+      2
+    ],
+    [
+      "progression string names 2 record IDs",
+      2
+    ],
+    [
+      "completion is not JSON",
+      1
+    ]
+  ],
+  "normalized_rows": 35,
+  "rows_with_transformations": 35,
+  "transformations": [
+    [
+      "limitations: string item -> object (ids from text)",
+      35
+    ],
+    [
+      "unresolved_questions: string item -> object (ids from text)",
+      35
+    ],
+    [
+      "contradictions: string item -> object (ids from text)",
+      32
+    ],
+    [
+      "overall_confidence: lower-cased",
+      16
+    ],
+    [
+      "stripped code fence",
+      16
+    ],
+    [
+      "contradictions: string -> one-item list",
+      16
+    ],
+    [
+      "limitations: string -> one-item list",
+      16
+    ],
+    [
+      "unresolved_questions: string -> one-item list",
+      9
+    ],
+    [
+      "contradictions: missing source_ids filled from the item's own text",
+      2
+    ]
+  ],
+  "validator_errors_by_code": [
+    [
+      "schema",
+      48
+    ]
+  ],
+  "rows_passing_validator": 0,
+  "near_duplicates_among_valid": 0,
+  "dataset_level_errors": [],
+  "failing_examples": {
+    "TM-INV-0008": [
+      "schema: research_progression: \"Research began with the identification of short-term efficacy in P001, followed by a long-term replication in P002 showing decay. A methodological critique in P003 highlighted musical training as a confounder, leading to a controlled follow-up in P004 that demonstrated the system's long-term benefit is specific to non-musicians. Theoretical mechanisms have been suggested via neuroimaging (P006) and potential synergistic combinations (P005).\" is not of type 'array'"
+    ],
+    "TM-INV-0010": [
+      "schema: research_progression: 'The research progressed from initial single-threaded benchmarking of index structures (P001), to replication on multi-core distributed systems (P002), followed by a methodological critique regarding data realism (P003), which led to empirical validation using real-world skewed data (P004), and finally to theoretical speculation regarding future hardware architectures (P005).' is not of type 'array'"
+    ],
+    "TM-INV-0012": [
+      "schema: overall_confidence: 'uncertain' is not one of ['low', 'moderate', 'high']",
+      "schema: research_progression: 'The field moved from initial optimism about standalone deep learning accuracy (P001) to recognizing overfitting and generalization failures (P002). Methodological critiques highlighted confounding variables (P003), leading to hybrid approaches combining image and soil data (P004), and finally to speculative discussions on transfer learning to solve remaining robustness issues (P006).' is not of type 'array'"
+    ],
+    "TM-INV-0017": [
+      "schema: research_progression: 'Initial trial established efficacy in a narrow cohort (P001), followed by methodological concerns regarding generalizability (P002). A broader replication confirmed reduced efficacy (P003), combination therapy was explored for an enhanced effect (P004), and mechanistic hypotheses were generated to explain cohort differences (P005).' is not of type 'array'"
+    ],
+    "TM-INV-0018": [
+      "schema: overall_confidence: 'High, conditional on temperature specification' is not one of ['low', 'moderate', 'high']",
+      "schema: research_progression: 'The research began with a general performance claim (P001), which was disputed by a low-temperature test (P002). A methodological critique (P004) identified temperature as the missing variable. Subsequent high-temperature testing (P003) and replication (P005) confirmed the original claim under specific conditions.' is not of type 'array'"
+    ],
+    "TM-INV-0020": [
+      "schema: research_progression: 'The field has progressed from an initial high-accuracy claim on clean data (P001) to a failed replication highlighting environmental noise (P002), followed by a methodological critique identifying biofilm as the cause (P003), and finally an extended model incorporating biofilm filtering that restores high accuracy (P004).' is not of type 'array'"
+    ],
+    "TM-INV-0021": [
+      "schema: research_progression: 'Research has moved from establishing baseline predictive performance of Random Forest models in high-income settings (P001) to comparing algorithmic efficacy (P002), testing geographic generalizability in data-sparse regions (P003), critiquing methodological rigor regarding confounders (P004), identifying thematic gaps in event types (P005), and proposing speculative solutions for data scarcity (P006).' is not of type 'array'"
+    ],
+    "TM-INV-0023": [
+      "schema: overall_confidence: 'uncertain' is not one of ['low', 'moderate', 'high']",
+      "schema: research_progression: 'The field has moved from initial high-performance claims on standard datasets (P001) to identifying specific failure modes in under-represented classes like membrane proteins (P002). Critiques regarding physical interpretability (P003) have prompted the development of hybrid physics-ML models (P004) which show promise in mitigating these specific failures. Current reviews (P005) acknowledge progress but highlight lingering interpretability gaps.' is not of type 'array'"
+    ],
+    "TM-INV-0024": [
+      "schema: contradictions/0: Additional properties are not allowed ('involved_ids' was unexpected)",
+      "schema: overall_confidence: 'uncertain' is not one of ['low', 'moderate', 'high']",
+      "schema: research_progression: 'Initial findings (P001) identified a backward replay bias in constrained tasks. This was critically evaluated for methodological artifacts (P003) and subsequently replicated and extended to show context-dependency (P004). Parallel investigations into prefrontal coupling (P002) yielded ambiguous results regarding functional integration, leading to speculative hypotheses about alternative coding mechanisms (P005).' is not of type 'array'"
+    ],
+    "TM-INV-0025": [
+      "schema: research_progression: 'The research began with an observation of entanglement in hydrides at 290K (P001), followed by an unsuccessful attempt at verification via spectroscopy (P002), the subsequent development of a theoretical framework explaining the phenomenon via lattice stabilization (P004), and a meta-analysis of citation practices (P003).' is not of type 'array'"
+    ],
+    "TM-INV-0026": [
+      "schema: research_progression: 'Initial high-performance claims (P001) were experimentally tested showing lower flux (P002), followed by methodological variations in replication (P003), and a theoretical discussion on causes of variance (P004).' is not of type 'array'"
+    ],
+    "TM-INV-0027": [
+      "schema: research_progression: 'Initial trials (P001) established acute efficacy of automated tools. Follow-up data (P002) questioned long-term value. Independent replication (P003) confirmed acute effects but noted limitations in generalizability and magnitude. Methodological reviews (P004) highlighted measurement biases. Recent syntheses (P005) may be overgeneralizing by ignoring these nuances, while theoretical work (P006) attempts to explain the divergence between short and long-term outcomes.' is not of type 'array'"
+    ],
+    "TM-INV-0030": [
+      "schema: research_progression: 'The research progressed from identifying a correlation via self-reporting (P001), to an unsuccessful attempt to replicate these gains in a controlled simulation (P002), followed by a methodological critique of that simulation (P003), which led to a longitudinal field study confirming real-world behavioral improvements (P004), and finally to theoretical speculation regarding the underlying mechanism (P005).' is not of type 'array'"
+    ],
+    "TM-INV-0037": [
+      "schema: contradictions/0: Additional properties are not allowed ('resolution' was unexpected)",
+      "schema: overall_confidence: 'High regarding geometry efficacy post-mitigation; Low regarding scalability and cost feasibility.' is not one of ['low', 'moderate', 'high']",
+      "schema: research_progression: 'The research progressed from a theoretical proposal for increased sensitivity (P001), to an experimental trial with suboptimal results (P002), to a methodological critique identifying noise interference (P003), to a successful verification via noise filtration (P004), and finally to speculative discussions on broader applications (P005).' is not of type 'array'"
+    ],
+    "TM-INV-0040": [
+      "schema: overall_confidence: \"Moderate regarding the correlation between management and recovery; Low regarding definitive causal attribution due to unmeasured confounders (genetics, funding) and P001's explicit warning against inferring causation from correlation.\" is not one of ['low', 'moderate', 'high']",
+      "schema: research_progression: 'Initial observational correlation of management and recovery (P001) was supported by a controlled intervention replicating the effects (P002). A methodological challenge regarding temperature confounders (P003) was empirically refuted by satellite data (P004). Subsequently, new theoretical and socioeconomic confounders regarding genetic diversity (P005) and funding levels (P006) were introduced.' is not of type 'array'"
+    ]
+  },
+  "rejected": [
+    {
+      "example_id": "TM-INV-0001",
+      "reason": "limitations item names no record ID: 'The 12-month observation period is significantly shorter than the claimed seques'"
+    },
+    {
+      "example_id": "TM-INV-0002",
+      "reason": "real-world reference: 'PDBbind'"
+    },
+    {
+      "example_id": "TM-INV-0003",
+      "reason": "limitations item names no record ID: 'Evidence is based on synthetic records.'"
+    },
+    {
+      "example_id": "TM-INV-0004",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0005",
+      "reason": "limitations item names no record ID: 'Testing duration is limited to 100 hours.'"
+    },
+    {
+      "example_id": "TM-INV-0006",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0007",
+      "reason": "limitations item names no record ID: 'Observed improvements are correlational; causation regarding topology optimizati'"
+    },
+    {
+      "example_id": "TM-INV-0009",
+      "reason": "limitations item names no record ID: 'In-vitro inhibition results do not guarantee in-vivo therapeutic efficacy due to'"
+    },
+    {
+      "example_id": "TM-INV-0011",
+      "reason": "limitations item names no record ID: 'Use of a single cultural symbol (American flag) for international replications l'"
+    },
+    {
+      "example_id": "TM-INV-0013",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0014",
+      "reason": "limitations item names no record ID: 'Records are synthetic.'"
+    },
+    {
+      "example_id": "TM-INV-0015",
+      "reason": "limitations item names no record ID: 'Small sample sizes (76 and 122 participants) relative to the number of genetic p'"
+    },
+    {
+      "example_id": "TM-INV-0016",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0019",
+      "reason": "limitations item names no record ID: 'The records are synthetic and may not reflect real-world network conditions or d'"
+    },
+    {
+      "example_id": "TM-INV-0022",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0028",
+      "reason": "limitations item names no record ID: 'All data is synthetic and derived from a limited sample of two prototype configu'"
+    },
+    {
+      "example_id": "TM-INV-0029",
+      "reason": "real-world reference: 'CIFAR'"
+    },
+    {
+      "example_id": "TM-INV-0031",
+      "reason": "limitations item names no record ID: 'The analysis relies on synthetic records.'"
+    },
+    {
+      "example_id": "TM-INV-0032",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0033",
+      "reason": "limitations item names no record ID: 'Conclusions regarding efficacy are highly dependent on the choice between fixed-'"
+    },
+    {
+      "example_id": "TM-INV-0034",
+      "reason": "limitations item names no record ID: 'All records are synthetic.'"
+    },
+    {
+      "example_id": "TM-INV-0035",
+      "reason": "limitations item names no record ID: 'Evidence is limited to a small set of synthetic records.'"
+    },
+    {
+      "example_id": "TM-INV-0036",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0038",
+      "reason": "limitations item names no record ID: 'Observational designs cannot establish causality; intervention trials may be too'"
+    },
+    {
+      "example_id": "TM-INV-0039",
+      "reason": "limitations item names no record ID: 'The findings rely on synthetic records which summarize complex datasets into bri'"
+    },
+    {
+      "example_id": "TM-INV-0042",
+      "reason": "limitations item names no record ID: 'Experiment 3 had low statistical power (56%) to detect the point-null effect, ma'"
+    },
+    {
+      "example_id": "TM-INV-0043",
+      "reason": "contradiction names fewer than two record IDs: 'P004 attempts to resolve this contradiction by distinguishing moral ambiguity fr'"
+    },
+    {
+      "example_id": "TM-INV-0044",
+      "reason": "limitations item names no record ID: 'The initial high-performance claims were based on simulated environments that om'"
+    },
+    {
+      "example_id": "TM-INV-0045",
+      "reason": "limitations item names no record ID: 'The records are synthetic and may not reflect real-world variability.'"
+    },
+    {
+      "example_id": "TM-INV-0046",
+      "reason": "limitations item names no record ID: 'The synthetic records do not provide access to the raw data from the original 19'"
+    },
+    {
+      "example_id": "TM-INV-0049",
+      "reason": "limitations item names no record ID: 'Textual narrative synthesis relies on researcher judgement for sub-grouping, lim'"
+    },
+    {
+      "example_id": "TM-INV-0050",
+      "reason": "limitations item names no record ID: 'The provided records are synthetic and may not reflect real-world variability.'"
+    },
+    {
+      "example_id": "TM-INV-0051",
+      "reason": "limitations item names no record ID: 'Correlation does not imply causation between Defensin-3 levels and periodontitis'"
+    },
+    {
+      "example_id": "TM-INV-0053",
+      "reason": "progression string names 2 record IDs: 'P003 validates P001 via controlled study in temperate zones.'"
+    },
+    {
+      "example_id": "TM-INV-0055",
+      "reason": "limitations item names no record ID: 'Performance varies significantly based on clause complexity and test set composi'"
+    },
+    {
+      "example_id": "TM-INV-0056",
+      "reason": "limitations item names no record ID: 'In vivo efficacy did not translate to host survival benefits.'"
+    },
+    {
+      "example_id": "TM-INV-0057",
+      "reason": "limitations item names no record ID: 'Geographic transferability of deep learning models is limited by local environme'"
+    },
+    {
+      "example_id": "TM-INV-0059",
+      "reason": "limitations item names no record ID: 'The specific mechanism by which the surfactant reduces PDI is not fully elucidat'"
+    },
+    {
+      "example_id": "TM-INV-0061",
+      "reason": "real-world reference: 'ImageNet'"
+    },
+    {
+      "example_id": "TM-INV-0063",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0064",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0065",
+      "reason": "real-world reference: 'ArXiv'"
+    },
+    {
+      "example_id": "TM-INV-0069",
+      "reason": "limitations item names no record ID: 'Analysis relies solely on reported statistics and text; raw data was not accesse'"
+    },
+    {
+      "example_id": "TM-INV-0070",
+      "reason": "limitations item names no record ID: 'All records are synthetic and rely on simulations rather than empirical flight d'"
+    },
+    {
+      "example_id": "TM-INV-0071",
+      "reason": "limitations item names no record ID: 'Records are synthetic, and the geographic specificity is limited to the South Pa'"
+    },
+    {
+      "example_id": "TM-INV-0072",
+      "reason": "limitations item names no record ID: 'Data latency remains a critical bottleneck for GeoAI during peak storm events.'"
+    },
+    {
+      "example_id": "TM-INV-0073",
+      "reason": "limitations item names no record ID: 'Early studies suffered from detection efficiency calibration errors.'"
+    },
+    {
+      "example_id": "TM-INV-0075",
+      "reason": "real-world reference: 'GPT-4'"
+    },
+    {
+      "example_id": "TM-INV-0076",
+      "reason": "completion is not JSON: Expecting ',' delimiter"
+    },
+    {
+      "example_id": "TM-INV-0077",
+      "reason": "limitations item names no record ID: 'The records rely on physical proxies (L* values, volume) rather than direct sens'"
+    },
+    {
+      "example_id": "TM-INV-0078",
+      "reason": "limitations item names no record ID: 'HDR enhancement strategies relying on cell cycle manipulation or template design'"
+    },
+    {
+      "example_id": "TM-INV-0080",
+      "reason": "limitations item names no record ID: 'Geographic scope is limited to specific mountain ranges.'"
+    },
+    {
+      "example_id": "TM-INV-0081",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0082",
+      "reason": "limitations item names no record ID: 'All records are synthetic; the initial high-efficiency claim was based on a spec'"
+    },
+    {
+      "example_id": "TM-INV-0084",
+      "reason": "real-world reference: 'et al.'"
+    },
+    {
+      "example_id": "TM-INV-0086",
+      "reason": "limitations item names no record ID: 'Reliance on murine models only, limiting generalizability'"
+    },
+    {
+      "example_id": "TM-INV-0087",
+      "reason": "limitations item names no record ID: 'The evidence for LNP superiority regarding immune evasion is currently speculati'"
+    },
+    {
+      "example_id": "TM-INV-0089",
+      "reason": "limitations item names no record ID: \"Initial GMD results showed reduced performance on the public 'NetFlow-2023' data\""
+    },
+    {
+      "example_id": "TM-INV-0091",
+      "reason": "limitations item names no record ID: 'Reliance on post-hoc analyses to identify confounds raises concerns about multip'"
+    },
+    {
+      "example_id": "TM-INV-0092",
+      "reason": "limitations item names no record ID: 'The original ALR-S implementation fails to maintain efficiency on datasets with '"
+    },
+    {
+      "example_id": "TM-INV-0093",
+      "reason": "limitations item names no record ID: 'Standard PCR genotyping is insufficient for detecting large structural variants,'"
+    },
+    {
+      "example_id": "TM-INV-0095",
+      "reason": "limitations item names no record ID: 'The records are synthetic and may not generalize to real-world populations.'"
+    },
+    {
+      "example_id": "TM-INV-0096",
+      "reason": "contradiction names fewer than two record IDs: 'P003 claims in vitro assays overestimate off-target rates, but this is explicitl'"
+    },
+    {
+      "example_id": "TM-INV-0098",
+      "reason": "limitations item names no record ID: \"The definition of what constitutes 'social priming' may vary, potentially affect\""
+    },
+    {
+      "example_id": "TM-INV-0100",
+      "reason": "progression string names 2 record IDs: 'Initial studies (P001, P002) focus on demonstrating improved accuracy and physic'"
+    }
+  ],
+  "note": "Raw Invent file is unchanged. Valid rows still need human review before training."
+}

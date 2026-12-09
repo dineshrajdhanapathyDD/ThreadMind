@@ -1,0 +1,66 @@
+{
+  "operation": "invent",
+  "executed_at": "2026-12-07T07:51:38.568865+00:00",
+  "params_hash": "b56eca1ee270152c",
+  "quote": {
+    "estimate": true,
+    "id": null,
+    "name": "threadmind-invent-v0.1",
+    "training_type": "instruction_dataset",
+    "domains": [
+      "academic_education",
+      "science"
+    ],
+    "subdomains": [
+      "academic_education.academic_research",
+      "science.scientific_method"
+    ],
+    "rows": 100,
+    "status": null,
+    "created_at": null,
+    "estimated_credits": 10.0,
+    "available_credits": 1550.0,
+    "dataset_description": null,
+    "constraints": null,
+    "constraints_status": null
+  },
+  "available_credits_before": 1550.0,
+  "response": {
+    "estimate": false,
+    "id": "629fd884-4009-479d-ac99-9abdcb91bdd5",
+    "name": "threadmind-invent-v0.1",
+    "training_type": "instruction_dataset",
+    "domains": [
+      "academic_education",
+      "science"
+    ],
+    "subdomains": [
+      "academic_education.academic_research",
+      "science.scientific_method"
+    ],
+    "rows": 100,
+    "status": "running",
+    "created_at": "2026-12-07 07:51:32.238000+00:00",
+    "estimated_credits": 10.0,
+    "available_credits": 1550.0,
+    "dataset_description": "Instruction data for a scientific research knowledge reconstruction model. Each prompt gives 3 to 6 short invented research records, each labelled with an ID such as P001, P002, and marked as synthetic: study abstracts, experimental reports with numerical results, replications, follow-up studies, methodological critiques, citation notes and speculative discussions, from machine learning, computer science, environmental science, physics, biology and interdisciplinary research. Each completion is a single JSON object with the keys research_question, main_claims (claim, source_ids, evidence_status), relationships (source_id, target_id, relationship, explanation), limitations, contradictions, research_progression, unresolved_questions and overall_confidence. Relationship labels are supports, contradicts, extends, replicates, critiques, uses_same_method, follow_up, unrelated and insufficient_evidence. Evidence status is supported, disputed, uncertain or insufficient. Completions cite only the supplied record IDs, never invent papers, authors, DOIs or numbers, treat a citation alone as insufficient evidence, never infer causation from correlation, and state unresolved questions explicitly.",
+    "constraints": {
+      "language": "English",
+      "prompt": [
+        "gives 3 to 6 short invented research records, each labelled with an ID such as P001, P002, and marked as synthetic",
+        "research records include study abstracts, experimental reports with numerical results, replications, follow-up studies, methodological critiques, citation notes and speculative discussions, from machine learning, computer science, environmental science, physics, biology and interdisciplinary research"
+      ],
+      "completion": [
+        "Format: single JSON object",
+        "Required structure: JSON object with keys: research_question, main_claims (fields: claim, source_ids, evidence_status), relationships (fields: source_id, target_id, relationship, explanation), limitations, contradictions, research_progression, unresolved_questions, overall_confidence. Relationship labels: supports, contradicts, extends, replicates, critiques, uses_same_method, follow_up, unrelated, insufficient_evidence. Evidence status values: supported, disputed, uncertain, insufficient.",
+        "cite only the supplied record IDs",
+        "never invent papers, authors, DOIs or numbers",
+        "treat a citation alone as insufficient evidence",
+        "never infer causation from correlation",
+        "state unresolved questions explicitly"
+      ]
+    },
+    "constraints_status": "applied"
+  },
+  "note": "Actual consumption = balance before - balance after, read once the job finishes."
+}

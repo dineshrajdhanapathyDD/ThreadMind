@@ -1,0 +1,133 @@
+{
+  "audited_at": "2026-12-09T05:18:12.049124+00:00",
+  "checks": {
+    "bench_hash": {
+      "status": "PASS",
+      "detail": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d"
+    },
+    "bench_200_valid_rows": {
+      "status": "PASS",
+      "detail": {
+        "rows": 200,
+        "parse_errors": 0
+      }
+    },
+    "bench_ids_complete_unique": {
+      "status": "PASS",
+      "detail": {
+        "duplicates": [],
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    "bench_five_categories_40_each": {
+      "status": "PASS",
+      "detail": {
+        "relationship_linking": 40,
+        "claim_evidence_extraction": 40,
+        "conflicting_findings": 40,
+        "limitations_follow_up": 40,
+        "missing_evidence_uncertainty": 40
+      }
+    },
+    "bench_reference_and_scoring_fields": {
+      "status": "PASS",
+      "detail": {
+        "gold_schema_invalid": [],
+        "missing_fields": []
+      }
+    },
+    "exact_duplicate_prompts": {
+      "status": "PASS",
+      "detail": []
+    },
+    "exact_duplicate_completions": {
+      "status": "PASS",
+      "detail": []
+    },
+    "exact_duplicate_record_texts": {
+      "status": "PASS",
+      "detail": []
+    },
+    "shared_record_titles": {
+      "status": "PASS",
+      "detail": {
+        "distinct_titles_shared": 0,
+        "examples": [],
+        "note": "Generic titles only; checked separately for topic content below."
+      }
+    },
+    "shared_topic_keys": {
+      "status": "PASS",
+      "detail": []
+    },
+    "shared_topic_content": {
+      "status": "PASS",
+      "detail": {}
+    },
+    "shared_generic_observational_variables": {
+      "status": "WARNING",
+      "detail": {
+        "corr_x": [
+          "water temperature",
+          "wind speed"
+        ],
+        "corr_y": [
+          "runtime reduction"
+        ],
+        "note": "Generic variable names (e.g. 'water temperature') used in correlational records."
+      }
+    },
+    "shared_source_ids": {
+      "status": "WARNING",
+      "detail": {
+        "note": "Record IDs P001-P006 are local labels reused in every example by design (both sets). They carry no content.",
+        "bench_records_per_example": {
+          "3": 79,
+          "4": 99,
+          "5": 16,
+          "6": 6
+        }
+      }
+    },
+    "near_duplicate_record_bodies": {
+      "status": "PASS",
+      "detail": {
+        "criterion": "word 3-gram Jaccard of record section vs every uploaded training row >= 0.5",
+        "count": 0,
+        "examples": []
+      }
+    },
+    "near_duplicate_completions": {
+      "status": "PASS",
+      "detail": {
+        "criterion": "word 3-gram Jaccard of gold completion vs every training completion >= 0.8",
+        "count": 0,
+        "examples": [],
+        "nearest_3gram_jaccard": {
+          "min": 0.251,
+          "median": 0.35,
+          "max": 0.533
+        },
+        "nearest_5gram_jaccard_median": 0.234
+      }
+    },
+    "template_level_overlap": {
+      "status": "WARNING",
+      "detail": {
+        "gold_sentences_with_identical_skeleton_in_training": "822/2217 (37.1%)",
+        "record_texts_with_identical_skeleton_in_training": "0/749",
+        "instruction_templates_shared": 0,
+        "skeleton_rule": "numbers -> N, record IDs -> P#; other words kept",
+        "interpretation": "Gold answers use the same sentence templates as training (shared completion builder). Record texts and instructions do not. The benchmark tests reconstruction on new topics and wording, not free-form generalisation."
+      }
+    },
+    "full_stage_selects_all_200_in_order": {
+      "status": "PASS",
+      "detail": 200
+    }
+  },
+  "run_inference_sha256": "ebf7c2a36e79055b20e61b114b433ca8a97af3f8ae8121872bee1d364116f670",
+  "metrics_sha256": "5f59cddd9c83c1ff1067118d91d20a84fccf405a94e3f0c82ae3b3dd4cf2ab0c",
+  "bench_sha256": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d"
+}

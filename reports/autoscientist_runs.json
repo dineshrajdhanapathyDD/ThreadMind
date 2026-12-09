@@ -1,0 +1,27 @@
+{
+  "retrieved_at": "2026-12-07T17:53:30.420331+00:00",
+  "runs": [
+    {
+      "id": "dc3d7dda-b817-4464-b462-9a21514cf09d",
+      "dataset_id": "6e630b74-c294-474e-a5ee-6dcec19a1eb0",
+      "model": "Qwen/Qwen3.5-4B",
+      "status": "running",
+      "created_at": "2026-12-07 17:50:57.770000+00:00",
+      "completed_at": null,
+      "iterations_completed": 0.0,
+      "max_iterations": 3.0,
+      "target_win_rate": 0.7,
+      "best_win_rate": null,
+      "training_method": "instruction",
+      "best_hyperparams": null,
+      "column_mapping": {
+        "prompt": "original_prompt",
+        "completion": "original_completion"
+      },
+      "warm_start": null,
+      "download_available": false,
+      "error": null,
+      "alignment_dpo_fraction": null
+    }
+  ]
+}

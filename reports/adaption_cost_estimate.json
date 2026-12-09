@@ -1,0 +1,38 @@
+{
+  "invent": {
+    "operation": "datasets.invent(estimate=True)",
+    "rows_requested": 100,
+    "estimated_credits": 10.0,
+    "available_credits": 1550.0,
+    "inferred_domains": [
+      "academic_education",
+      "science"
+    ],
+    "inferred_subdomains": [
+      "academic_education.academic_research",
+      "science.scientific_method"
+    ],
+    "dataset_created": false,
+    "label": "Adaption quote, not consumption",
+    "quoted_at": "2026-12-07T07:45:18.207551+00:00",
+    "quote_file": "reports\\estimates\\invent.json"
+  },
+  "adapt_trial": {
+    "operation": "datasets.adapt(estimate=True) trial",
+    "dataset_id": "6f9295b7-6ca6-4f01-a1f2-0dcef95a583e",
+    "estimated_credits_consumed": 1,
+    "estimated_minutes": 11,
+    "label": "Adaption quote, not consumption",
+    "quote_file": "reports\\estimates\\adapt-f95a583e-d83829.json",
+    "op": "adapt-f95a583e-d83829"
+  },
+  "adapt_full": {
+    "operation": "datasets.adapt(estimate=True)",
+    "dataset_id": "6f9295b7-6ca6-4f01-a1f2-0dcef95a583e",
+    "estimated_credits_consumed": 1,
+    "estimated_minutes": 12,
+    "label": "Adaption quote, not consumption",
+    "quote_file": "reports\\estimates\\adapt-f95a583e-5dc85b.json",
+    "op": "adapt-f95a583e-5dc85b"
+  }
+}

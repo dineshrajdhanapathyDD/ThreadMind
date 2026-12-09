@@ -1,0 +1,42 @@
+# Adaption workflow settings for ThreadMind. Field names verified against adaption 0.20.0.
+
+invent:
+  name: threadmind-invent-v0.1
+  rows: 100
+  training_type: instruction_dataset
+  # Domains/subdomains are left to inference from the prompt unless set after reading
+  # reports/invent_domains.json.
+  domains: []
+  subdomains: []
+  dataset_prompt: >-
+    Instruction data for a scientific research knowledge reconstruction model. Each prompt gives
+    3 to 6 short invented research records, each labelled with an ID such as P001, P002, and marked
+    as synthetic: study abstracts, experimental reports with numerical results, replications,
+    follow-up studies, methodological critiques, citation notes and speculative discussions, from
+    machine learning, computer science, environmental science, physics, biology and
+    interdisciplinary research. Each completion is a single JSON object with the keys
+    research_question, main_claims (claim, source_ids, evidence_status), relationships (source_id,
+    target_id, relationship, explanation), limitations, contradictions, research_progression,
+    unresolved_questions and overall_confidence. Relationship labels are supports, contradicts,
+    extends, replicates, critiques, uses_same_method, follow_up, unrelated and insufficient_evidence.
+    Evidence status is supported, disputed, uncertain or insufficient. Completions cite only the
+    supplied record IDs, never invent papers, authors, DOIs or numbers, treat a citation alone as
+    insufficient evidence, never infer causation from correlation, and state unresolved questions
+    explicitly.
+
+upload:
+  source_file: data/training/seed_v0.1_upload.jsonl
+  name: threadmind-seed-v0.1
+  processing_mode: adapt
+
+adapt:
+  column_mapping:
+    prompt: prompt
+    completion: completion
+  recipes:
+    prompt_rephrase: false     # rephrasing could alter record text and break number/ID grounding
+    deduplication: true
+    reasoning_traces: false    # keep completions as pure JSON
+  hallucination_mitigation: false   # web grounding could inject real-world content into synthetic records
+  blueprint_file: config/blueprint.md
+  trial_max_rows: 20

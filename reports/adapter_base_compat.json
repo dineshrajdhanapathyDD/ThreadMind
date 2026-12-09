@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-07T19:32:18.500644+00:00",
+  "public_config_url": "https://huggingface.co/Qwen/Qwen3.5-4B/resolve/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json",
+  "adapter_declares_base": "togethercomputer/Qwen3.5-4B",
+  "text_config_differences": {},
+  "ignored_non_structural_differences": [
+    "partial_rotary_factor",
+    "torch_dtype",
+    "use_cache"
+  ],
+  "top_level_differences": {},
+  "full_attention_layers": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31
+  ],
+  "lora_tensors_per_block_module": {
+    "mlp.down_proj": 64,
+    "mlp.gate_proj": 64,
+    "mlp.up_proj": 64,
+    "self_attn.k_proj": 16,
+    "self_attn.o_proj": 16,
+    "self_attn.q_proj": 16,
+    "self_attn.v_proj": 16
+  },
+  "shape_problems": [],
+  "architecture_compatible": true,
+  "weights_identity_verified": false,
+  "note": "togethercomputer/Qwen3.5-4B returned HTTP 401 (not public). Architecture matches if the flag above is true; that the provider's weights equal Qwen/Qwen3.5-4B is an assumption until the adapter is shown to load and improve the base model in the smoke stage."
+}

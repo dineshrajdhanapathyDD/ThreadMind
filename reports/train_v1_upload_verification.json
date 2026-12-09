@@ -1,0 +1,33 @@
+{
+  "dataset_id": "6e630b74-c294-474e-a5ee-6dcec19a1eb0",
+  "checked_at": "2026-12-07T12:36:58.498310+00:00",
+  "status": "succeeded",
+  "row_count_remote": 1020,
+  "kind": "uploaded",
+  "configured_column_mapping": null,
+  "error_data": null,
+  "local_sha256_after": "f499bf6e53fc3a2786a2f6ffa0a552bb0a51959e44e8cd7d74f00f5a10bf40f4",
+  "downloaded_file": "data\\training\\uploaded\\6e630b74-c294-474e-a5ee-6dcec19a1eb0.jsonl",
+  "downloaded_sha256": "b9e5e738b98d524c63419304906f9ed098e6060e4666ce50acccd61dc2b8cbf9",
+  "download_columns": [
+    "enhanced_completion",
+    "enhanced_prompt",
+    "original_completion",
+    "original_prompt"
+  ],
+  "remote_rows_downloaded": 1020,
+  "download_parse_errors": 0,
+  "prompt_column": "original_prompt",
+  "completion_column": "original_completion",
+  "pairs_identical_to_local": 1020,
+  "local_pairs_missing_remotely": 0,
+  "remote_pairs_not_in_local": 0,
+  "integrity_ok": true,
+  "enhanced_vs_original": {
+    "rows": 1020,
+    "enhanced_prompt_equals_original": 0,
+    "enhanced_completion_equals_original": 0,
+    "enhanced_prompt_null": 1020,
+    "enhanced_completion_null": 1020
+  }
+}

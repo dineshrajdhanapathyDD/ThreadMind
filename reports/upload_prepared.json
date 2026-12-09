@@ -1,0 +1,15 @@
+{
+  "source": "data/synthetic/threadmind_research_100.jsonl",
+  "file": "data/training/seed_v0.1_upload.jsonl",
+  "rows": 100,
+  "sha256": "896e0ac7991f8a5916c8224f3437127a16db0c57c74df258c1f5eb1c9e07d58d",
+  "fields": [
+    "example_id",
+    "category",
+    "domain",
+    "prompt",
+    "completion",
+    "dataset_version",
+    "is_synthetic"
+  ]
+}

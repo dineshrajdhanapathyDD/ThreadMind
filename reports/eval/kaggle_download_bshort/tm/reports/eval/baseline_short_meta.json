@@ -1,0 +1,92 @@
+{
+  "label": "baseline",
+  "stage": "short",
+  "rows": 20,
+  "example_ids": [
+    "TM-BENCH-0001",
+    "TM-BENCH-0002",
+    "TM-BENCH-0003",
+    "TM-BENCH-0004",
+    "TM-BENCH-0041",
+    "TM-BENCH-0042",
+    "TM-BENCH-0043",
+    "TM-BENCH-0044",
+    "TM-BENCH-0081",
+    "TM-BENCH-0082",
+    "TM-BENCH-0083",
+    "TM-BENCH-0084",
+    "TM-BENCH-0121",
+    "TM-BENCH-0122",
+    "TM-BENCH-0123",
+    "TM-BENCH-0124",
+    "TM-BENCH-0161",
+    "TM-BENCH-0162",
+    "TM-BENCH-0163",
+    "TM-BENCH-0164"
+  ],
+  "categories": {
+    "claim_evidence_extraction": 4,
+    "conflicting_findings": 4,
+    "limitations_follow_up": 4,
+    "missing_evidence_uncertainty": 4,
+    "relationship_linking": 4
+  },
+  "run_inference_sha256": "ebf7c2a36e79055b20e61b114b433ca8a97af3f8ae8121872bee1d364116f670",
+  "config": {
+    "benchmark": {
+      "file": "data/benchmarks/threadmind_bench_v1.jsonl",
+      "expected_sha256": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+      "rows": 200
+    },
+    "model": {
+      "base_model": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "load_classes": [
+        "AutoModelForImageTextToText",
+        "AutoModelForCausalLM"
+      ],
+      "adapter_base_aliases": [
+        "togethercomputer/Qwen3.5-4B"
+      ],
+      "dtype": "float16"
+    },
+    "prompting": {
+      "system_prompt": null,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 2048,
+      "repetition_penalty": 1.0,
+      "seed": 20261207,
+      "batch_size": 1
+    },
+    "stages": {
+      "smoke": 5,
+      "short": 20,
+      "full": 200
+    }
+  },
+  "model_class": "AutoModelForImageTextToText",
+  "model_load_fallback_errors": [],
+  "adapter_dir": null,
+  "adapter_sha256": null,
+  "benchmark_sha256": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+  "seconds_total": 1450.2,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.27.0",
+  "peft": null,
+  "device": "Tesla T4",
+  "gpu": {
+    "name": "Tesla T4",
+    "total_memory_gib": 14.56,
+    "count": 2,
+    "capability": "7.5"
+  },
+  "load_seconds": 86.0,
+  "gpu_memory_after_load_gib": 8.46,
+  "model_dtype": "torch.float16",
+  "hf_device_map": {}
+}

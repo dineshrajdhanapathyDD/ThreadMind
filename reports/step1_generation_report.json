@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-07T12:29:18.821604+00:00",
+  "seed_regenerates_identically": true,
+  "generator_v2": {
+    "requested": 920,
+    "generated": 920,
+    "pass_schema_and_grounding": 920,
+    "pass_semantic": 920,
+    "failure_codes": [],
+    "exact_duplicates_vs_seed": 0,
+    "exact_duplicates_within": 0,
+    "near_duplicates_dropped": 0,
+    "kept": 920,
+    "topics_used": 70,
+    "topics_available": 70,
+    "scenario_variants": {
+      "relationship_linking|base": 184,
+      "claim_evidence_extraction|base": 184,
+      "conflicting_findings|failed_replication": 50,
+      "conflicting_findings|moderator": 38,
+      "conflicting_findings|settings": 96,
+      "limitations_follow_up|few_runs": 53,
+      "limitations_follow_up|single_setting": 66,
+      "limitations_follow_up|small_sample": 65,
+      "missing_evidence_uncertainty|correlation": 52,
+      "missing_evidence_uncertainty|unreported": 55,
+      "missing_evidence_uncertainty|external": 77
+    }
+  },
+  "near_duplicate_pairs_jaccard_ge": 0.85,
+  "near_duplicate_pairs": [],
+  "adapted_seed_review": {
+    "fail_semantic": 47,
+    "sem:label_changed_vs_seed": 67,
+    "sem:status_changed_vs_seed": 56,
+    "pass": 31,
+    "fail_schema": 22,
+    "sem:supported_by_non_results": 8,
+    "sem:disputed_without_disagreement": 16
+  },
+  "adapted_kept": 31,
+  "adapted_kept_with_identical_prompt_to_seed": 31,
+  "seed_rows_failing_semantic": [],
+  "excluded_by_decision": {
+    "expand_rows": 900,
+    "invent_rows": 100
+  },
+  "final": {
+    "file": "data\\training\\threadmind_train_v1.jsonl",
+    "sha256": "319b991ba5b16553c2092770a8c3f35f5b9fba79f636060f21a4175c8c529440",
+    "rows": 1051,
+    "by_origin": {
+      "local_generator_v1": 100,
+      "local_generator_v2": 920,
+      "adaption_adapted": 31
+    },
+    "category": {
+      "relationship_linking": 207,
+      "claim_evidence_extraction": 211,
+      "conflicting_findings": 213,
+      "limitations_follow_up": 204,
+      "missing_evidence_uncertainty": 216
+    },
+    "domain": {
+      "artificial_intelligence": 149,
+      "machine_learning": 157,
+      "computer_science": 147,
+      "environmental_science": 151,
+      "physics": 155,
+      "biology": 149,
+      "interdisciplinary": 143
+    },
+    "relationship_label_rows": {
+      "critiques": 375,
+      "extends": 298,
+      "insufficient_evidence": 463,
+      "unrelated": 354,
+      "uses_same_method": 109,
+      "replicates": 257,
+      "supports": 233,
+      "contradicts": 213,
+      "follow_up": 204
+    },
+    "evidence_status_rows": {
+      "supported": 913,
+      "uncertain": 574,
+      "insufficient": 386,
+      "disputed": 230
+    },
+    "records_per_example": {
+      "3": 447,
+      "4": 472,
+      "5": 79,
+      "6": 53
+    },
+    "meets_autoscientist_minimum": true
+  },
+  "autoscientist_min_sft_rows": 1000
+}

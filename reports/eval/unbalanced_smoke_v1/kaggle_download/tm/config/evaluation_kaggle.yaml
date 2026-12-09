@@ -1,0 +1,30 @@
+# Kaggle free-GPU variant. Identical to evaluation.yaml except dtype: Kaggle's T4 GPUs do not
+# support bfloat16 efficiently, so float16 is used. BOTH models must be run with this same file
+# (compare_baseline.py refuses to compare runs whose configs differ). Do not mix platforms.
+benchmark:
+  file: data/benchmarks/threadmind_bench_v1.jsonl
+  expected_sha256: c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d
+  rows: 200
+model:
+  base_model: Qwen/Qwen3.5-4B
+  revision: 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+  # Same class for both models; the adapter targets the ConditionalGeneration layout.
+  load_classes: [AutoModelForImageTextToText, AutoModelForCausalLM]
+  # adapter_config.json names the training provider's copy (not public, HTTP 401). Architecture checked
+  # against this public revision in reports/adapter_base_compat.json; weight identity is not proven.
+  adapter_base_aliases: [togethercomputer/Qwen3.5-4B]
+  dtype: float16
+prompting:
+  system_prompt: null
+  chat_template_kwargs:
+    enable_thinking: false
+generation:
+  do_sample: false
+  max_new_tokens: 2048
+  repetition_penalty: 1.0
+  seed: 20261207
+  batch_size: 1
+stages:
+  smoke: 5
+  short: 20
+  full: 200

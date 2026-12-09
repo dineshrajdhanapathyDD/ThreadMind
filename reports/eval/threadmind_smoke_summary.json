@@ -1,0 +1,258 @@
+{
+  "ingested_at": "2026-12-08T07:23:54.181344+00:00",
+  "label": "threadmind",
+  "stage": "smoke",
+  "archived_zip": "reports\\eval\\archive\\threadmind_smoke_20261208T072354Z.zip",
+  "archived_zip_sha256": "d90c885f1c2322936c73006a8b0dbae684f75952dae14db698b1e60b5991d018",
+  "outputs_sha256": "c7a3d4ad2cf1ee102f0657fa2e9c597e5105a9c58d6382d3202d986610ba11cd",
+  "problems": [],
+  "environment": {
+    "model_class": "AutoModelForImageTextToText",
+    "model_dtype": "torch.float16",
+    "gpu": {
+      "name": "Tesla T4",
+      "total_memory_gib": 14.56,
+      "count": 2,
+      "capability": "7.5"
+    },
+    "device": "Tesla T4",
+    "load_seconds": 86.9,
+    "gpu_memory_after_load_gib": 8.62,
+    "seconds_total": 409.5,
+    "torch": "2.11.0+cu130",
+    "transformers": "5.27.0",
+    "peft": "0.22.0",
+    "model_load_fallback_errors": [
+      "adapter declares base 'togethercomputer/Qwen3.5-4B'; loaded on Qwen/Qwen3.5-4B@851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a (recorded alias)",
+      "lora_modules_injected=128"
+    ]
+  },
+  "per_example": [
+    {
+      "example_id": "TM-BENCH-0001",
+      "category": "relationship_linking",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [],
+      "predicted_claims": 3,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 3,
+      "ids_referenced": 26,
+      "ids_not_supplied": [],
+      "prompt_tokens": 544,
+      "output_tokens": 660,
+      "seconds": 181.29,
+      "tokens_per_second": 3.64,
+      "peak_gpu_memory_gib": 8.94,
+      "hit_max_tokens": false,
+      "output_preview": "{\"research_question\": \"Does mild heat pre-exposure improve survival of yeast cells after heat shock?\", \"main_claims\": [{\"claim\": \"Mild heat pre-exposure outperformed no pre-exposure on cell survival after heat shock in synthetic laboratory strain cultures (45.6% vs 22.4%)\", \"source_ids\": [\"P004\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Mild heat pre-exposure outperformed no pre-exposure on cell survival after heat shock in synthetic industrial strain cultures (37.8% vs 22.3%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Adding trehalose supplementation to mild hea"
+    },
+    {
+      "example_id": "TM-BENCH-0041",
+      "category": "claim_evidence_extraction",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [],
+      "predicted_claims": 2,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 2,
+      "ids_referenced": 25,
+      "ids_not_supplied": [],
+      "prompt_tokens": 408,
+      "output_tokens": 562,
+      "seconds": 52.49,
+      "tokens_per_second": 10.71,
+      "peak_gpu_memory_gib": 8.76,
+      "hit_max_tokens": false,
+      "output_preview": "{\"research_question\": \"Do ultrasonic deterrents reduce bat collisions with turbines?\", \"main_claims\": [{\"claim\": \"Ultrasonic deterrents outperformed turbines without deterrents on bat fatalities per turbine per season in a synthetic forested-ridge wind farm (2.8 vs 5.8)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Adding curtailment at low wind speed to ultrasonic deterrents gave a lower bat fatalities per turbine per season in a synthetic forested-ridge wind farm (1.2 vs 2.8)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \""
+    },
+    {
+      "example_id": "TM-BENCH-0081",
+      "category": "conflicting_findings",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [],
+      "predicted_claims": 3,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 3,
+      "ids_referenced": 31,
+      "ids_not_supplied": [],
+      "prompt_tokens": 430,
+      "output_tokens": 659,
+      "seconds": 61.19,
+      "tokens_per_second": 10.77,
+      "peak_gpu_memory_gib": 8.77,
+      "hit_max_tokens": false,
+      "output_preview": "{\"research_question\": \"Does learned cardinality estimation reduce query optimiser runtime compared with histogram-based estimation?\", \"main_claims\": [{\"claim\": \"Learned cardinality estimation outperformed histogram-based estimation on total workload runtime reduction in a synthetic star-schema analytics workload (13.9% vs 0.0%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Learned cardinality estimation did not outperform histogram-based estimation on total workload runtime reduction in a synthetic star-schema analytics workload (-3.9% vs 0.0%)\", \"source_ids\": [\"P001\"],"
+    },
+    {
+      "example_id": "TM-BENCH-0121",
+      "category": "limitations_follow_up",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [],
+      "predicted_claims": 3,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 3,
+      "ids_referenced": 29,
+      "ids_not_supplied": [],
+      "prompt_tokens": 502,
+      "output_tokens": 650,
+      "seconds": 59.78,
+      "tokens_per_second": 10.87,
+      "peak_gpu_memory_gib": 8.78,
+      "hit_max_tokens": false,
+      "output_preview": "{\"research_question\": \"Do reflective glacier covers reduce summer melt?\", \"main_claims\": [{\"claim\": \"Reflective glacier covers outperformed uncovered ice on summer melt reduction in a synthetic alpine glacier tongue (58.3% vs 0.0%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Reflective glacier covers outperformed uncovered ice on summer melt reduction in a synthetic alpine glacier tongue (35.3% vs 0.0%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Adding seasonal cover removal timing to reflective glacier covers gave a higher summer melt reduc"
+    },
+    {
+      "example_id": "TM-BENCH-0161",
+      "category": "missing_evidence_uncertainty",
+      "json_strict": true,
+      "json_recovered": true,
+      "schema_errors": [],
+      "predicted_claims": 3,
+      "unsupported_claims": 0,
+      "claims_with_gold_source_set": 3,
+      "ids_referenced": 23,
+      "ids_not_supplied": [],
+      "prompt_tokens": 461,
+      "output_tokens": 599,
+      "seconds": 54.11,
+      "tokens_per_second": 11.07,
+      "peak_gpu_memory_gib": 8.77,
+      "hit_max_tokens": false,
+      "output_preview": "{\"research_question\": \"Does model-based imputation improve downstream accuracy over mean imputation?\", \"main_claims\": [{\"claim\": \"Iterative model-based imputation outperformed mean imputation on downstream classification accuracy in a synthetic hospital-admissions table with 20% missing values (73.1% vs 69.0%)\", \"source_ids\": [\"P004\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"The announced improvement of iterative model-based imputation in a synthetic sensor-log table with 40% missing values has no reported numerical results\", \"source_ids\": [\"P002\"], \"evidence_status\": \"insufficient\"}, {\"cl"
+    }
+  ],
+  "metrics": {
+    "examples": 5,
+    "missing_outputs": 0,
+    "json_validity_strict": 1.0,
+    "json_validity_lenient": 1.0,
+    "schema_validity": 1.0,
+    "relationship_micro": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0
+    },
+    "relationship_pair_label_accuracy": 1.0,
+    "claim_extraction": {
+      "precision": 0.8571,
+      "recall": 0.8571,
+      "f1": 0.8571,
+      "tp": 12,
+      "fp": 2,
+      "fn": 2
+    },
+    "evidence_attribution_accuracy": 1.0,
+    "evidence_attribution_precision": 1.0,
+    "evidence_status_accuracy_on_matched": 0.8571,
+    "unsupported_claim_rate": 0.0,
+    "hallucinated_id_rate": 0.0,
+    "contradiction_detection_example": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "contradiction_pairs": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "overall_confidence_accuracy": 1.0,
+    "relationship_macro_f1": 1.0,
+    "relationship_per_label": {
+      "supports": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "contradicts": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "extends": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "replicates": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "critiques": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "uses_same_method": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "follow_up": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "unrelated": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "insufficient_evidence": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "macro_f1_labels": [
+      "contradicts",
+      "extends",
+      "replicates",
+      "critiques",
+      "follow_up",
+      "unrelated",
+      "insufficient_evidence"
+    ]
+  },
+  "note": "Smoke stage = 5 examples; metrics are a functional check, not a result to report."
+}
