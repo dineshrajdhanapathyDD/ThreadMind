@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0062",
+  "output": "{\"research_question\": \"Does a growth-factor bath accelerate fin regrowth in zebrafish?\", \"main_claims\": [{\"claim\": \"A growth-factor bath outperformed standard tank water on fin regrowth at day 7 in a synthetic cohort of 40 juvenile fish (56.8% vs 45.0%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}, {\"claim\": \"A growth-factor bath outperformed standard tank water on fin regrowth at day 7 in a synthetic cohort of 40 adult fish (57.0% vs 47.8%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Adding timed light-cycle control to a growth-factor bath gave a higher fin regrowth at day 7 in a synthetic cohort of 40 juvenile fish (65.5% vs 56.8%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P001\", \"target_id\": \"P002\", \"relationship\": \"replicates\", \"explanation\": \"P001 repeats the protocol of P002 in a synthetic cohort of 40 adult fish and reports a consistent result (57.0% vs 47.8%).\"}, {\"source_id\": \"P003\", \"target_id\": \"P002\", \"relationship\": \"extends\", \"explanation\": \"P003 adds timed light-cycle control to the method evaluated in P002.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P002\", \"description\": \"2015: Initial evaluation of a growth-factor bath against standard tank water in a synthetic cohort of 40 juvenile fish.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2016: Replication of the original protocol.\"}, {\"step\": 3, \"source_id\": \"P003\", \"description\": \"2017: Extension that adds timed light-cycle control.\"}], \"unresolved_questions\": [{\"question\": \"Does the result transfer beyond the settings tested in the supplied records?\", \"source_ids\": [\"P001\", \"P002\", \"P003\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 459,
+  "output_tokens": 534,
+  "hit_max_tokens": false,
+  "seconds": 45.93,
+  "tokens_per_second": 11.63,
+  "peak_gpu_memory_gib": 8.77
+}

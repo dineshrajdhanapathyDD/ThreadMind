@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0142",
+  "output": "{\"research_question\": \"Does a graded shell around a quantum dot raise external quantum efficiency?\", \"main_claims\": [{\"claim\": \"Graded-shell quantum dots outperformed core-only quantum dots on external quantum efficiency in synthetic red-emitting devices (15.8% vs 10.9%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Graded-shell quantum dots outperformed core-only quantum dots on external quantum efficiency in synthetic blue-emitting devices (16.2% vs 10.7%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"follow_up\", \"explanation\": \"P002 is a follow-up study that addresses the caveat reported in P001.\"}, {\"source_id\": \"P003\", \"target_id\": \"P001\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P003 only refers to P001; a reference without results is not evidence of agreement.\"}], \"limitations\": [{\"limitation\": \"Only synthetic red-emitting devices was examined (stated in P001)\", \"source_ids\": [\"P001\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2015: Initial evaluation of graded-shell quantum dots against core-only quantum dots in synthetic red-emitting devices.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2016: Follow-up study addressing the stated caveat.\"}, {\"step\": 3, \"source_id\": \"P003\", \"description\": \"2018: Citation without new results.\"}], \"unresolved_questions\": [{\"question\": \"Does the result in P001 hold beyond the setting tested in that study?\", \"source_ids\": [\"P001\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 412,
+  "output_tokens": 460,
+  "hit_max_tokens": false,
+  "seconds": 40.08,
+  "tokens_per_second": 11.48,
+  "peak_gpu_memory_gib": 8.76
+}

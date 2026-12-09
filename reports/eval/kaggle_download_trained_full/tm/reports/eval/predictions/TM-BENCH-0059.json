@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0059",
+  "output": "{\"research_question\": \"Do shared e-bike schemes reduce short car trips?\", \"main_claims\": [{\"claim\": \"Shared e-bike schemes outperformed no scheme on share of trips under 5 km made by car in a synthetic flat mid-sized city (41.5% vs 47.8%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Shared e-bike schemes outperformed no scheme on share of trips under 5 km made by car in a synthetic hilly mid-sized city (45.2% vs 49.5%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Adding protected bike-lane expansion to shared e-bike schemes gave a lower share of trips under 5 km made by car in a synthetic flat mid-sized city (38.0% vs 41.5%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P003\", \"target_id\": \"P001\", \"relationship\": \"supports\", \"explanation\": \"P003 uses a different evaluation protocol and also finds shared e-bike schemes ahead of no scheme, consistent with P001.\"}, {\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"extends\", \"explanation\": \"P002 adds protected bike-lane expansion to the method evaluated in P001.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2011: Initial evaluation of shared e-bike schemes against no scheme in a synthetic flat mid-sized city.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2012: Extension that adds protected bike-lane expansion.\"}, {\"step\": 3, \"source_id\": \"P003\", \"description\": \"2013: Independent test with a different evaluation protocol.\"}], \"unresolved_questions\": [{\"question\": \"Does the result transfer beyond the settings tested in the supplied records?\", \"source_ids\": [\"P001\", \"P002\", \"P003\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 454,
+  "output_tokens": 520,
+  "hit_max_tokens": false,
+  "seconds": 44.74,
+  "tokens_per_second": 11.62,
+  "peak_gpu_memory_gib": 8.77
+}

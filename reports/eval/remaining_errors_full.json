@@ -1,0 +1,939 @@
+{
+  "generated_at": "2026-12-09T16:57:38.236081+00:00",
+  "stage": "full",
+  "examples": 200,
+  "inputs": {
+    "benchmark_sha256": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d",
+    "train_v1_sha256": "f499bf6e53fc3a2786a2f6ffa0a552bb0a51959e44e8cd7d74f00f5a10bf40f4",
+    "paired_full_sha256": "6ba4f76cb297b0bcefd7dd2a885f17a6c70b9f4b29f3c1522c37179946f94e59",
+    "baseline_outputs_sha256": "b8b3d94c8c128a8d82034a39a4526c4f45de0463cd7e41fa038bab615ccf170a",
+    "threadmind_outputs_sha256": "5b5b2ebee0cbbf28d24ed3d78cce623ab62b49a4184aac5c9d0000793d423345"
+  },
+  "gold_status_rule": "single-source claim is 'uncertain' if its record has <=2 runs or is the target of a critique; otherwise 'supported' (generator_v2.build_completion, shared by the benchmark generator)",
+  "status_errors": {
+    "total": 41,
+    "by_variant": {
+      "conflicting_findings|failed_replication": 18,
+      "limitations_follow_up|small_sample": 9,
+      "limitations_follow_up|single_setting": 5,
+      "missing_evidence_uncertainty|external": 4,
+      "claim_evidence_extraction|base": 3,
+      "conflicting_findings|settings": 2
+    },
+    "direction": {
+      "supported->uncertain": 28,
+      "uncertain->supported": 13
+    }
+  },
+  "A_failed_replication": {
+    "benchmark_examples": 18,
+    "examples_with_threadmind_status_errors": 12,
+    "threadmind_status_errors": 18,
+    "examples_with_baseline_status_errors": 15,
+    "outcome_by_critique_target": {
+      "none|correct": 1,
+      "none|original_lowered": 6,
+      "original|correct": 4,
+      "replication|correct": 1,
+      "replication|full_swap": 6
+    },
+    "benchmark_profile": {
+      "critique=replication|orig=supported|rep=uncertain": 7,
+      "critique=original|orig=uncertain|rep=supported": 4,
+      "critique=none|orig=supported|rep=supported": 7
+    },
+    "train_v1_profile": {
+      "critique=none|orig=supported|rep=supported": 25,
+      "critique=replication|orig=supported|rep=uncertain": 14,
+      "critique=original|orig=uncertain|rep=supported": 11
+    },
+    "train_v1_examples": 50,
+    "replication_openings": {
+      "train_v1": {
+        "A replication attempt of": 30,
+        "Repeating the protocol of": 20
+      },
+      "benchmark": {
+        "Re-running P003 under its": 4,
+        "Re-running P001 under its": 5,
+        "Re-running P002 under its": 4,
+        "Re-running P004 under its": 5
+      }
+    },
+    "critique_openings": {
+      "train_v1": {
+        "This critique of P002": 5,
+        "Commenting on P003, this": 3,
+        "A methodological commentary on": 8,
+        "Commenting on P001, this": 2,
+        "This critique of P001": 5,
+        "This critique of P003": 1,
+        "Commenting on P004, this": 1
+      },
+      "benchmark": {
+        "Reviewing P001, this commentary": 2,
+        "Objection raised against P001:": 3,
+        "Objection raised against P002:": 2,
+        "Reviewing P004, this commentary": 2,
+        "Reviewing P002, this commentary": 1,
+        "Objection raised against P003:": 1
+      }
+    },
+    "examples": [
+      {
+        "example_id": "TM-BENCH-0081",
+        "original": "P003",
+        "replication": "P001",
+        "critique_target": "replication",
+        "gold_original": "supported",
+        "gold_replication": "uncertain",
+        "replication_opening": "Re-running P003 under its",
+        "critique_opening": "Reviewing P001, this commentary",
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P003"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          },
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "threadmind_outcome": "full_swap",
+        "baseline_status_error_count": 2
+      },
+      {
+        "example_id": "TM-BENCH-0083",
+        "original": "P001",
+        "replication": "P003",
+        "critique_target": "original",
+        "gold_original": "uncertain",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P001 under its",
+        "critique_opening": "Objection raised against P001:",
+        "threadmind_status_errors": [],
+        "threadmind_outcome": "correct",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0084",
+        "original": "P002",
+        "replication": "P001",
+        "critique_target": "none",
+        "gold_original": "supported",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P002 under its",
+        "critique_opening": null,
+        "threadmind_status_errors": [],
+        "threadmind_outcome": "correct",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0087",
+        "original": "P002",
+        "replication": "P001",
+        "critique_target": "original",
+        "gold_original": "uncertain",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P002 under its",
+        "critique_opening": "Objection raised against P002:",
+        "threadmind_status_errors": [],
+        "threadmind_outcome": "correct",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0090",
+        "original": "P003",
+        "replication": "P004",
+        "critique_target": "replication",
+        "gold_original": "supported",
+        "gold_replication": "uncertain",
+        "replication_opening": "Re-running P003 under its",
+        "critique_opening": "Reviewing P004, this commentary",
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P003"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          },
+          {
+            "source_ids": [
+              "P004"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "threadmind_outcome": "full_swap",
+        "baseline_status_error_count": 3
+      },
+      {
+        "example_id": "TM-BENCH-0091",
+        "original": "P001",
+        "replication": "P002",
+        "critique_target": "original",
+        "gold_original": "uncertain",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P001 under its",
+        "critique_opening": "Objection raised against P001:",
+        "threadmind_status_errors": [],
+        "threadmind_outcome": "correct",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0092",
+        "original": "P004",
+        "replication": "P001",
+        "critique_target": "original",
+        "gold_original": "uncertain",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P004 under its",
+        "critique_opening": "Reviewing P004, this commentary",
+        "threadmind_status_errors": [],
+        "threadmind_outcome": "correct",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0094",
+        "original": "P001",
+        "replication": "P004",
+        "critique_target": "none",
+        "gold_original": "supported",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P001 under its",
+        "critique_opening": null,
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          }
+        ],
+        "threadmind_outcome": "original_lowered",
+        "baseline_status_error_count": 0
+      },
+      {
+        "example_id": "TM-BENCH-0101",
+        "original": "P001",
+        "replication": "P002",
+        "critique_target": "replication",
+        "gold_original": "supported",
+        "gold_replication": "uncertain",
+        "replication_opening": "Re-running P001 under its",
+        "critique_opening": "Reviewing P002, this commentary",
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          },
+          {
+            "source_ids": [
+              "P002"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "threadmind_outcome": "full_swap",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0102",
+        "original": "P003",
+        "replication": "P001",
+        "critique_target": "none",
+        "gold_original": "supported",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P003 under its",
+        "critique_opening": null,
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P003"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          }
+        ],
+        "threadmind_outcome": "original_lowered",
+        "baseline_status_error_count": 0
+      },
+      {
+        "example_id": "TM-BENCH-0104",
+        "original": "P002",
+        "replication": "P003",
+        "critique_target": "replication",
+        "gold_original": "supported",
+        "gold_replication": "uncertain",
+        "replication_opening": "Re-running P002 under its",
+        "critique_opening": "Objection raised against P003:",
+        "threadmind_status_errors": [],
+        "threadmind_outcome": "correct",
+        "baseline_status_error_count": 2
+      },
+      {
+        "example_id": "TM-BENCH-0105",
+        "original": "P004",
+        "replication": "P001",
+        "critique_target": "replication",
+        "gold_original": "supported",
+        "gold_replication": "uncertain",
+        "replication_opening": "Re-running P004 under its",
+        "critique_opening": "Reviewing P001, this commentary",
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P004"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          },
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "threadmind_outcome": "full_swap",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0108",
+        "original": "P004",
+        "replication": "P001",
+        "critique_target": "replication",
+        "gold_original": "supported",
+        "gold_replication": "uncertain",
+        "replication_opening": "Re-running P004 under its",
+        "critique_opening": "Objection raised against P001:",
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P004"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          },
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "threadmind_outcome": "full_swap",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0112",
+        "original": "P004",
+        "replication": "P003",
+        "critique_target": "none",
+        "gold_original": "supported",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P004 under its",
+        "critique_opening": null,
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P004"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          }
+        ],
+        "threadmind_outcome": "original_lowered",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0114",
+        "original": "P001",
+        "replication": "P003",
+        "critique_target": "none",
+        "gold_original": "supported",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P001 under its",
+        "critique_opening": null,
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P001"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          }
+        ],
+        "threadmind_outcome": "original_lowered",
+        "baseline_status_error_count": 1
+      },
+      {
+        "example_id": "TM-BENCH-0117",
+        "original": "P004",
+        "replication": "P002",
+        "critique_target": "replication",
+        "gold_original": "supported",
+        "gold_replication": "uncertain",
+        "replication_opening": "Re-running P004 under its",
+        "critique_opening": "Objection raised against P002:",
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P004"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          },
+          {
+            "source_ids": [
+              "P002"
+            ],
+            "gold": "uncertain",
+            "pred": "supported"
+          }
+        ],
+        "threadmind_outcome": "full_swap",
+        "baseline_status_error_count": 2
+      },
+      {
+        "example_id": "TM-BENCH-0119",
+        "original": "P003",
+        "replication": "P002",
+        "critique_target": "none",
+        "gold_original": "supported",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P003 under its",
+        "critique_opening": null,
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P003"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          }
+        ],
+        "threadmind_outcome": "original_lowered",
+        "baseline_status_error_count": 0
+      },
+      {
+        "example_id": "TM-BENCH-0120",
+        "original": "P002",
+        "replication": "P004",
+        "critique_target": "none",
+        "gold_original": "supported",
+        "gold_replication": "supported",
+        "replication_opening": "Re-running P002 under its",
+        "critique_opening": null,
+        "threadmind_status_errors": [
+          {
+            "source_ids": [
+              "P002"
+            ],
+            "gold": "supported",
+            "pred": "uncertain"
+          }
+        ],
+        "threadmind_outcome": "original_lowered",
+        "baseline_status_error_count": 1
+      }
+    ]
+  },
+  "B_relationship_classification": {
+    "follow_up_predicted_as_contradicts": [
+      {
+        "example_id": "TM-BENCH-0129",
+        "category": "limitations_follow_up",
+        "variant": "small_sample",
+        "pair": [
+          "P002",
+          "P003"
+        ],
+        "gold_pair_also_in_contradictions": true,
+        "follow_up_opening": "Prompted by the caveat in P003,"
+      },
+      {
+        "example_id": "TM-BENCH-0146",
+        "category": "limitations_follow_up",
+        "variant": "small_sample",
+        "pair": [
+          "P002",
+          "P004"
+        ],
+        "gold_pair_also_in_contradictions": true,
+        "follow_up_opening": "Prompted by the caveat in P004,"
+      },
+      {
+        "example_id": "TM-BENCH-0153",
+        "category": "limitations_follow_up",
+        "variant": "single_setting",
+        "pair": [
+          "P001",
+          "P003"
+        ],
+        "gold_pair_also_in_contradictions": true,
+        "follow_up_opening": "Prompted by the caveat in P001,"
+      },
+      {
+        "example_id": "TM-BENCH-0155",
+        "category": "limitations_follow_up",
+        "variant": "single_setting",
+        "pair": [
+          "P001",
+          "P002"
+        ],
+        "gold_pair_also_in_contradictions": true,
+        "follow_up_opening": "Prompted by the caveat in P002,"
+      },
+      {
+        "example_id": "TM-BENCH-0157",
+        "category": "limitations_follow_up",
+        "variant": "single_setting",
+        "pair": [
+          "P001",
+          "P002"
+        ],
+        "gold_pair_also_in_contradictions": true,
+        "follow_up_opening": "Prompted by the caveat in P002,"
+      }
+    ],
+    "invalid_labels": [
+      {
+        "example_id": "TM-BENCH-0076",
+        "category": "claim_evidence_extraction",
+        "label": "raises_objection",
+        "pair": [
+          "P001",
+          "P003"
+        ],
+        "source_record_opening": "Objection raised against P003: outcome assessors"
+      },
+      {
+        "example_id": "TM-BENCH-0153",
+        "category": "limitations_follow_up",
+        "label": "limitations",
+        "pair": [
+          "P001",
+          null
+        ],
+        "source_record_opening": "For flaky test detection in continuous"
+      }
+    ],
+    "gold_label_for_follow_up_pairs_that_also_contradict": {
+      "train_v1": {
+        "follow_up": 56
+      },
+      "benchmark": {
+        "follow_up": 12
+      }
+    },
+    "follow_up_openings": {
+      "train_v1": {
+        "To address the limitation": 111,
+        "Responding to the stated": 93
+      },
+      "benchmark": {
+        "Prompted by the caveat": 40
+      }
+    },
+    "train_v1_relationship_label_counts": {
+      "extends": 294,
+      "critiques": 370,
+      "insufficient_evidence": 558,
+      "unrelated": 329,
+      "uses_same_method": 105,
+      "replicates": 241,
+      "supports": 268,
+      "contradicts": 204,
+      "follow_up": 204
+    },
+    "train_v1_labels_outside_schema": []
+  },
+  "C_regressions_and_caveats": {
+    "regressions": [
+      {
+        "example_id": "TM-BENCH-0127",
+        "category": "limitations_follow_up",
+        "variant": "single_setting",
+        "baseline_error_score": 0,
+        "threadmind_error_score": 1,
+        "records": [
+          {
+            "id": "P001",
+            "record_type": "experimental_report",
+            "year": 2010,
+            "text": "For symbolic music generation, this experiment contrasts structure-aware decoding (3.6) with plain sampling (3.1) on mean listener rating out of 5, using a synthetic listener panel of 40 musicians and 9 runs. Caveat given by the authors: only a synthetic listener panel of 40 musicians was examined."
+          },
+          {
+            "id": "P002",
+            "record_type": "follow_up_study",
+            "year": 2011,
+            "text": "Prompted by the caveat in P001, a later study tests structure-aware decoding in a synthetic listener panel of 120 non-musicians. Mean listener rating out of 5: 3.4 for structure-aware decoding and 3.0 for plain sampling (9 runs)."
+          },
+          {
+            "id": "P003",
+            "record_type": "follow_up_study",
+            "year": 2015,
+            "text": "The configuration of P001 was augmented with phrase-level repetition control. In a synthetic listener panel of 40 musicians, mean listener rating out of 5 went from 3.6 (original) to 3.8 (augmented), 5 runs."
+          }
+        ],
+        "gold": {
+          "claims": [
+            [
+              [
+                "P001"
+              ],
+              "supported"
+            ],
+            [
+              [
+                "P003"
+              ],
+              "supported"
+            ],
+            [
+              [
+                "P002"
+              ],
+              "supported"
+            ]
+          ],
+          "relationships": [
+            [
+              "P003",
+              "P001",
+              "extends"
+            ],
+            [
+              "P002",
+              "P001",
+              "follow_up"
+            ]
+          ],
+          "contradictions": []
+        },
+        "predictions": {
+          "baseline": {
+            "claims": [
+              [
+                [
+                  "P001"
+                ],
+                "supported"
+              ],
+              [
+                [
+                  "P002"
+                ],
+                "supported"
+              ],
+              [
+                [
+                  "P003"
+                ],
+                "supported"
+              ]
+            ],
+            "relationships": [
+              [
+                "P002",
+                "P001",
+                "follow_up"
+              ],
+              [
+                "P003",
+                "P001",
+                "extends"
+              ]
+            ]
+          },
+          "threadmind": {
+            "claims": [
+              [
+                [
+                  "P001"
+                ],
+                "uncertain"
+              ],
+              [
+                [
+                  "P002"
+                ],
+                "supported"
+              ],
+              [
+                [
+                  "P003"
+                ],
+                "supported"
+              ]
+            ],
+            "relationships": [
+              [
+                "P002",
+                "P001",
+                "follow_up"
+              ],
+              [
+                "P003",
+                "P001",
+                "extends"
+              ]
+            ]
+          }
+        },
+        "threadmind_diff": {
+          "status_errors": [
+            {
+              "source_ids": [
+                "P001"
+              ],
+              "gold": "supported",
+              "pred": "uncertain"
+            }
+          ],
+          "rel_missing": [],
+          "rel_extra": [],
+          "claim_sets_missing": []
+        }
+      },
+      {
+        "example_id": "TM-BENCH-0155",
+        "category": "limitations_follow_up",
+        "variant": "single_setting",
+        "baseline_error_score": 3,
+        "threadmind_error_score": 4,
+        "records": [
+          {
+            "id": "P001",
+            "record_type": "follow_up_study",
+            "year": 2011,
+            "text": "Prompted by the caveat in P002, a later study tests structure-aware decoding in a synthetic listener panel of 120 non-musicians. Mean listener rating out of 5: 2.9 for structure-aware decoding and 3.1 for plain sampling (4 runs). This time no gain was found."
+          },
+          {
+            "id": "P002",
+            "record_type": "experimental_report",
+            "year": 2010,
+            "text": "The team measured mean listener rating out of 5 for two conditions in a synthetic listener panel of 40 musicians: 3.6 with structure-aware decoding and 3.1 with plain sampling. Data come from 4 runs. Caveat given by the authors: only a synthetic listener panel of 40 musicians was examined."
+          },
+          {
+            "id": "P003",
+            "record_type": "scientific_discussion",
+            "year": 2015,
+            "text": "During a workshop Q&A it was suggested that structure-aware decoding might suit chord progression completion; nobody presented data."
+          }
+        ],
+        "gold": {
+          "claims": [
+            [
+              [
+                "P002"
+              ],
+              "supported"
+            ],
+            [
+              [
+                "P001"
+              ],
+              "supported"
+            ],
+            [
+              [
+                "P003"
+              ],
+              "insufficient"
+            ],
+            [
+              [
+                "P002",
+                "P001"
+              ],
+              "disputed"
+            ]
+          ],
+          "relationships": [
+            [
+              "P001",
+              "P002",
+              "follow_up"
+            ]
+          ],
+          "contradictions": [
+            [
+              "P002",
+              "P001"
+            ]
+          ]
+        },
+        "predictions": {
+          "baseline": {
+            "claims": [
+              [
+                [
+                  "P002"
+                ],
+                "supported"
+              ],
+              [
+                [
+                  "P001"
+                ],
+                "supported"
+              ],
+              [
+                [
+                  "P003"
+                ],
+                "insufficient"
+              ]
+            ],
+            "relationships": [
+              [
+                "P001",
+                "P002",
+                "follow_up"
+              ],
+              [
+                "P001",
+                "P002",
+                "contradicts"
+              ],
+              [
+                "P003",
+                "P001",
+                "unrelated"
+              ]
+            ]
+          },
+          "threadmind": {
+            "claims": [
+              [
+                [
+                  "P002"
+                ],
+                "uncertain"
+              ],
+              [
+                [
+                  "P001"
+                ],
+                "supported"
+              ],
+              [
+                [
+                  "P003"
+                ],
+                "insufficient"
+              ]
+            ],
+            "relationships": [
+              [
+                "P001",
+                "P002",
+                "contradicts"
+              ]
+            ]
+          }
+        },
+        "threadmind_diff": {
+          "status_errors": [
+            {
+              "source_ids": [
+                "P002"
+              ],
+              "gold": "supported",
+              "pred": "uncertain"
+            }
+          ],
+          "rel_missing": [
+            [
+              [
+                "P001",
+                "P002"
+              ],
+              "follow_up"
+            ]
+          ],
+          "rel_extra": [
+            [
+              [
+                "P001",
+                "P002"
+              ],
+              "contradicts"
+            ]
+          ],
+          "claim_sets_missing": [
+            [
+              "P001",
+              "P002"
+            ]
+          ]
+        }
+      }
+    ],
+    "limitations_primary_status_rule": {
+      "train_v1": {
+        "None|critiqued|uncertain": 8,
+        "None|not_critiqued|supported": 4,
+        "None|not_critiqued|uncertain": 8,
+        "few_runs|critiqued|uncertain": 17,
+        "single_setting|not_critiqued|supported": 38,
+        "small_sample|not_critiqued|supported": 39,
+        "single_setting|critiqued|uncertain": 28,
+        "small_sample|critiqued|uncertain": 26,
+        "few_runs|not_critiqued|uncertain": 36
+      },
+      "benchmark": {
+        "small_sample|critiqued|uncertain": 2,
+        "small_sample|not_critiqued|supported": 9,
+        "few_runs|not_critiqued|uncertain": 9,
+        "single_setting|critiqued|uncertain": 8,
+        "single_setting|not_critiqued|supported": 8,
+        "few_runs|critiqued|uncertain": 4
+      }
+    },
+    "caveat_not_critiqued_gold_supported": {
+      "examples": 17,
+      "threadmind_lowered_to_uncertain": 14,
+      "baseline_lowered": 0,
+      "example_ids_lowered": [
+        "TM-BENCH-0122",
+        "TM-BENCH-0127",
+        "TM-BENCH-0129",
+        "TM-BENCH-0131",
+        "TM-BENCH-0133",
+        "TM-BENCH-0136",
+        "TM-BENCH-0142",
+        "TM-BENCH-0145",
+        "TM-BENCH-0149",
+        "TM-BENCH-0154",
+        "TM-BENCH-0155",
+        "TM-BENCH-0156",
+        "TM-BENCH-0159",
+        "TM-BENCH-0160"
+      ],
+      "by_variant": {
+        "small_sample|lowered": 9,
+        "single_setting|lowered": 5,
+        "single_setting|kept": 3
+      }
+    }
+  },
+  "note": "Synthetic benchmark. Hypotheses about causes are not proven by this analysis."
+}

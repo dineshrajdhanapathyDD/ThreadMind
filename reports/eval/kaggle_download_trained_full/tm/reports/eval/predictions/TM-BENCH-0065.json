@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0065",
+  "output": "{\"research_question\": \"Does citation-graph re-ranking improve top-10 precision over lexical keyword ranking?\", \"main_claims\": [{\"claim\": \"Citation-graph re-ranking outperformed lexical keyword ranking on precision at 10 in a synthetic appellate-decision collection (49.7% vs 39.6%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Citation-graph re-ranking outperformed lexical keyword ranking on precision at 10 in a synthetic tax-tribunal collection (47.2% vs 42.5%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P001\", \"target_id\": \"P002\", \"relationship\": \"supports\", \"explanation\": \"P001 uses a different evaluation protocol and also finds citation-graph re-ranking ahead of lexical keyword ranking, consistent with P002.\"}, {\"source_id\": \"P003\", \"target_id\": \"P002\", \"relationship\": \"critiques\", \"explanation\": \"P003 raises a methodological objection to P002: the reported result was one of many analyses tried. It does not test the objection empirically.\"}], \"limitations\": [{\"limitation\": \"The reported result was one of many analyses tried (raised by P003 about P002)\", \"source_ids\": [\"P003\", \"P002\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P002\", \"description\": \"2011: Initial evaluation of citation-graph re-ranking against lexical keyword ranking in a synthetic appellate-decision collection.\"}, {\"step\": 2, \"source_id\": \"P003\", \"description\": \"2012: Methodological commentary without new measurements.\"}, {\"step\": 3, \"source_id\": \"P001\", \"description\": \"2013: Independent test with a different evaluation protocol.\"}], \"unresolved_questions\": [{\"question\": \"Does the result in P002 hold once the objection raised in P003 is addressed?\", \"source_ids\": [\"P002\", \"P003\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 402,
+  "output_tokens": 509,
+  "hit_max_tokens": false,
+  "seconds": 43.88,
+  "tokens_per_second": 11.6,
+  "peak_gpu_memory_gib": 8.76
+}

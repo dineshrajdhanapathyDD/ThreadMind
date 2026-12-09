@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0031",
+  "output": "{\"research_question\": \"Do curved channels improve inertial microfluidic particle sorting purity over straight channels?\", \"main_claims\": [{\"claim\": \"Curved-channel inertial sorting outperformed straight-channel sorting on sorting purity in synthetic 10-micron bead mixtures (94.9% vs 80.9%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Curved-channel inertial sorting outperformed straight-channel sorting on sorting purity in synthetic blood-cell-sized bead mixtures (84.1% vs 75.7%)\", \"source_ids\": [\"P004\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P004\", \"target_id\": \"P001\", \"relationship\": \"supports\", \"explanation\": \"P004 uses a different evaluation protocol and also finds curved-channel inertial sorting ahead of straight-channel sorting, consistent with P001.\"}, {\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P002 only refers to P001; a reference without results is not evidence of agreement.\"}, {\"source_id\": \"P003\", \"target_id\": \"P001\", \"relationship\": \"unrelated\", \"explanation\": \"P003 studies digital twins for building energy, which does not address the question in P001.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2017: Initial evaluation of curved-channel inertial sorting against straight-channel sorting in synthetic 10-micron bead mixtures.\"}, {\"step\": 2, \"source_id\": \"P004\", \"description\": \"2018: Independent test with a different evaluation protocol.\"}, {\"step\": 3, \"source_id\": \"P002\", \"description\": \"2019: Citation without new results.\"}], \"unresolved_questions\": [{\"question\": \"Does the result transfer beyond the settings tested in the supplied records?\", \"source_ids\": [\"P001\", \"P004\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 467,
+  "output_tokens": 506,
+  "hit_max_tokens": false,
+  "seconds": 44.18,
+  "tokens_per_second": 11.45,
+  "peak_gpu_memory_gib": 8.77
+}

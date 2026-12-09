@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0186",
+  "output": "{\"research_question\": \"Is deployment package size related to cold-start latency in the supplied records, and do they establish a causal effect?\", \"main_claims\": [{\"claim\": \"Higher deployment package size co-occurs with lower cold-start latency in a synthetic set of 30 compiled-language functions (r = -0.24)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}, {\"claim\": \"The supplied records do not show that deployment package size changes cold-start latency; they report only an association\", \"source_ids\": [\"P002\", \"P001\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P001\", \"target_id\": \"P002\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P001 cites P002 as causal evidence, but P002 reports only an observational association, so the citation does not establish a causal effect.\"}, {\"source_id\": \"P003\", \"target_id\": \"P002\", \"relationship\": \"unrelated\", \"explanation\": \"P003 studies root-associated bacteria and nutrient uptake, which does not address the question in P002.\"}], \"limitations\": [{\"limitation\": \"P002 is observational; nothing was manipulated\", \"source_ids\": [\"P002\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P002\", \"description\": \"2019: Observational association between deployment package size and cold-start latency.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2022: Citation without new results.\"}], \"unresolved_questions\": [{\"question\": \"Would an intervention on deployment package size change cold-start latency? No supplied record reports one.\", \"source_ids\": [\"P002\"]}], \"overall_confidence\": \"low\"}\n",
+  "prompt_tokens": 391,
+  "output_tokens": 426,
+  "hit_max_tokens": false,
+  "seconds": 37.62,
+  "tokens_per_second": 11.33,
+  "peak_gpu_memory_gib": 8.75
+}

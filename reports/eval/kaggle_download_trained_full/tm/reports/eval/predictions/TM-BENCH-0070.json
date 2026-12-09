@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0070",
+  "output": "{\"research_question\": \"Does mild heat pre-exposure improve cell survival after heat shock?\", \"main_claims\": [{\"claim\": \"Mild heat pre-exposure outperformed no pre-exposure on cell survival after heat shock in synthetic laboratory strain cultures (36.4% vs 22.6%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Mild heat pre-exposure may help with fermentation robustness; this is a suggestion without data\", \"source_ids\": [\"P003\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"critiques\", \"explanation\": \"P002 raises a methodological objection to P001: the no pre-exposure arm was not tuned as carefully as the mild heat pre-exposure arm. It proposes no new measurements.\"}], \"limitations\": [{\"limitation\": \"The no pre-exposure arm was not tuned as carefully as the mild heat pre-exposure arm (raised by P002 about P001)\", \"source_ids\": [\"P002\", \"P001\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2012: Initial evaluation of mild heat pre-exposure against no pre-exposure in synthetic laboratory strain cultures.\"}, {\"step\": 2, \"source_id\": \"P003\", \"description\": \"2013: Speculative discussion without data.\"}, {\"step\": 3, \"source_id\": \"P002\", \"description\": \"2014: Methodological commentary without new measurements.\"}], \"unresolved_questions\": [{\"question\": \"Does the objection raised in P002 affect the result in P001?\", \"source_ids\": [\"P002\", \"P001\"]}, {\"question\": \"Does mild heat pre-exposure help with fermentation robustness? P003 proposes this without data.\", \"source_ids\": [\"P003\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 405,
+  "output_tokens": 475,
+  "hit_max_tokens": false,
+  "seconds": 40.86,
+  "tokens_per_second": 11.63,
+  "peak_gpu_memory_gib": 8.76
+}

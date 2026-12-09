@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0050",
+  "output": "{\"research_question\": \"Does active vibration isolation reduce floor vibration noise in a home?\", \"main_claims\": [{\"claim\": \"Active vibration isolation outperformed passive mounting on measurement noise in a synthetic basement laboratory (52.2 nm/s\u00b2 vs 88.4 nm/s\u00b2)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Active vibration isolation outperformed passive mounting on measurement noise in a synthetic field van (65.2 nm/s\u00b2 vs 92.7 nm/s\u00b2)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Active vibration isolation outperformed passive mounting on measurement noise in a synthetic field van (64.5 nm/s\u00b2 vs 91.1 nm/s\u00b2)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P001\", \"target_id\": \"P003\", \"relationship\": \"replicates\", \"explanation\": \"P001 repeats the protocol of P003 in a synthetic field van and reports a consistent result (65.2 nm/s\u00b2 vs 92.7 nm/s\u00b2).\"}, {\"source_id\": \"P002\", \"target_id\": \"P003\", \"relationship\": \"supports\", \"explanation\": \"P002 reaches the same direction of result as P003 with an independently designed comparison.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2016: Initial evaluation of active vibration isolation against passive mounting in a synthetic basement laboratory.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2017: Independent test with a different evaluation protocol.\"}, {\"step\": 3, \"source_id\": \"P001\", \"description\": \"2018: Replication of the original protocol in a new setting.\"}], \"unresolved_questions\": [{\"question\": \"Does the result transfer beyond the settings tested in the supplied records?\", \"source_ids\": [\"P001\", \"P002\", \"P003\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 434,
+  "output_tokens": 504,
+  "hit_max_tokens": false,
+  "seconds": 43.98,
+  "tokens_per_second": 11.46,
+  "peak_gpu_memory_gib": 8.76
+}

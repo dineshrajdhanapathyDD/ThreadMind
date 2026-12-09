@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0147",
+  "output": "{\"research_question\": \"Does biochar amendment increase plant-available water in sandy soils?\", \"main_claims\": [{\"claim\": \"Biochar amendment outperformed unamended soil on plant-available water gain in synthetic sandy maize plots (11.4 mm vs 0.0 mm)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Biochar amendment outperformed unamended soil on plant-available water gain in synthetic sandy maize plots (7.8 mm vs 0.0 mm)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P003\", \"relationship\": \"follow_up\", \"explanation\": \"P002 is a follow-up study that addresses the caveat reported in P003.\"}, {\"source_id\": \"P001\", \"target_id\": \"P003\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P001 only refers to P003; a reference without results is not evidence of agreement.\"}], \"limitations\": [{\"limitation\": \"The estimate is based on just 2 replicates (stated in P003)\", \"source_ids\": [\"P003\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2012: Initial evaluation of biochar amendment against unamended soil in synthetic sandy maize plots.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2014: Follow-up study addressing the stated caveat.\"}, {\"step\": 3, \"source_id\": \"P001\", \"description\": \"2017: Citation without new results.\"}], \"unresolved_questions\": [{\"question\": \"Does the result in P003 hold once the stated limitation is addressed?\", \"source_ids\": [\"P003\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 417,
+  "output_tokens": 451,
+  "hit_max_tokens": false,
+  "seconds": 39.62,
+  "tokens_per_second": 11.38,
+  "peak_gpu_memory_gib": 8.76
+}

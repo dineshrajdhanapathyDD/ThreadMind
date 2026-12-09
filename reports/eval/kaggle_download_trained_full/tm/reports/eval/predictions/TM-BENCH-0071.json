@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0071",
+  "output": "{\"research_question\": \"Do seed-bag plantings keep more shoots than transplanted plugs?\", \"main_claims\": [{\"claim\": \"Seed-bag planting outperformed transplanted plugs on shoot survival after one year in synthetic sheltered bay plots (46.4% vs 34.9%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Adding sediment stabilisation mats to seed-bag planting gave a higher shoot survival after one year in synthetic sheltered bay plots (53.5% vs 46.4%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Seed-bag planting may help with salt-marsh restoration; this is a suggestion without data\", \"source_ids\": [\"P001\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P003\", \"relationship\": \"extends\", \"explanation\": \"P002 adds sediment stabilisation mats to the method evaluated in P003.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2019: Initial evaluation of seed-bag planting against transplanted plugs in synthetic sheltered bay plots.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2020: Speculative discussion without data.\"}, {\"step\": 3, \"source_id\": \"P002\", \"description\": \"2021: Extension that adds sediment stabilisation mats.\"}], \"unresolved_questions\": [{\"question\": \"Does seed-bag planting help with salt-marsh restoration? P001 proposes this without data.\", \"source_ids\": [\"P001\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 422,
+  "output_tokens": 420,
+  "hit_max_tokens": false,
+  "seconds": 35.83,
+  "tokens_per_second": 11.72,
+  "peak_gpu_memory_gib": 8.76
+}

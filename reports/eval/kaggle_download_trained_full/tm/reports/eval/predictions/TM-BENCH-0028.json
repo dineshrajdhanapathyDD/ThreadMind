@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0028",
+  "output": "{\"research_question\": \"Does digital-twin-based control reduce heating energy against schedule-based control?\", \"main_claims\": [{\"claim\": \"Digital-twin-based heating control outperformed schedule-based heating control on heating energy reduction in a synthetic 5-storey office block (12.1% vs 0.0%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Digital-twin-based heating control outperformed schedule-based heating control on heating energy reduction in a synthetic 20-storey office tower (11.9% vs 0.0%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Adding occupancy sensing to digital-twin-based heating control gave a higher heating energy reduction in a synthetic 5-storey office block (15.6% vs 12.1%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P003\", \"relationship\": \"supports\", \"explanation\": \"P002 reaches the same direction of result as P003 with an independently designed comparison.\"}, {\"source_id\": \"P001\", \"target_id\": \"P003\", \"relationship\": \"extends\", \"explanation\": \"P001 adds occupancy sensing to the method evaluated in P003.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2020: Initial evaluation of digital-twin-based heating control against schedule-based heating control in a synthetic 5-storey office block.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2021: Extension that adds occupancy sensing.\"}, {\"step\": 3, \"source_id\": \"P002\", \"description\": \"2023: Independent test with a different evaluation protocol.\"}], \"unresolved_questions\": [{\"question\": \"Does the result transfer beyond the settings tested in the supplied records?\", \"source_ids\": [\"P001\", \"P002\", \"P003\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 432,
+  "output_tokens": 501,
+  "hit_max_tokens": false,
+  "seconds": 43.54,
+  "tokens_per_second": 11.51,
+  "peak_gpu_memory_gib": 8.76
+}

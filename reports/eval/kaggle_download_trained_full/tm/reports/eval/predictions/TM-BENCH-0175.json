@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0175",
+  "output": "{\"research_question\": \"Is melody length related to listener rating in melody preference, and do the records establish a causal effect?\", \"main_claims\": [{\"claim\": \"Higher melody length co-occurs with higher listener rating in a synthetic listener panel of 120 non-musicians (r = 0.55)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}, {\"claim\": \"The supplied records do not show that melody length changes listener rating; they report only an association\", \"source_ids\": [\"P003\", \"P001\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P001\", \"target_id\": \"P003\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P001 cites P003 as causal evidence, but P003 reports only an observational association, so the citation does not establish a causal effect.\"}, {\"source_id\": \"P002\", \"target_id\": \"P003\", \"relationship\": \"unrelated\", \"explanation\": \"P002 studies learned cardinality estimation in query optimisers, which does not address the question in P003.\"}], \"limitations\": [{\"limitation\": \"P003 is observational; nothing was manipulated\", \"source_ids\": [\"P003\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2015: Observational association between melody length and listener rating.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2016: Citation without new results.\"}], \"unresolved_questions\": [{\"question\": \"Would an intervention on melody length change listener rating? No supplied record reports one.\", \"source_ids\": [\"P003\"]}], \"overall_confidence\": \"low\"}\n",
+  "prompt_tokens": 389,
+  "output_tokens": 421,
+  "hit_max_tokens": false,
+  "seconds": 36.73,
+  "tokens_per_second": 11.46,
+  "peak_gpu_memory_gib": 8.75
+}

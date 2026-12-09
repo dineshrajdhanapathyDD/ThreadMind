@@ -247,6 +247,11 @@ Observations:
 
 - **Resumed on user approval (2026-12-09).** The queued baseline short run had completed while paused (GPU 0.50 → 0.94 h). Its outputs were downloaded and verified (20 IDs, same script/config/versions). The trained-adapter kernel was staged as `threadmind-eval-trained-short` (the earlier unpushed `kernel_tm_short` was not used; pip pinned to the baseline's recorded versions; one extra final cell writes per-example JSON files) and pushed once: RUNNING 04:37 → COMPLETE 04:59 UTC, GPU 0.94 → 1.31 h (**28.69 h remaining**). Results: `reports/THREADMIND_20_EXAMPLE_EVALUATION_REPORT.md`.
 
+## 11. 200-example stage (2026-12-09)
+- Baseline full `threadmind-eval-baseline-full` v1: pushed 05:38 UTC, COMPLETE by 09:13 UTC. GPU 1.31 → 4.77 h (**3.46 h**). Verified: 200/200 outputs, IDs TM-BENCH-0001–0200, script `ebf7c2a3…`, revision `851bf6e8…`, transformers 5.27.0, 0 tracebacks, 0 empty, 0 hit max tokens; outputs sha256 `b8b3d94c8c128a8d82034a39a4526c4f45de0463cd7e41fa038bab615ccf170a`. Scored (`reports/baseline_results.json`).
+- Trained full `threadmind-eval-trained-full` v1: pushed ~09:44 UTC (after baseline COMPLETE), QUEUED until ~12:30, RUNNING at 13:36 UTC; GPU 4.77 → 5.86 h so far (**~1.09 h**, est. ~3.3 h total).
+- **Monitoring PAUSED by user at 13:36 UTC.** Poller stopped. The Kaggle run itself was not cancelled and keeps running on Kaggle; outputs not downloaded or scored; no comparison report yet. Base-model identity caveat applies.
+
 ## 6. Recommended order
 1. Approve A + B + C (baseline smoke, 5 examples, free GPU, about 0.2-0.5 GPU-hours of the 30 h quota, estimate).
 2. I ingest and show: loading class, GPU, memory, seconds/example, tokens, JSON validity, attribution.

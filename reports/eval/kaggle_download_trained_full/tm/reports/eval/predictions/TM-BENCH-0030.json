@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0030",
+  "output": "{\"research_question\": \"Does a growth-factor bath accelerate fin regrowth in stenopode fish?\", \"main_claims\": [{\"claim\": \"A growth-factor bath outperformed standard tank water on fin regrowth at day 7 in a synthetic cohort of 40 juvenile fish (58.2% vs 45.0%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}, {\"claim\": \"A growth-factor bath outperformed standard tank water on fin regrowth at day 7 in a synthetic cohort of 40 adult fish (55.0% vs 45.7%)\", \"source_ids\": [\"P004\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P004\", \"target_id\": \"P003\", \"relationship\": \"replicates\", \"explanation\": \"P004 repeats the protocol of P003 in a synthetic cohort of 40 adult fish and reports a consistent result (55.0% vs 45.7%).\"}, {\"source_id\": \"P001\", \"target_id\": \"P003\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P001 only refers to P003; a reference without results is not evidence of agreement.\"}, {\"source_id\": \"P002\", \"target_id\": \"P003\", \"relationship\": \"unrelated\", \"explanation\": \"P002 studies fairness constraints in ranking systems, which does not address the question in P003.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2012: Initial evaluation of a growth-factor bath against standard tank water in a synthetic cohort of 40 juvenile fish.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2014: Citation without new results.\"}, {\"step\": 3, \"source_id\": \"P004\", \"description\": \"2015: Replication of the original protocol in a new setting.\"}], \"unresolved_questions\": [{\"question\": \"Does the result transfer beyond the settings tested in the supplied records?\", \"source_ids\": [\"P003\", \"P004\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 468,
+  "output_tokens": 525,
+  "hit_max_tokens": false,
+  "seconds": 45.15,
+  "tokens_per_second": 11.63,
+  "peak_gpu_memory_gib": 8.77
+}

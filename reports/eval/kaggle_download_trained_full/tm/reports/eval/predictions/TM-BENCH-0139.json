@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0139",
+  "output": "{\"research_question\": \"Do shared e-bike schemes reduce short car trips?\", \"main_claims\": [{\"claim\": \"Shared e-bike schemes outperformed no scheme on share of trips under 5 km made by car in a synthetic flat mid-sized city (44.2% vs 49.4%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Shared e-bike schemes outperformed no scheme on share of trips under 5 km made by car in a synthetic flat mid-sized city (40.2% vs 47.7%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P003\", \"target_id\": \"P002\", \"relationship\": \"critiques\", \"explanation\": \"P003 raises a methodological concern about P002: outcome assessors knew which condition each unit received. It reports no new measurements.\"}, {\"source_id\": \"P001\", \"target_id\": \"P002\", \"relationship\": \"follow_up\", \"explanation\": \"P001 is a follow-up study that addresses the caveat reported in P002.\"}], \"limitations\": [{\"limitation\": \"The estimate is based on just 2 replicates (stated in P002)\", \"source_ids\": [\"P002\"]}, {\"limitation\": \"Outcome assessors knew which condition each unit received (raised by P003 about P002)\", \"source_ids\": [\"P003\", \"P002\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P002\", \"description\": \"2010: Initial evaluation of shared e-bike schemes against no scheme in a synthetic flat mid-sized city.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2011: Follow-up study addressing the stated caveat.\"}, {\"step\": 3, \"source_id\": \"P003\", \"description\": \"2015: Methodological commentary without new measurements.\"}], \"unresolved_questions\": [{\"question\": \"Does the result in P002 hold once the concern raised in P003 is addressed?\", \"source_ids\": [\"P002\", \"P003\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 454,
+  "output_tokens": 535,
+  "hit_max_tokens": false,
+  "seconds": 47.2,
+  "tokens_per_second": 11.34,
+  "peak_gpu_memory_gib": 8.77
+}

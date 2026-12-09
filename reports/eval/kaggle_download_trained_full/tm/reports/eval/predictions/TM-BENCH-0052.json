@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0052",
+  "output": "{\"research_question\": \"Does symbolic plan checking reduce infeasible plans in language-model task planners?\", \"main_claims\": [{\"claim\": \"Symbolic plan checking outperformed unchecked language-model plans on infeasible plan rate in a simulated kitchen with 40 objects (18.5% vs 26.4%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Adding learned object affordance maps to symbolic plan checking gave a lower infeasible plan rate in a simulated kitchen with 40 objects (14.9% vs 18.5%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Symbolic plan checking may help with warehouse picking; this is a suggestion without data\", \"source_ids\": [\"P003\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P001\", \"target_id\": \"P002\", \"relationship\": \"extends\", \"explanation\": \"P001 adds learned object affordance maps to the method evaluated in P002.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P002\", \"description\": \"2015: Initial evaluation of symbolic plan checking against unchecked language-model plans in a simulated kitchen with 40 objects.\"}, {\"step\": 2, \"source_id\": \"P003\", \"description\": \"2016: Speculative discussion without data.\"}, {\"step\": 3, \"source_id\": \"P001\", \"description\": \"2017: Extension that adds learned object affordance maps.\"}], \"unresolved_questions\": [{\"question\": \"Does symbolic plan checking help with warehouse picking? P003 proposes this without data.\", \"source_ids\": [\"P003\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 406,
+  "output_tokens": 425,
+  "hit_max_tokens": false,
+  "seconds": 36.81,
+  "tokens_per_second": 11.54,
+  "peak_gpu_memory_gib": 8.76
+}

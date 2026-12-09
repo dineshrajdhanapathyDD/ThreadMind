@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0166",
+  "output": "{\"research_question\": \"Does digital-twin-based heating control cut heating energy against schedule-based heating control?\", \"main_claims\": [{\"claim\": \"Digital-twin-based heating control outperformed schedule-based heating control on heating energy reduction in a synthetic 5-storey office block (15.1% vs 0.0%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"The confirmation of digital-twin-based heating control claimed by P002 relies on a source that is not among the supplied records\", \"source_ids\": [\"P002\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P002 claims agreement with P001 based on a source that is not supplied, so it cannot be checked.\"}, {\"source_id\": \"P003\", \"target_id\": \"P001\", \"relationship\": \"unrelated\", \"explanation\": \"P003 studies structured pruning of vision models, which does not address the question in P001.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2012: Initial evaluation of digital-twin-based heating control against schedule-based heating control in a synthetic 5-storey office block.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2015: Claim of confirmation based on a source that is not supplied.\"}], \"unresolved_questions\": [{\"question\": \"What does the source referred to in P002 actually report? It is not among the supplied records.\", \"source_ids\": [\"P002\"]}], \"overall_confidence\": \"low\"}\n",
+  "prompt_tokens": 409,
+  "output_tokens": 415,
+  "hit_max_tokens": false,
+  "seconds": 35.92,
+  "tokens_per_second": 11.55,
+  "peak_gpu_memory_gib": 8.76
+}

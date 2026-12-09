@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0048",
+  "output": "{\"research_question\": \"Do reflective glacier covers reduce summer melt from ice tongues?\", \"main_claims\": [{\"claim\": \"Reflective glacier covers outperformed uncovered ice on summer melt reduction in a synthetic alpine glacier tongue (58.3% vs 0.0%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Adding seasonal cover removal timing to reflective glacier covers gave a higher summer melt reduction in a synthetic alpine glacier tongue (83.1% vs 58.3%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"critiques\", \"explanation\": \"P002 raises a methodological concern about P001: the uncovered ice arm was not tuned as carefully as the reflective glacier covers arm. It reports no new measurements.\"}, {\"source_id\": \"P003\", \"target_id\": \"P001\", \"relationship\": \"extends\", \"explanation\": \"P003 adds seasonal cover removal timing to the method evaluated in P001.\"}], \"limitations\": [{\"limitation\": \"The uncovered ice arm was not tuned as carefully as the reflective glacier covers arm (raised by P002 about P001)\", \"source_ids\": [\"P002\", \"P001\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2015: Initial evaluation of reflective glacier covers against uncovered ice in a synthetic alpine glacier tongue.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2016: Methodological commentary without new measurements.\"}, {\"step\": 3, \"source_id\": \"P003\", \"description\": \"2017: Extension that adds seasonal cover removal timing.\"}], \"unresolved_questions\": [{\"question\": \"Does the result in P001 hold once the concern raised in P002 is addressed?\", \"source_ids\": [\"P001\", \"P002\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 421,
+  "output_tokens": 493,
+  "hit_max_tokens": false,
+  "seconds": 42.59,
+  "tokens_per_second": 11.58,
+  "peak_gpu_memory_gib": 8.76
+}

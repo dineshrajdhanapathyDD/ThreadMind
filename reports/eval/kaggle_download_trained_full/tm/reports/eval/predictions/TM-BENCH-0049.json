@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0049",
+  "output": "{\"research_question\": \"Does a curved channel improve particle sorting purity over a straight channel?\", \"main_claims\": [{\"claim\": \"Curved-channel inertial sorting outperformed straight-channel sorting on sorting purity in synthetic 10-micron bead mixtures (89.1% vs 76.6%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Curved-channel inertial sorting outperformed straight-channel sorting on sorting purity in synthetic blood-cell-sized bead mixtures (88.5% vs 76.4%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Curved-channel inertial sorting may help with algae harvesting; this is a suggestion without data\", \"source_ids\": [\"P002\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P001\", \"target_id\": \"P003\", \"relationship\": \"replicates\", \"explanation\": \"P001 reruns the procedure of P003 in a new setting and again finds curved-channel inertial sorting ahead (88.5% vs 76.4%).\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2018: Initial evaluation of curved-channel inertial sorting against straight-channel sorting in synthetic 10-micron bead mixtures.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2019: Speculative discussion without data.\"}, {\"step\": 3, \"source_id\": \"P001\", \"description\": \"2020: Replication of the original protocol in a new setting.\"}], \"unresolved_questions\": [{\"question\": \"Does curved-channel inertial sorting help with algae harvesting? P002 proposes this without data.\", \"source_ids\": [\"P002\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 408,
+  "output_tokens": 449,
+  "hit_max_tokens": false,
+  "seconds": 38.7,
+  "tokens_per_second": 11.6,
+  "peak_gpu_memory_gib": 8.76
+}

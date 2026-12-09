@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0194",
+  "output": "{\"research_question\": \"Is occupancy level related to heating energy in synthetic 20-storey office towers, and do the records establish a causal effect?\", \"main_claims\": [{\"claim\": \"Higher occupancy level co-occurs with higher heating energy in synthetic 20-storey office towers (r = 0.22)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"The supplied records do not show that occupancy level changes heating energy; they report only an association\", \"source_ids\": [\"P001\", \"P003\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P003\", \"target_id\": \"P001\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P003 cites P001 and proposes a causal explanation, but it reports no results, so the citation alone does not establish causal support.\"}, {\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"unrelated\", \"explanation\": \"P002 studies acoustic deterrents for bats at wind farms, which does not address the question in P001.\"}], \"limitations\": [{\"limitation\": \"P001 is observational; no intervention was performed\", \"source_ids\": [\"P001\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2015: Observational association between occupancy level and heating energy.\"}, {\"step\": 2, \"source_id\": \"P003\", \"description\": \"2018: Citation without new results.\"}], \"unresolved_questions\": [{\"question\": \"Would an intervention on occupancy level change heating energy? No supplied record reports one.\", \"source_ids\": [\"P001\"]}], \"overall_confidence\": \"low\"}\n",
+  "prompt_tokens": 387,
+  "output_tokens": 420,
+  "hit_max_tokens": false,
+  "seconds": 37.26,
+  "tokens_per_second": 11.27,
+  "peak_gpu_memory_gib": 8.75
+}

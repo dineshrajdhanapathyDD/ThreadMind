@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0199",
+  "output": "{\"research_question\": \"Do multilayer radiative cooling coatings reduce surface temperature below ambient in humid climates?\", \"main_claims\": [{\"claim\": \"Multilayer radiative cooling coatings outperformed white paint on surface temperature below ambient in synthetic rooftop test panels in a dry climate (3.8 \u00b0C versus 1.0 \u00b0C)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"The announced improvement of multilayer radiative cooling coatings in synthetic rooftop test panels in a humid climate has no reported numerical results\", \"source_ids\": [\"P001\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P003\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P002 cites P003 but reports no results, so the citation alone does not establish agreement.\"}, {\"source_id\": \"P001\", \"target_id\": \"P003\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P001 announces an improvement related to P003 but reports no numerical results.\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2015: Initial evaluation of multilayer radiative cooling coatings against white paint in synthetic rooftop test panels in a dry climate.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2016: Citation without new results.\"}, {\"step\": 3, \"source_id\": \"P001\", \"description\": \"2018: Announcement without numerical results.\"}], \"unresolved_questions\": [{\"question\": \"What numerical results support the improvement announced in P001?\", \"source_ids\": [\"P001\"]}], \"overall_confidence\": \"low\"}\n",
+  "prompt_tokens": 385,
+  "output_tokens": 425,
+  "hit_max_tokens": false,
+  "seconds": 37.58,
+  "tokens_per_second": 11.31,
+  "peak_gpu_memory_gib": 8.75
+}

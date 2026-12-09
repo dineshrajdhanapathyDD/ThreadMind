@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0053",
+  "output": "{\"research_question\": \"Does a graded shell around a quantum dot raise luminescence efficiency?\", \"main_claims\": [{\"claim\": \"Graded-shell quantum dots outperformed core-only quantum dots on external quantum efficiency in synthetic red-emitting devices (17.7% vs 10.9%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Graded-shell quantum dots outperformed core-only quantum dots on external quantum efficiency in synthetic blue-emitting devices (14.3% vs 11.2%)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Graded-shell quantum dots may help with solar concentrators; this is a suggestion without data\", \"source_ids\": [\"P002\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P001\", \"target_id\": \"P003\", \"relationship\": \"supports\", \"explanation\": \"P001 uses a different evaluation protocol and also finds graded-shell quantum dots ahead of core-only quantum dots, consistent with P003.\"}], \"limitations\": [{\"limitation\": \"P003 reports a pooled result over one replicate, so variation between repeats is unknown\", \"source_ids\": [\"P003\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2012: Initial evaluation of graded-shell quantum dots against core-only quantum dots in synthetic red-emitting devices.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2013: Independent test with a different evaluation protocol.\"}, {\"step\": 3, \"source_id\": \"P002\", \"description\": \"2014: Speculative discussion without data.\"}], \"unresolved_questions\": [{\"question\": \"Does the result in P003 hold when repeated?\", \"source_ids\": [\"P003\"]}, {\"question\": \"Does graded-shell quantum dots help with solar concentrators? P002 proposes this without data.\", \"source_ids\": [\"P002\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 410,
+  "output_tokens": 488,
+  "hit_max_tokens": false,
+  "seconds": 43.08,
+  "tokens_per_second": 11.33,
+  "peak_gpu_memory_gib": 8.76
+}

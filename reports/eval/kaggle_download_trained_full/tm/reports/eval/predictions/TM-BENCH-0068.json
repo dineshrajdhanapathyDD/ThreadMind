@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0068",
+  "output": "{\"research_question\": \"Do multilayer radiative cooling coatings lower surface temperature below ambient in humid climates?\", \"main_claims\": [{\"claim\": \"Multilayer radiative cooling coatings outperformed white paint on surface temperature below ambient in synthetic rooftop test panels in a humid climate (4.0 \u00b0C vs 1.0 \u00b0C)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Multilayer radiative cooling coatings outperformed white paint on surface temperature below ambient in synthetic rooftop test panels in a dry climate (3.9 \u00b0C vs 1.0 \u00b0C)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"Multilayer radiative cooling coatings may help with vehicle thermal management; this is a suggestion without data\", \"source_ids\": [\"P002\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P003\", \"target_id\": \"P001\", \"relationship\": \"replicates\", \"explanation\": \"P003 repeats the protocol of P001 in synthetic rooftop test panels in a humid climate and reports a consistent result (4.0 \u00b0C vs 1.0 \u00b0C).\"}], \"limitations\": [], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2009: Initial evaluation of multilayer radiative cooling coatings against white paint in synthetic rooftop test panels in a dry climate.\"}, {\"step\": 2, \"source_id\": \"P003\", \"description\": \"2010: Replication of the original protocol.\"}, {\"step\": 3, \"source_id\": \"P002\", \"description\": \"2011: Speculative discussion without data.\"}], \"unresolved_questions\": [{\"question\": \"Does multilayer radiative cooling coatings help with vehicle thermal management? P002 proposes this without data.\", \"source_ids\": [\"P002\"]}], \"overall_confidence\": \"high\"}\n",
+  "prompt_tokens": 422,
+  "output_tokens": 457,
+  "hit_max_tokens": false,
+  "seconds": 39.08,
+  "tokens_per_second": 11.69,
+  "peak_gpu_memory_gib": 8.76
+}

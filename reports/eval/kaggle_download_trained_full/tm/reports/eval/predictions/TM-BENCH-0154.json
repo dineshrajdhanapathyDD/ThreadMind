@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0154",
+  "output": "{\"research_question\": \"Does a growth-factor bath accelerate fin regrowth in zebrafish?\", \"main_claims\": [{\"claim\": \"A growth-factor bath outperformed standard tank water on fin regrowth at day 7 in a synthetic cohort of 40 juvenile fish (61.9% vs 45.4%)\", \"source_ids\": [\"P003\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"A growth-factor bath outperformed standard tank water on fin regrowth at day 7 in a synthetic cohort of 40 juvenile fish (57.4% vs 44.6%)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}, {\"claim\": \"A growth-factor bath may help with heart regeneration; this is a suggestion without data\", \"source_ids\": [\"P001\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P003\", \"relationship\": \"follow_up\", \"explanation\": \"P002 is a follow-up study that addresses the caveat reported in P003.\"}], \"limitations\": [{\"limitation\": \"The sample size was limited (stated in P003)\", \"source_ids\": [\"P003\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P003\", \"description\": \"2012: Initial evaluation of a growth-factor bath against standard tank water in a synthetic cohort of 40 juvenile fish.\"}, {\"step\": 2, \"source_id\": \"P001\", \"description\": \"2016: Speculative discussion without data.\"}, {\"step\": 3, \"source_id\": \"P002\", \"description\": \"2013: Follow-up study addressing the stated caveat.\"}], \"unresolved_questions\": [{\"question\": \"Does a growth-factor bath help with heart regeneration? P001 proposes this without data.\", \"source_ids\": [\"P001\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 437,
+  "output_tokens": 460,
+  "hit_max_tokens": false,
+  "seconds": 40.5,
+  "tokens_per_second": 11.36,
+  "peak_gpu_memory_gib": 8.76
+}

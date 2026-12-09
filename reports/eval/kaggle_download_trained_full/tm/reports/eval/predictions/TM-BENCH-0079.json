@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0079",
+  "output": "{\"research_question\": \"Does structure-aware decoding improve listener ratings over plain sampling?\", \"main_claims\": [{\"claim\": \"Structure-aware decoding outperformed plain sampling on mean listener rating out of 5 in a synthetic listener panel of 40 musicians (3.7 vs 3.1)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"uncertain\"}, {\"claim\": \"Structure-aware decoding outperformed plain sampling on mean listener rating out of 5 in a synthetic listener panel of 120 non-musicians (3.7 vs 3.1)\", \"source_ids\": [\"P002\"], \"evidence_status\": \"supported\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"replicates\", \"explanation\": \"P002 repeats the protocol of P001 in a synthetic listener panel of 120 non-musicians and reports a consistent result (3.7 vs 3.1).\"}, {\"source_id\": \"P003\", \"target_id\": \"P001\", \"relationship\": \"critiques\", \"explanation\": \"P003 raises a methodological objection to P001: the reported result was one of many analyses tried. It does not test the objection empirically.\"}], \"limitations\": [{\"limitation\": \"The reported result was one of many analyses tried (raised by P003 about P001)\", \"source_ids\": [\"P003\", \"P001\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2013: Initial evaluation of structure-aware decoding against plain sampling in a synthetic listener panel of 40 musicians.\"}, {\"step\": 2, \"source_id\": \"P003\", \"description\": \"2014: Methodological commentary without new measurements.\"}, {\"step\": 3, \"source_id\": \"P002\", \"description\": \"2015: Replication of the original protocol in a new setting.\"}], \"unresolved_questions\": [{\"question\": \"Does the result in P001 hold once the objection raised in P003 is addressed?\", \"source_ids\": [\"P001\", \"P003\"]}], \"overall_confidence\": \"moderate\"}\n",
+  "prompt_tokens": 399,
+  "output_tokens": 521,
+  "hit_max_tokens": false,
+  "seconds": 44.81,
+  "tokens_per_second": 11.63,
+  "peak_gpu_memory_gib": 8.76
+}

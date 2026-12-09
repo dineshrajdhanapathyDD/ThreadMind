@@ -1,0 +1,10 @@
+{
+  "example_id": "TM-BENCH-0172",
+  "output": "{\"research_question\": \"Is video frame rate related to recognition accuracy in video-based gesture recognition, and do the records establish a causal effect?\", \"main_claims\": [{\"claim\": \"Higher video frame rate co-occurs with higher recognition accuracy in a synthetic 500-sign vocabulary recorded outdoors (r = 0.47)\", \"source_ids\": [\"P001\"], \"evidence_status\": \"supported\"}, {\"claim\": \"The supplied records do not show that video frame rate changes recognition accuracy; they report only an association\", \"source_ids\": [\"P001\", \"P002\"], \"evidence_status\": \"insufficient\"}, {\"claim\": \"Hand-pose pretraining may help with gesture control for appliances; this is a suggestion without data\", \"source_ids\": [\"P003\"], \"evidence_status\": \"insufficient\"}], \"relationships\": [{\"source_id\": \"P002\", \"target_id\": \"P001\", \"relationship\": \"insufficient_evidence\", \"explanation\": \"P002 cites P001 and claims a causal effect, but P001 reports only an observational association, so the citation does not establish a causal effect.\"}], \"limitations\": [{\"limitation\": \"P001 is observational; nothing was manipulated\", \"source_ids\": [\"P001\"]}], \"contradictions\": [], \"research_progression\": [{\"step\": 1, \"source_id\": \"P001\", \"description\": \"2018: Observational association between video frame rate and recognition accuracy.\"}, {\"step\": 2, \"source_id\": \"P002\", \"description\": \"2019: Citation without new results.\"}, {\"step\": 3, \"source_id\": \"P003\", \"description\": \"2021: Speculative discussion without data.\"}], \"unresolved_questions\": [{\"question\": \"Would an intervention on video frame rate change recognition accuracy? No supplied record reports one.\", \"source_ids\": [\"P001\"]}, {\"question\": \"Does hand-pose pretraining help with gesture control for appliances? P003 proposes this without data.\", \"source_ids\": [\"P003\"]}], \"overall_confidence\": \"low\"}\n",
+  "prompt_tokens": 370,
+  "output_tokens": 480,
+  "hit_max_tokens": false,
+  "seconds": 42.32,
+  "tokens_per_second": 11.34,
+  "peak_gpu_memory_gib": 8.75
+}
