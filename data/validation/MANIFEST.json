@@ -1,0 +1,46 @@
+{
+  "dataset": "ThreadMind-Val v1",
+  "version": "threadmind-val-v1",
+  "file": "data/validation/threadmind_val_v1.jsonl",
+  "sha256": "1be7b1a8eb4f5f2b9e0955eedf8471c41151331f36b3f7b06776be83109a2307",
+  "bytes": 1263963,
+  "rows": 200,
+  "created_at": "2026-12-09T17:54:44.563297+00:00",
+  "generation_method": "local deterministic Python generator (src/threadmind/dataset/generator_val.py), seed 40417, topics validation_topics.VAL_TOPICS, gold by generator_v2.build_completion",
+  "category_distribution": {
+    "relationship_linking": 40,
+    "claim_evidence_extraction": 40,
+    "conflicting_findings": 40,
+    "limitations_follow_up": 40,
+    "missing_evidence_uncertainty": 40
+  },
+  "slices": {
+    "replication_with_critique_on_replication": 12,
+    "near_label_wording": 12,
+    "long_progression": 26,
+    "replication_with_critique_on_original": 9,
+    "failed_replication": 24,
+    "fr_critique_on_original": 8,
+    "fr_critique_on_replication": 8,
+    "fr_no_critique": 8,
+    "stated_caveat_not_critiqued": 19,
+    "follow_up_reverses": 15,
+    "follow_up_holds": 25,
+    "caveat_with_critique": 12
+  },
+  "generator_file_sha256": {
+    "src/threadmind/dataset/generator_val.py": "6012863693151b456bcd05859fcf9a39e10a1ffae7f0f9c4a45f13f0c34b0a90",
+    "src/threadmind/dataset/validation_topics.py": "57c2fece78ad9f7b6795be0d0eb378dd38c2e130968037250756be164ce01ec5",
+    "src/threadmind/dataset/generator_v2.py": "4cc986ded2700e105aa38df07a9f1aa1000da3bbd9edd553b92186bcb16c1326",
+    "src/threadmind/dataset/generator.py": "5128669fe0cb3e419a018d8bb31ed9a25fc63ffc8b43f82cdc52e6c684e0a892",
+    "src/threadmind/dataset/prompting.py": "525ef56c7c24205a3c5b7815c9154183b34e601d0194a1a4432f4ec1205d9b49",
+    "scripts/build_validation_set.py": "dca07a71343f2ac96e67dd9505cd16b3aeb7aa5aa5a107184c4217a992d91609"
+  },
+  "reference_inputs_sha256": {
+    "train_v1": "f499bf6e53fc3a2786a2f6ffa0a552bb0a51959e44e8cd7d74f00f5a10bf40f4",
+    "bench_v1": "c8ec0b6503a46e675993769aa57579fc9683682e4d8ace572923757ae8ecc32d"
+  },
+  "gold_label_policy": "docs/THREADMIND_GOLD_LABEL_POLICY.md (unchanged from benchmark v1)",
+  "usage": "evaluation only; never train, adapt, expand or upload to Adaption",
+  "synthetic": true
+}

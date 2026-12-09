@@ -1,0 +1,59 @@
+# Three-model comparison on the frozen independent validation set ThreadMind-Val v1.
+# PREPARED ONLY: no model has been run on this set. Kaggle GPU runs require approval.
+#
+# model / prompting / generation / stages MUST stay identical to config/evaluation_kaggle.yaml
+# (the 200-example benchmark settings); scripts/evaluate_validation.py refuses to score if they differ.
+# run_inference.py (sha256 ebf7c2a3...f670) is used unchanged with this file as --config; it reads
+# benchmark.file below, so on Kaggle it evaluates the validation set instead of benchmark v1.
+benchmark:
+  file: data/validation/threadmind_val_v1.jsonl
+  expected_sha256: 1be7b1a8eb4f5f2b9e0955eedf8471c41151331f36b3f7b06776be83109a2307
+  rows: 200
+  manifest: data/validation/MANIFEST.json
+model:
+  base_model: Qwen/Qwen3.5-4B
+  revision: 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+  load_classes: [AutoModelForImageTextToText, AutoModelForCausalLM]
+  adapter_base_aliases: [togethercomputer/Qwen3.5-4B]
+  dtype: float16
+prompting:
+  system_prompt: null
+  chat_template_kwargs:
+    enable_thinking: false
+generation:
+  do_sample: false
+  max_new_tokens: 2048
+  repetition_penalty: 1.0
+  seed: 20261207
+  batch_size: 1
+stages:
+  smoke: 5
+  short: 20
+  full: 200
+
+# Models compared. run_inference.py accepts only --label baseline|threadmind, so both adapters run as
+# "threadmind" with a different --adapter-dir; outputs are renamed to the label below when ingested.
+models:
+  baseline:
+    run_inference_label: baseline
+    adapter: null
+    status: not run on validation set
+  threadmind_v1:
+    run_inference_label: threadmind
+    adapter: models/checkpoints/dc3d7dda-b817-4464-b462-9a21514cf09d
+    adapter_weights_sha256: a6d98211bfbfc187353ac37c9e052391df0218f83e6a03cb82d981cc8e4cd0f7
+    kaggle_dataset: dineshrajdhanapathy/threadmind-lora-adapter-v1
+    status: not run on validation set
+  threadmind_v2:
+    run_inference_label: threadmind
+    adapter: null          # future Adaption-enhanced adapter; new run id and folder, never overwrites v1
+    adapter_weights_sha256: null
+    status: not trained (requires approval)
+
+# Outputs of validation runs live apart from benchmark-v1 outputs (reports/eval/) so nothing is overwritten.
+outputs_dir: reports/validation_eval
+# Every model is reported overall, per category (n = 40) and per slice (n stated); see the dataset card.
+report_slices: [failed_replication, fr_critique_on_original, fr_critique_on_replication, fr_no_critique,
+                replication_with_critique_on_original, replication_with_critique_on_replication,
+                stated_caveat_not_critiqued, caveat_with_critique, follow_up_reverses, follow_up_holds,
+                near_label_wording, long_progression]

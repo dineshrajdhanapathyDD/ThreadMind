@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-12-09T17:55:18.972898+00:00",
+  "mode": "check",
+  "status": "frozen file exists; rebuild identical",
+  "sha256": "1be7b1a8eb4f5f2b9e0955eedf8471c41151331f36b3f7b06776be83109a2307",
+  "gates": {
+    "unique_ids": true,
+    "no_schema_or_grounding_errors": true,
+    "no_semantic_errors": true,
+    "gold_status_rule_holds": true,
+    "labels_and_statuses_in_schema": true,
+    "no_dataset_level_errors": true,
+    "no_duplicate_records_within_an_example": true,
+    "no_exact_prompt_or_completion_overlap": true,
+    "no_identical_record_texts": true,
+    "no_shared_record_skeletons": true,
+    "no_shared_record_openings": true,
+    "no_shared_titles": true,
+    "no_topic_overlap": true,
+    "no_instruction_overlap": true,
+    "no_distinctive_phrases": true,
+    "record_3gram_jaccard_below_0.5": true,
+    "balanced_categories": true,
+    "slice_failed_replication_min_18": true,
+    "slice_fr_critique_on_original_min_6": true,
+    "slice_fr_critique_on_replication_min_6": true,
+    "slice_fr_no_critique_min_6": true,
+    "slice_stated_caveat_not_critiqued_min_15": true,
+    "slice_follow_up_reverses_min_10": true,
+    "slice_near_label_wording_min_10": true,
+    "slice_replication_with_critique_on_replication_min_6": true,
+    "slice_long_progression_min_10": true
+  },
+  "all_gates_passed": true,
+  "quality": {
+    "rows": 200,
+    "unique_example_ids": true,
+    "rows_with_schema_or_grounding_errors": 0,
+    "rows_with_semantic_errors": 0,
+    "rows_violating_gold_status_rule": 0,
+    "errors": {
+      "row": {},
+      "semantic": {},
+      "gold_rule": {}
+    },
+    "warnings": {},
+    "dataset_level_issues": [],
+    "near_duplicates_within_set": [],
+    "duplicate_records_within_an_example": 0,
+    "record_texts_repeated_across_examples": 110,
+    "total_records": 729,
+    "relationship_label_counts": {
+      "replicates": 47,
+      "critiques": 73,
+      "uses_same_method": 20,
+      "unrelated": 44,
+      "supports": 52,
+      "insufficient_evidence": 101,
+      "extends": 52,
+      "contradicts": 40,
+      "follow_up": 40
+    },
+    "labels_outside_schema": [],
+    "evidence_status_counts": {
+      "supported": 322,
+      "uncertain": 117,
+      "insufficient": 112,
+      "disputed": 47
+    },
+    "statuses_outside_schema": [],
+    "jsonl_on_disk": {
+      "lines": 200,
+      "parsed_objects": 200,
+      "read_only": true,
+      "manifest_sha256_matches": true
+    }
+  },
+  "independence": {
+    "reference_rows": {
+      "train_v1": 1020,
+      "bench_v1": 200,
+      "other_data_jsonl_rows": 4614
+    },
+    "exact_prompt_overlap": 0,
+    "exact_completion_overlap": 0,
+    "train_v1": {
+      "record_texts_identical": 0,
+      "record_titles_shared": [],
+      "record_text_skeletons_shared": 0,
+      "record_openings_shared": {},
+      "max_record_3gram_jaccard": 0.101,
+      "mean_nearest_record_3gram_jaccard": 0.075,
+      "gold_sentence_skeletons_shared": "806/2257 (35.7%)",
+      "category_variant_combinations_shared": [
+        "claim_evidence_extraction|base",
+        "conflicting_findings|failed_replication",
+        "conflicting_findings|moderator",
+        "conflicting_findings|settings",
+        "limitations_follow_up|few_runs",
+        "limitations_follow_up|single_setting",
+        "limitations_follow_up|small_sample",
+        "missing_evidence_uncertainty|correlation",
+        "missing_evidence_uncertainty|external",
+        "missing_evidence_uncertainty|unreported",
+        "relationship_linking|base"
+      ]
+    },
+    "bench_v1": {
+      "record_texts_identical": 0,
+      "record_titles_shared": [],
+      "record_text_skeletons_shared": 0,
+      "record_openings_shared": {},
+      "max_record_3gram_jaccard": 0.101,
+      "mean_nearest_record_3gram_jaccard": 0.069,
+      "gold_sentence_skeletons_shared": "804/2257 (35.6%)",
+      "category_variant_combinations_shared": [
+        "claim_evidence_extraction|base",
+        "conflicting_findings|failed_replication",
+        "conflicting_findings|moderator",
+        "conflicting_findings|settings",
+        "limitations_follow_up|few_runs",
+        "limitations_follow_up|single_setting",
+        "limitations_follow_up|small_sample",
+        "missing_evidence_uncertainty|correlation",
+        "missing_evidence_uncertainty|external",
+        "missing_evidence_uncertainty|unreported",
+        "relationship_linking|base"
+      ]
+    },
+    "topic_strings_shared_any_field": [],
+    "topic_keys_used": [
+      "vx-ai-agent-memory",
+      "vx-ai-chart-qa",
+      "vx-ai-speech-dialect",
+      "vx-bio-bumblebee-pollen",
+      "vx-bio-coral-symbiont",
+      "vx-bio-lnp-editing",
+      "vx-cs-ci-cache",
+      "vx-cs-db-compaction",
+      "vx-cs-sat-congestion",
+      "vx-env-garden-lead",
+      "vx-env-lake-aeration",
+      "vx-env-mangrove",
+      "vx-id-parametric-cover",
+      "vx-id-phonics-app",
+      "vx-id-rural-video",
+      "vx-ml-calib-shift",
+      "vx-ml-graph-sparse",
+      "vx-ml-label-noise",
+      "vx-ph-acoustic-lens",
+      "vx-ph-film-tc",
+      "vx-ph-molecule-slowing"
+    ],
+    "topic_keys_outside_validation_bank": [],
+    "instruction_templates_shared": 0,
+    "instruction_template_sources_disjoint": true,
+    "distinctive_phrase_hits": {},
+    "shared_by_design": "Gold-completion sentence templates (generator_v2.build_completion), record header format, OUTPUT_KEYS_HINT, RULES, the 5 categories, scenario taxonomy (category|variant) and the relationship/evidence vocabularies. These are the output contract every model is scored on."
+  },
+  "distribution": {
+    "category": {
+      "relationship_linking": 40,
+      "claim_evidence_extraction": 40,
+      "conflicting_findings": 40,
+      "limitations_follow_up": 40,
+      "missing_evidence_uncertainty": 40
+    },
+    "domain": {
+      "artificial_intelligence": 27,
+      "interdisciplinary": 30,
+      "environmental_science": 30,
+      "computer_science": 30,
+      "machine_learning": 28,
+      "physics": 26,
+      "biology": 29
+    },
+    "scenario_variant": {
+      "relationship_linking|base": 40,
+      "claim_evidence_extraction|base": 40,
+      "conflicting_findings|failed_replication": 24,
+      "conflicting_findings|settings": 8,
+      "conflicting_findings|moderator": 8,
+      "limitations_follow_up|single_setting": 14,
+      "limitations_follow_up|small_sample": 13,
+      "limitations_follow_up|few_runs": 13,
+      "missing_evidence_uncertainty|correlation": 14,
+      "missing_evidence_uncertainty|unreported": 13,
+      "missing_evidence_uncertainty|external": 13
+    },
+    "slices": {
+      "replication_with_critique_on_replication": 12,
+      "near_label_wording": 12,
+      "long_progression": 26,
+      "replication_with_critique_on_original": 9,
+      "failed_replication": 24,
+      "fr_critique_on_original": 8,
+      "fr_critique_on_replication": 8,
+      "fr_no_critique": 8,
+      "stated_caveat_not_critiqued": 19,
+      "follow_up_reverses": 15,
+      "follow_up_holds": 25,
+      "caveat_with_critique": 12
+    },
+    "records_per_example": {
+      "3": 97,
+      "4": 77,
+      "5": 26
+    },
+    "topics_used": 21,
+    "max_examples_per_topic": 10,
+    "overall_confidence": {
+      "moderate": 89,
+      "high": 24,
+      "low": 87
+    }
+  }
+}
