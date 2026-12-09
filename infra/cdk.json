@@ -1,0 +1,14 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/threadmind.ts",
+  "watch": { "include": ["**"], "exclude": ["README.md", "cdk*.json", "**/*.d.ts", "node_modules", "dist", "cdk.out"] },
+  "context": {
+    "@aws-cdk/aws-lambda:recognizeLayerVersion": true,
+    "@aws-cdk/core:checkSecretUsage": true,
+    "@aws-cdk/core:target-partitions": ["aws"],
+    "throttleRateLimit": 20,
+    "throttleBurstLimit": 40,
+    "reservedConcurrency": null,
+    "logRetentionDays": 14,
+    "budgetLimitUsd": 5
+  }
+}
