@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Local-only: identify, list and extract the AutoScientist archive (archive left unchanged).
 set -u
-D="/mnt/d/github work/Adoption project/models/checkpoints"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"   # repository root, derived from this script's location
+D="$ROOT/models/checkpoints"
 A="$D/dc3d7dda-b817-4464-b462-9a21514cf09d.tgz"
 OUT="$D/dc3d7dda-b817-4464-b462-9a21514cf09d"
 echo "file type: $(file -b "$A" 2>/dev/null || echo 'file(1) not installed')"

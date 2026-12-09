@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Read-only poller: status + quota every N seconds until the kernel leaves RUNNING/QUEUED.
 # Usage: wsl_poll_kernel.sh <kernel-slug> <logfile> [interval] [max_hours]
-K="/mnt/d/github work/Adoption project/.venv/bin/kaggle"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"   # repository root, derived from this script's location
+K="$ROOT/.venv/bin/kaggle"
 KN="$1"; LOG="$2"; IV="${3:-600}"; MAXH="${4:-9}"
 END=$(( $(date +%s) + MAXH*3600 ))
 while :; do

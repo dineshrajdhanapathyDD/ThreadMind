@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Approved Kaggle steps, one at a time:  bash wsl_kaggle_step.sh <step>
 set -u
-K="/mnt/d/github work/Adoption project/.venv/bin/kaggle"
-P="/mnt/d/github work/Adoption project"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"   # repository root, derived from this script's location
+K="$ROOT/.venv/bin/kaggle"
+P="$ROOT"
 DS="dineshrajdhanapathy/threadmind-eval-inputs"
 AD="dineshrajdhanapathy/threadmind-lora-adapter-v1"
 KN="dineshrajdhanapathy/threadmind-eval-baseline-smoke"

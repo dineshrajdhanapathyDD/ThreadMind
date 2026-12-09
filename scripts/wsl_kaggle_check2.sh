@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Read-only: kernel status, quota, and the metadata templates the CLI generates (local files only).
-export PATH="/mnt/d/github work/Adoption project/.venv/bin:$PATH"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"   # repository root, derived from this script's location
+export PATH="$ROOT/.venv/bin:$PATH"
 echo "--- status of existing notebook"; kaggle kernels status dineshrajdhanapathy/notebook687919b76c 2>&1
 echo "--- files of existing notebook"; kaggle kernels files dineshrajdhanapathy/notebook687919b76c 2>&1 | head -20
 echo "--- quota"; kaggle quota --help 2>&1 | head -12; kaggle quota 2>&1 | head -20

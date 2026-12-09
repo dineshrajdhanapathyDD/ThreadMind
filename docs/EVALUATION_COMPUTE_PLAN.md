@@ -13,7 +13,7 @@ Whichever platform is chosen, the baseline and ThreadMind runs must both use it 
 My estimate is 15-30 tokens/s on an L4 (unmerged LoRA adds overhead), so 30-100 s per example. The smoke stage
 records `seconds` per example in `reports/eval/*_outputs.jsonl`; the estimate is replaced by measured numbers after it.
 
-## Option A: AWS SageMaker training job (used as a batch job), us-east-1, account 466742534146
+## Option A: AWS SageMaker training job (used as a batch job), us-east-1, project AWS account
 
 Quota (checked 2026-12-07): 1 × `ml.g6.2xlarge` for training jobs. EC2 G/VT on-demand quota is 0, so plain EC2 is not an option.
 

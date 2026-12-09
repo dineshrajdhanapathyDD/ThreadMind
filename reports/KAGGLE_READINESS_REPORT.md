@@ -79,8 +79,8 @@ Interpretation notes: the very low eval_loss (0.0044) on template-generated data
 From Windows PowerShell (or drop the `wsl -e bash -lc '…'` wrapper inside WSL):
 
 ```bash
-K="/mnt/d/github work/Adoption project/.venv/bin/kaggle"
-P="/mnt/d/github work/Adoption project"
+P="$(git rev-parse --show-toplevel)"   # repository root (run inside the repo in WSL)
+K="$P/.venv/bin/kaggle"
 
 # A. Create the PRIVATE dataset (no -u flag, so it stays private)
 "$K" datasets create -p "$P/kaggle/push/dataset"

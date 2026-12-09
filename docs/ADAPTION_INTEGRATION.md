@@ -9,7 +9,7 @@ need a live API call or a user answer.
 | Item | Finding | How verified |
 |---|---|---|
 | Package | `adaption` **0.20.0**, Apache-2.0, "The official Python library for the adaption API" | `pip show adaption` |
-| Location | `C:\Users\dines\AppData\Roaming\Python\Python313\site-packages\adaption` (user site, Python 3.13.15) | `pip show` |
+| Location | `<user site-packages>\adaption` (user site, Python 3.13.15) | `pip show` |
 | CLI | None. No `adaption` or `adaptive` executable on PATH. The integration is a Python SDK only. | `where.exe` |
 | MCP server | **Not configured** in `~/.kiro/settings/mcp.json`. Adaption does publish a hosted MCP server (`https://api.prod.adaptionlabs.ai/api/v1/mcp`); it is not needed because the SDK covers the same operations. | grep of mcp.json, docs |
 | Kiro skill/power | None found under `~/.kiro` | directory search |

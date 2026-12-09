@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Read-only Kaggle CLI checks. Prints no credential values.
-export PATH="/mnt/d/github work/Adoption project/.venv/bin:$HOME/.local/bin:$PATH"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"   # repository root, derived from this script's location
+export PATH="$ROOT/.venv/bin:$HOME/.local/bin:$PATH"
 for v in "$HOME"/*/bin "$HOME"/.local/pipx/venvs/*/bin; do [ -d "$v" ] && PATH="$PATH:$v"; done
 echo "distro: $(. /etc/os-release; echo "$PRETTY_NAME")"
 echo "kaggle path: $(command -v kaggle || echo NOT FOUND)"

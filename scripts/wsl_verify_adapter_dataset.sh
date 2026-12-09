@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Download the private adapter dataset back to a temp dir and print SHA-256 per file (read-only check).
 set -u
-K="/mnt/d/github work/Adoption project/.venv/bin/kaggle"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"   # repository root, derived from this script's location
+K="$ROOT/.venv/bin/kaggle"
 T=$(mktemp -d)
 "$K" datasets download dineshrajdhanapathy/threadmind-lora-adapter-v1 -p "$T" --unzip >/dev/null 2>&1 || "$K" datasets download dineshrajdhanapathy/threadmind-lora-adapter-v1 -p "$T" 2>&1 | tail -2
 cd "$T" && for z in *.zip; do [ -f "$z" ] && unzip -q -o "$z" && rm "$z"; done
