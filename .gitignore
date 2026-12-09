@@ -50,3 +50,20 @@ docs/vendor/
 kaggle/threadmind-eval-inputs/
 kaggle/*.zip
 kaggle/push/
+
+# frontend
+app/frontend/node_modules/
+app/frontend/dist/
+
+# CDK infrastructure
+infra/node_modules/
+infra/cdk.out/
+infra/dist/
+# held-out validation rows must never be pushed to the public repo (metadata files stay trackable)
+data/validation/*.jsonl
+
+# local QA / security-scan outputs (contain machine-specific temp paths)
+reports/security/
+# TypeScript incremental build cache
+*.tsbuildinfo
+
