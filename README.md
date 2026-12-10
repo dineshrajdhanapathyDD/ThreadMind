@@ -61,6 +61,10 @@ not proven.
 ## Adaption Integration
 ThreadMind used two Adaption services through the official Python SDK (`adaption` 0.20.0): **Adaptive Data** and **AutoScientist**. The verified API surface, calls and credit log are in [docs/ADAPTION_INTEGRATION.md](docs/ADAPTION_INTEGRATION.md) and [reports/USAGE_LOG.md](reports/USAGE_LOG.md). In total, 20 Adaption credits were used (balance 1,550 → 1,530).
 
+![How ThreadMind used Adaption Adaptive Data and AutoScientist](docs/architecture/threadmind-adaption-workflow.png)
+
+Every Adaption call is shown in order, with its dataset or run ID, rows and credits, the local controls around it, and what was rejected. Editable source: [threadmind-adaption-workflow.drawio](docs/architecture/threadmind-adaption-workflow.drawio). The full end-to-end architecture covers data, training, evaluation, AWS and planned live inference: [docs/THREADMIND_ARCHITECTURE.md](docs/THREADMIND_ARCHITECTURE.md).
+
 ### A. Adaptive Data
 | Step | Adaption operation | Rows | Credits | Outcome |
 |---|---|---:|---:|---|
@@ -192,7 +196,7 @@ Deployed on 2026-12-10 at https://main.dlo4jqk5zjy0t.amplifyapp.com. Deployment 
 
 ![ThreadMind public demo AWS architecture](docs/architecture/threadmind-demo-architecture.png)
 
-The editable diagram is [docs/architecture/threadmind-demo-architecture.drawio](docs/architecture/threadmind-demo-architecture.drawio).
+The editable diagram is [docs/architecture/threadmind-demo-architecture.drawio](docs/architecture/threadmind-demo-architecture.drawio). For the end-to-end architecture, including the proposed live-inference design (not deployed), see [docs/THREADMIND_ARCHITECTURE.md](docs/THREADMIND_ARCHITECTURE.md).
 
 - **Hosting:** AWS Amplify Hosting (static Vite build) plus an API Gateway HTTP API and Lambda (FastAPI via Mangum), in one CDK stack `threadmind-demo` in `infra/` (us-east-1).
 - **Public demo mode** (`THREADMIND_PUBLIC=1`) serves recorded artifacts only:
