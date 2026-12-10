@@ -219,9 +219,17 @@ QA scripts (both servers running): `python scripts/app_screenshots.py` (all page
 `python scripts/verify_app_metrics.py` (checks the rendered 200-example table against `reports/*_results.json`).
 Error analysis: `python scripts/analyze_remaining_errors.py` (local, read-only).
 
-Validation set: `python scripts/build_validation_set.py --check` re-verifies the frozen file (hash, 26 quality and
-independence gates, byte-identical rebuild). `python scripts/evaluate_validation.py --check-config` confirms the
-inference settings match the benchmark runs. Training and upload scripts refuse held-out rows (`src/threadmind/dataset/guards.py`).
+Validation set: `python scripts/evaluate_validation.py --check-config` confirms the inference settings match the
+benchmark runs. Training and upload scripts refuse held-out rows (`src/threadmind/dataset/guards.py`).
+
+> **Kept private.** The ThreadMind-Val v1 dataset, its generator and its check script are kept private together. The
+> generator is deterministic and could rebuild the held-out rows, so it stays private with them. As a result,
+> `python scripts/build_validation_set.py --check` (hash, 26 quality and independence gates, byte-identical rebuild) is
+> not available in this public repository. Only non-sensitive metadata and integrity information is published:
+> [`data/validation/MANIFEST.json`](data/validation/MANIFEST.json) (row and category counts, sha256),
+> [`threadmind_val_v1.jsonl.sha256`](data/validation/threadmind_val_v1.jsonl.sha256), the
+> [dataset card](docs/THREADMIND_VAL_V1_DATASET_CARD.md) and the
+> [independence audit](reports/THREADMIND_VAL_V1_INDEPENDENCE_AUDIT.md).
 
 ## License
 The ThreadMind **source code** is licensed under the **[Apache License 2.0](LICENSE)** (SPDX: `Apache-2.0`). That covers `src/`, `scripts/`, `tests/`, `config/`, the frontend (`app/frontend/`), the backend (`app/backend/`), the infrastructure (`infra/`) and the project documentation. Copyright 2026 Dineshraj Dhanapathy; see [NOTICE](NOTICE). The same identifier is declared in `pyproject.toml`, `app/frontend/package.json` and `infra/package.json`.
