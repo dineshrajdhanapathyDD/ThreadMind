@@ -10,6 +10,8 @@ attributed to supplied record IDs.
 The model is a LoRA adapter on `Qwen/Qwen3.5-4B`, trained with Adaption AutoScientist on 1,020 synthetic examples and
 evaluated on a separate 200-example synthetic benchmark on Kaggle.
 
+**Live demo:** https://main.dlo4jqk5zjy0t.amplifyapp.com (demo mode: recorded outputs, no live inference)
+
 ![Overview](docs/screenshots/01-overview.png)
 
 ## Status (verified artifacts only)
@@ -22,6 +24,7 @@ evaluated on a separate 200-example synthetic benchmark on Kaggle.
 | 200-example paired evaluation | done; see table below and `reports/THREADMIND_200_EXAMPLE_EVALUATION_REPORT.md` |
 | Remaining-error analysis | done (`reports/THREADMIND_REMAINING_ERROR_ANALYSIS.md`) |
 | Web app (this repo, `app/`) | demo mode over recorded outputs; live inference not configured |
+| Public demo on AWS | deployed 2026-12-10 (stack `threadmind-demo`, us-east-1); acceptance tests passed (`docs/DEPLOYMENT_REPORT.md`) |
 | Independent validation set ThreadMind-Val v1 | built and frozen: 200 rows, sha256 `1be7b1a8…2307`, read-only (`docs/THREADMIND_VAL_V1_DATASET_CARD.md`, `reports/THREADMIND_VAL_V1_INDEPENDENCE_AUDIT.md`) |
 | Three-model evaluation on the validation set | prepared (`config/evaluation_validation_v1.yaml`, `scripts/evaluate_validation.py`); no model run yet; Kaggle runs require approval |
 | Gold-label policy | unchanged for cycle 2 (`docs/THREADMIND_GOLD_LABEL_POLICY.md`) |
@@ -184,7 +187,13 @@ npm run dev          # http://127.0.0.1:5173  (proxies /api to :8000)
 ```
 Tests: `python -m pytest -q` (repository root) and `npm test` (in `app/frontend`).
 
-## Public demo deployment (prepared, not deployed)
+## Public demo deployment
+Deployed on 2026-12-10 at https://main.dlo4jqk5zjy0t.amplifyapp.com. Deployment details and acceptance-test results are in [docs/DEPLOYMENT_REPORT.md](docs/DEPLOYMENT_REPORT.md).
+
+![ThreadMind public demo AWS architecture](docs/architecture/threadmind-demo-architecture.png)
+
+The editable diagram is [docs/architecture/threadmind-demo-architecture.drawio](docs/architecture/threadmind-demo-architecture.drawio).
+
 - **Hosting:** AWS Amplify Hosting (static Vite build) plus an API Gateway HTTP API and Lambda (FastAPI via Mangum), in one CDK stack `threadmind-demo` in `infra/` (us-east-1).
 - **Public demo mode** (`THREADMIND_PUBLIC=1`) serves recorded artifacts only:
   - no inference (analyze returns 503);
